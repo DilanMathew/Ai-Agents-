@@ -24,6 +24,17 @@ relative to `nexus-sales-agent/`.
 7. If a step fails (connector missing, API error), carry on with the rest and report the
    failure at the top of the dashboard and in your final message. Never fake results.
 
+## Connector tools to use (and not use)
+- Gmail drafts: `create_draft` (to, subject, plain-text `body`). For a reply or follow-up in
+  an existing thread, pass `replyToMessageId` = the id of the last message in that thread.
+  Save the returned draft `id` and `threadId` in the lead (`draft.gmail_draft_id`, `thread_id`).
+- Gmail reading: `search_threads`, then `get_thread` for full text. Search previews can show
+  altered addresses: copy any address only from `get_thread` sender/recipient fields.
+- **Never call `send_message`, `reply`, `forward`, `trash_*`, `delete_draft` or spam tools.**
+- Calendar: `list_events` / `suggest_time` to find free slots; `create_event` with
+  `timeZone: "Asia/Kolkata"`, local `startTime`/`endTime`, no `attendees`, and
+  `overrideReminders`: email 1440, email 60, popup 15.
+
 ## Daily run, in order
 
 ### 0. Setup
@@ -103,7 +114,7 @@ social page. Find **one specific, true observation** (e.g. "your Google listing 
 reviews but links to an Instagram page", "bookings are by phone only", "the site isn't
 mobile-friendly", "menu is a photo on Instagram"). Save it as `insight`.
 
-Write the email (English; simple, warm, Indian-business tone; no jargon):
+Write the email (English only, always; simple, warm, Indian-business tone; no jargon):
 - **Subject**: specific to them, under 8 words, no clickbait. e.g. `Online token booking for <Clinic name>`.
 - **Body**: under 120 words.
   1. Greeting by business name (or owner name if public).
@@ -113,7 +124,8 @@ Write the email (English; simple, warm, Indian-business tone; no jargon):
   4. For tier 1–2: we are based in Tuticorin and can meet in person.
   5. Ask: "Would a 15-minute call this week work? Reply with a time that suits you,
      or WhatsApp me on +91 7810031787."
-  6. Sign-off: owner name, NEXUS by DIL, phone, https://nexusbydil.com
+  6. Sign-off (exactly, no personal name anywhere in the email):
+     "Team NEXUS by DIL", then "+91 7810031787 · https://nexusbydil.com"
   7. Last line: "If this isn't relevant, just reply 'no' and I won't write again."
 - No attachments, no images, no tracking links, max 2 links.
 
@@ -143,9 +155,9 @@ This writes `out/dashboard.html`. Publish it with the Artifact tool:
 ```bash
 cd .. && git add nexus-sales-agent/data nexus-sales-agent/config
 git commit -m "Sales agent run $(date +%F)"
-git push origin HEAD
+git pull --rebase origin main && git push origin HEAD:main
 ```
-(the push target branch is given in the scheduled task prompt).
+(Lead records are always saved on the `main` branch. On a push conflict, pull again and retry once.)
 
 ### 9. Final message
 Reply with a short summary the owner can read on their phone:
