@@ -1,9 +1,592 @@
 {
-  "leads": {},
-  "searched": {},
+  "leads": {
+    "ChIJhfGHEJfvAzsReXmQz3Nrrk8": {
+      "id": "ChIJhfGHEJfvAzsReXmQz3Nrrk8",
+      "name": "Suresh IAS Academy",
+      "segment": "education",
+      "demo": "website",
+      "category": "coaching centre",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "162-A, Ettayapuram Rd, near Hotel Paulson, Meenakshipuram, Thoothukudi, Tamil Nadu 628002",
+      "phone": "0461 400 0970",
+      "phone_intl": "+91 461 400 0970",
+      "website": "http://www.sureshiasacademy.in/",
+      "maps_url": "https://maps.google.com/?cid=5741644720091724153&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4,
+      "reviews": 1034,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2022,
+        "emails": [
+          "sureshiastuty2012@gmail.com"
+        ]
+      },
+      "emails": [
+        "sureshiastuty2012@gmail.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: last updated ~2022",
+        "Busy: 1034 Google reviews, 4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "coaching centre in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "1,000+ Google reviews; many courses (UPSC, TNPSC, SI, banking) means lots of batch/timing enquiry calls.",
+      "thread_id": "1a232c6b7f15d22a",
+      "draft": {
+        "subject": "Admission enquiries at Suresh IAS Academy",
+        "body": "Hello Suresh IAS Academy team,\n\nWith over 1,000 Google reviews and courses from UPSC and TNPSC to SI and banking, your office must get a steady stream of calls about batches and timings.\n\nWe build simple AI assistants that answer these questions on your website and WhatsApp at any hour, and an enquiry tracker so your staff can follow up with every interested student.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r4895321066650417574",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJS_RnfnnvAzsRdJyomjLQPrM": {
+      "id": "ChIJS_RnfnnvAzsRdJyomjLQPrM",
+      "name": "Thamira multi cuisine restaurant",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Family restaurant",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "89E/2, Polpettai Near Perison Plaza Parking, Opp to New Bus Stand, Thoothukudi-628002 Tuthookudi, Polpettai East, Thoothukudi, Tamil Nadu 628002",
+      "phone": "093630 11256",
+      "phone_intl": "+91 93630 11256",
+      "website": "https://thamirarestaurant.in/",
+      "maps_url": "https://maps.google.com/?cid=12915989697106844788&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 449,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "thamira2026@gmail.com"
+        ]
+      },
+      "emails": [
+        "thamira2026@gmail.com"
+      ],
+      "email_source": "own website (header)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 449 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "449 Google reviews; table bookings on the website go through a phone call.",
+      "thread_id": "1a232c6b83349056",
+      "draft": {
+        "subject": "QR menu ordering for Thamira",
+        "body": "Hello Thamira team,\n\nYour Chettinad and seafood dishes have earned 449 Google reviews, and right now table bookings on your website go through a phone call.\n\nWe build QR menu ordering for restaurants: guests scan at the table and order, the kitchen sees it on a live screen, and an AI waiter answers menu questions. You can try it as a customer here: https://nexusbydil.com/demos/restaurant/\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r-1456943494618799453",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJ13wQbU7vAzsRWY5hZlpLMKE": {
+      "id": "ChIJ13wQbU7vAzsRWY5hZlpLMKE",
+      "name": "KR Tours & Travels",
+      "segment": "services",
+      "demo": "website",
+      "category": "Car rental agency",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "6/11, Toovipuram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "099942 30223",
+      "phone_intl": "+91 99942 30223",
+      "website": "http://www.krtravels.in/",
+      "maps_url": "https://maps.google.com/?cid=11614866290625318489&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 423,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "kr.travels.8557@gmail.com"
+        ]
+      },
+      "emails": [
+        "kr.travels.8557@gmail.com"
+      ],
+      "email_source": "own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 423 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "5.0 rating on 423 reviews; estimate requests come by phone and website form.",
+      "thread_id": "1a232c6bb0a224bc",
+      "draft": {
+        "subject": "Never miss a trip enquiry at KR Tours",
+        "body": "Hello KR Tours & Travels team,\n\nA 5.0 rating across 423 Google reviews is impressive. With estimate requests coming in by phone and through your website, it is easy for one to slip through on a busy day.\n\nWe build a simple enquiry tracker for travel agencies, so every request gets a status and a follow-up reminder, plus an AI assistant that answers package questions on your website and WhatsApp.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r8017060686893431379",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJjTlZC5XvAzsRY2SgU5NuCiU": {
+      "id": "ChIJjTlZC5XvAzsRY2SgU5NuCiU",
+      "name": "Akssha Ladies Beauty Parlour",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Make-up artist",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "42-C, Toovipuram Main Rd, near Raj Theater, Toovipuram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "091768 77257",
+      "phone_intl": "+91 91768 77257",
+      "website": "https://aksshaparlour.com/",
+      "maps_url": "https://maps.google.com/?cid=2669067308212708451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 358,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "ssk1979@gmail.com"
+        ]
+      },
+      "emails": [
+        "ssk1979@gmail.com"
+      ],
+      "email_source": "own website (contact page)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 358 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "358 reviews at 4.9; wide service list incl. bridal = busy appointment book.",
+      "thread_id": "1a232c6bc1a81630",
+      "draft": {
+        "subject": "Staff calendar and reminders for Akssha",
+        "body": "Hello Akssha Beauty Parlour team,\n\n358 Google reviews at 4.9 stars, with services from threading to bridal makeup, means a busy appointment book.\n\nWe build salon booking where customers pick a service, stylist and time slot, with a staff calendar you run the day from and reminder messages that cut no-shows. You can try it as a customer here: https://nexusbydil.com/demos/salon-booking/\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r5537382983792029082",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJncx7tGPvAzsRX6YfwAZpsRM": {
+      "id": "ChIJncx7tGPvAzsRX6YfwAZpsRM",
+      "name": "Pearls Academy - Tuticorin",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "112, Vadakku Radha Veedhi, near Sivan Kovil Street, Tuticorin Melur, Thoothukudi, Tamil Nadu 628002",
+      "phone": "080154 83234",
+      "phone_intl": "+91 80154 83234",
+      "website": "https://pearlsacademy.in/",
+      "maps_url": "https://maps.google.com/?cid=1419030835312436831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 21,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@pearlsacademy.in",
+          "director@pearlsacademy.in"
+        ]
+      },
+      "emails": [
+        "info@pearlsacademy.in"
+      ],
+      "email_source": "own website (header)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Tuticorin",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "coaching centre in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "NEET/JEE/CA coaching, just opened a new branch; parent updates and admission enquiries across branches.",
+      "thread_id": "1a232c6be38031af",
+      "draft": {
+        "subject": "Parent and student portal for Pearls Academy",
+        "body": "Hello Pearls Academy team,\n\nCongratulations on opening your new branch. With NEET, JEE, foundation and CA batches, keeping parents updated and tracking admission enquiries takes real effort.\n\nWe build simple portals for coaching centres: admission enquiry tracking, test marks and attendance that parents can check on their phone, and an AI assistant that answers course questions on your website.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r4958965573760574083",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJ_159njfvAzsRyNviZdgRhvg": {
+      "id": "ChIJ_159njfvAzsRyNviZdgRhvg",
+      "name": "SKY WAY TOURS & TRAVELS",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "183, AG COMPLEX, West Great Cotton Road, Thoothukudi, Tamil Nadu 628002",
+      "phone": "095971 46663",
+      "phone_intl": "+91 95971 46663",
+      "website": "http://www.skywaytoursandtravels.com/",
+      "maps_url": "https://maps.google.com/?cid=17908020589405330376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 414,
+      "site_check": {
+        "kind": "site",
+        "https": false,
+        "builder": false,
+        "checked": false,
+        "notes": "Could not check site from here; check it manually"
+      },
+      "emails": [
+        "admin@skywaytoursandtravels.com"
+      ],
+      "email_source": "own website",
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 414 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "24/7 service, packages Kashmir to Bali, 414 reviews; enquiries at all hours.",
+      "thread_id": "1a232c6c1c86537f",
+      "draft": {
+        "subject": "Answering trip enquiries 24/7 at Sky Way",
+        "body": "Hello Sky Way Tours and Travels team,\n\nYou offer 24/7 service and packages from Kashmir to Bali, and 414 Google reviews show how many travellers trust you. That also means questions arriving at every hour.\n\nWe build AI assistants that answer package questions on your website and WhatsApp at night and pass serious enquiries to your team with the details, plus a tracker so every quote gets a follow-up.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r3197351940106671560",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJvyOrKwDvAzsRva4_QG4vlhc": {
+      "id": "ChIJvyOrKwDvAzsRva4_QG4vlhc",
+      "name": "Khalids Multicuisine Restaurant (Thoothukudi)",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Restaurant",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "1c, V.V.D Main Rd, Toovipuram, Thoothukudi, Tamil Nadu 628008",
+      "phone": "096552 24111",
+      "phone_intl": "+91 96552 24111",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=1699598059949764285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 800,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 800 Google reviews, 4.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "800 Google reviews but no website, so people can't see the menu or order online.",
+      "draft": {
+        "whatsapp": "Hello Khalids team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your restaurant has 800+ Google reviews but no website where people can see your menu or order. We build restaurant websites with QR menu ordering, you can try one here: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJneNiOZ_vAzsRL_LspDASSVo": {
+      "id": "ChIJneNiOZ_vAzsRL_LspDASSVo",
+      "name": "STEPHEN DENTAL CLINIC",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "Office No. 367, Domino's Pizza, &Income Tax Office, West Great Cotton Road, near BSNL Office, opp. to Fastrack, Trends, Thoothukudi, Tamil Nadu 628002",
+      "phone": "098421 26215",
+      "phone_intl": "+91 98421 26215",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=6505751136848114223&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 744,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 744 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "744 reviews at 4.9 but no website; appointments only by phone.",
+      "draft": {
+        "whatsapp": "Hello Stephen Dental Clinic, this is NEXUS by DIL from V.E. Road, Tuticorin. With 744 reviews at 4.9 stars, your phone must ring all day for appointments. We build online token booking where patients book from home and see the live queue, you can try it here: https://nexusbydil.com/demos/clinic/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJdYWI55TvAzsR0WoLXmQelAQ": {
+      "id": "ChIJdYWI55TvAzsR0WoLXmQelAQ",
+      "name": "SALON W - MAKEUP and BEAUTY ACADEMY.",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "perison plaza, 73j/12, East Coast Rd, Polepettai, Polpettai East, Thoothukudi, Tamil Nadu 628002",
+      "phone": "088702 10320",
+      "phone_intl": "+91 88702 10320",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=329922089128258257&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 387,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 387 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "387 reviews at 4.7, salon + academy, no website.",
+      "draft": {
+        "whatsapp": "Hello Salon W team, this is NEXUS by DIL from V.E. Road, Tuticorin. You have 387 Google reviews but no website for bookings or academy course enquiries. We build salon booking by service, stylist and time slot, you can try it here: https://nexusbydil.com/demos/salon-booking/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    },
+    "ChIJc-m0QmrvAzsRdqroGTkiO94": {
+      "id": "ChIJc-m0QmrvAzsRdqroGTkiO94",
+      "name": "Sculptor's Fitness",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Gym",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "97G/4C/5, 2nd Floor, PSS Jayam Towers, Teachers Colony, Indra Nagar, Thoothukudi, Tamil Nadu 628008",
+      "phone": "091501 35177",
+      "phone_intl": "+91 91501 35177",
+      "website": "http://www.sculptorsindia.com/",
+      "maps_url": "https://maps.google.com/?cid=16013430528689089142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 135,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": []
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 135 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "gym in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-01T23:33+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "Google listing links to sculptorsindia.com, which only shows 'Coming soon'.",
+      "draft": {
+        "whatsapp": "Hello Sculptor's Fitness team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your Google listing links to sculptorsindia.com, which still shows 'Coming soon'. We can finish it for you with class booking, phone-number check-in and renewal reminders, try it here: https://nexusbydil.com/demos/gym/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-01T23:33+05:30"
+      }
+    }
+  },
+  "searched": {
+    "dental clinic in Thoothukudi": "2026-12-01",
+    "beauty salon in Thoothukudi": "2026-12-01",
+    "restaurant in Thoothukudi": "2026-12-01",
+    "gym in Thoothukudi": "2026-12-01",
+    "boutique in Thoothukudi": "2026-12-01",
+    "real estate agent in Thoothukudi": "2026-12-01",
+    "coaching centre in Thoothukudi": "2026-12-01",
+    "travel agency in Thoothukudi": "2026-12-01"
+  },
   "runs": [
     {
       "at": "2026-12-01T12:55+05:30"
+    },
+    {
+      "at": "2026-12-01T23:30+05:30"
     }
   ]
 }

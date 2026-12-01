@@ -61,7 +61,10 @@
     "name_keywords": ["hospital", "medical college", "university", "bank", "port trust", "thermal",
                       "power plant", "industries ltd", "limited", "pvt ltd", "corporation", "government",
                       "kfc", "mcdonald", "domino", "pizza hut", "starbucks", "reliance", "tanishq",
-                      "apollo", "lenskart", "trends", "more supermarket", "d-mart", "dmart"],
+                      "apollo", "lenskart", "trends", "more supermarket", "d-mart", "dmart",
+                      "toni&guy", "toni & guy", "naturals", "lakme", "jawed habib", "limelite", "bounce salon",
+                      "clove dental", "sabka dentist", "cult.fit", "anytime fitness", "gold's gym", "zudio", "max fashion",
+                      "a2b", "adyar ananda bhavan", "saravana bhavan", "haldiram", "barbeque nation"],
     "types": ["hospital", "university", "bank", "government_office", "local_government_office",
               "city_hall", "police", "atm", "gas_station", "lodging"]
   },

@@ -5,7 +5,7 @@ Works outward through the geography tiers in config/settings.json
 already in the CRM and searches run in the last 60 days, drops large or
 excluded businesses, checks each business's website, and scores them.
 
-  python3 scripts/find_leads.py [--want 30] [--out out/candidates.json] [--no-site-check]
+  python3 scripts/find_leads.py [--want 30] [--per-query 4] [--max-queries 25] [--out out/candidates.json] [--no-site-check]
 
 The API key comes from GOOGLE_PLACES_API_KEY if set. In a Claude cloud session
 the key is saved as a network secret for places.googleapis.com and the proxy
@@ -103,15 +103,23 @@ def check_site(url: str | None) -> dict:
         return {"kind": "social_only", "notes": f"Listing points to {host}, not a real website"}
     info: dict = {"kind": "site", "https": url.startswith("https://"), "builder": any(b in host for b in BUILDER_HOSTS)}
     try:
-        status, final, html = fetch(url)
+        # Plain-http requests bypass the session proxy and cannot resolve hosts here,
+        # so try the https:// address first; many http listings redirect there anyway.
+        if url.startswith("http://"):
+            try:
+                status, final, html = fetch("https://" + url[len("http://"):])
+            except Exception:
+                status, final, html = fetch(url)
+        else:
+            status, final, html = fetch(url)
     except urllib.error.HTTPError as e:
         if e.code in (403, 407) and "proxy" in str(e.headers.get("Via", "") + str(e.reason)).lower():
-            return {**info, "checked": False, "notes": "Site check blocked by session network"}
+            return {**info, "checked": False, "notes": "Could not check site from here; check it manually"}
         return {**info, "checked": True, "reachable": False, "notes": f"Site returns HTTP {e.code}"}
     except Exception as e:  # DNS failure, timeout, TLS error, proxy refusal
         msg = str(e)
-        if "403" in msg or "Tunnel" in msg or "407" in msg:
-            return {**info, "checked": False, "notes": "Site check blocked by session network"}
+        if "403" in msg or "Tunnel" in msg or "407" in msg or "Name or service not known" in msg:
+            return {**info, "checked": False, "notes": "Could not check site from here; check it manually"}
         return {**info, "checked": True, "reachable": False, "notes": f"Site not loading ({msg[:80]})"}
     low = html.lower()
     years = [int(y) for y in re.findall(r"(?:©|&copy;|copyright)\s*(?:\d{4}\s*[-–]\s*)?(20\d\d)", low)]
@@ -191,8 +199,26 @@ def main(argv: list[str]) -> int:
     out = Path(argv[argv.index("--out") + 1]) if "--out" in argv else ROOT / "out" / "candidates.json"
     site_check = "--no-site-check" not in argv
     max_queries = int(argv[argv.index("--max-queries") + 1]) if "--max-queries" in argv else 25
+    per_query = int(argv[argv.index("--per-query") + 1]) if "--per-query" in argv else 4
 
     cfg = crm_mod.load_settings()
+    if "--recheck" in argv:  # re-run site checks and scores on an existing candidates file
+        path = Path(argv[argv.index("--recheck") + 1])
+        data = json.loads(path.read_text())
+        tiers = {t["tier"]: t for t in cfg["geo_tiers"]}
+        segs = {s["key"]: s for s in cfg["segments"]}
+        for c in data["candidates"]:
+            site = check_site(c.get("website"))
+            p = {"userRatingCount": c.get("reviews"), "rating": c.get("rating")}
+            pts, reasons = score(p, tiers[c["tier"]], segs[c["segment"]], site, cfg)
+            c.update(site_check=site, emails=site.get("emails", []) or c.get("emails", []),
+                     score=pts, priority=reasons[-1].split()[-1], reasons=reasons[:-1])
+            c["email_source"] = c.get("email_source") or ("website" if c["emails"] else None)
+        data["candidates"].sort(key=lambda c: (-c["score"], c["tier"], -c["reviews"]))
+        path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
+        for c in data["candidates"]:
+            print(f"{c['priority']:6} {c['score']:3}  {c['name'][:40]:40} {c['emails']} {c['site_check'].get('notes', '')}")
+        return 0
     crm = crm_mod.load()
     known = set(crm["leads"])
     known_phones = {l.get("phone") for l in crm["leads"].values() if l.get("phone")}
@@ -212,7 +238,10 @@ def main(argv: list[str]) -> int:
             break
         queries_run += 1
         crm["searched"][q] = date.today().isoformat()
+        taken = 0
         for p in res.get("places", []):
+            if taken >= per_query:
+                break
             pid = p["id"]
             phone = p.get("nationalPhoneNumber")
             if pid in known or pid in cands or (phone and phone in known_phones):
@@ -240,6 +269,7 @@ def main(argv: list[str]) -> int:
                 "score": pts, "priority": reasons[-1].split()[-1], "reasons": reasons[:-1],
                 "found_by": q,
             }
+            taken += 1
             if len(cands) >= want:
                 break
 
