@@ -1,0 +1,79 @@
+{
+  "owner": {
+    "name": "Dilan Mathew",
+    "company": "NEXUS by DIL",
+    "sender_email": "nexusbydil@gmail.com",
+    "phone": "+91 7810031787",
+    "whatsapp": "https://wa.me/917810031787",
+    "website": "https://nexusbydil.com",
+    "timezone": "Asia/Kolkata"
+  },
+
+  "daily_new_leads": 10,
+  "followup_after_days": 4,
+  "max_followups": 2,
+  "default_call_minutes": 30,
+
+  "dashboard_url": "https://claude.ai/artifact/3ht1XfgUx1VMYUKdypo9Ts",
+
+  "geo_tiers": [
+    {
+      "tier": 1,
+      "label": "Tuticorin",
+      "score": 40,
+      "places": ["Thoothukudi"]
+    },
+    {
+      "tier": 2,
+      "label": "Near Tuticorin",
+      "score": 30,
+      "places": ["Tiruchendur", "Kovilpatti", "Tirunelveli", "Kayalpattinam", "Srivaikuntam",
+                 "Sathankulam", "Vilathikulam", "Nagercoil", "Sivakasi", "Virudhunagar",
+                 "Madurai", "Ramanathapuram"]
+    },
+    {
+      "tier": 3,
+      "label": "Chennai",
+      "score": 20,
+      "places": ["Chennai", "Tambaram", "Velachery", "Anna Nagar Chennai", "Porur", "OMR Chennai"]
+    },
+    {
+      "tier": 4,
+      "label": "Nearby states",
+      "score": 10,
+      "places": ["Thiruvananthapuram", "Kochi", "Bengaluru", "Puducherry", "Tirupati"]
+    }
+  ],
+
+  "segments": [
+    {"key": "clinic",      "queries": ["dental clinic", "skin clinic", "physiotherapy clinic", "diagnostic lab"], "demo": "clinic",      "manual_ops": true},
+    {"key": "salon",       "queries": ["beauty salon", "spa", "bridal makeup studio"],                          "demo": "salon",       "manual_ops": true},
+    {"key": "restaurant",  "queries": ["restaurant", "cafe", "bakery"],                                         "demo": "restaurant",  "manual_ops": true},
+    {"key": "gym",         "queries": ["gym", "fitness studio", "yoga studio"],                                 "demo": "gym",         "manual_ops": true},
+    {"key": "shop",        "queries": ["boutique", "handloom store", "mobile shop", "furniture store"],         "demo": "shop",        "manual_ops": false},
+    {"key": "realestate",  "queries": ["real estate agent", "builders and developers"],                         "demo": "realestate",  "manual_ops": false},
+    {"key": "education",   "queries": ["coaching centre", "tuition centre", "driving school", "music school"],  "demo": "website",     "manual_ops": true},
+    {"key": "services",    "queries": ["travel agency", "car service centre", "event management", "interior designer", "courier service"], "demo": "website", "manual_ops": true}
+  ],
+
+  "exclude": {
+    "max_review_count": 1500,
+    "name_keywords": ["hospital", "medical college", "university", "bank", "port trust", "thermal",
+                      "power plant", "industries ltd", "limited", "pvt ltd", "corporation", "government",
+                      "kfc", "mcdonald", "domino", "pizza hut", "starbucks", "reliance", "tanishq",
+                      "apollo", "lenskart", "trends", "more supermarket", "d-mart", "dmart"],
+    "types": ["hospital", "university", "bank", "government_office", "local_government_office",
+              "city_hall", "police", "atm", "gas_station", "lodging"]
+  },
+
+  "scoring": {
+    "no_website": 25,
+    "weak_website": 15,
+    "busy_business": 15,
+    "busy_min_reviews": 50,
+    "manual_ops_segment": 15,
+    "email_found": 5,
+    "high_threshold": 70,
+    "medium_threshold": 45
+  }
+}
