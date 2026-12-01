@@ -1,0 +1,14 @@
+{
+  "posts": [
+    {
+      "date": "2026-12-02",
+      "status": "draft",
+      "topic": "EY AIdea of India 2026: AI agents as a digital workforce, and why human checks still matter",
+      "source_title": "EY: The AIdea of India 2026: Agents and Digital Workforce",
+      "source_url": "https://www.ey.com/en_in/insights/ai/agentic-ai-india/agents-and-digital-workforce",
+      "text": "EY's AIdea of India 2026 report calls AI agents \"a digital workforce that never stops.\"\n\nThe same report is honest about the catch: agents can still get things wrong, and they work best with people supervising them. It also says getting value from them means redesigning how work is done, not just adding a tool.\n\nFor a clinic, salon, restaurant or coaching centre, that is good news. You don't need a big AI project. You need one agent that does one job well: answering patient questions at 10 pm, taking a booking, or following up on an enquiry. When something is unusual or sensitive, it hands over to a person.\n\nThat is how we build at NEXUS by DIL, an AI and software team in Tuticorin. Our agents plan the task, act only with the permissions they need, check their own work, and wait for a human to approve anything that matters.\n\nYou can see working examples for your type of business here: nexusbydil.com/demos\n\nWhat is one repetitive task in your business you would hand to an AI agent first?\n\n#AI #AgenticAI #SmallBusiness #Tuticorin #Thoothukudi",
+      "first_comment": "Source: EY, The AIdea of India 2026: Agents and Digital Workforce https://www.ey.com/en_in/insights/ai/agentic-ai-india/agents-and-digital-workforce",
+      "image_idea": "Screenshot of the 'Watch an agent work' panel on the nexusbydil.com home page (Plan, Retrieve, Act, Verify, Hand off steps)."
+    }
+  ]
+}

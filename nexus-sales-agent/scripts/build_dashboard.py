@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import crm as crm_mod  # noqa: E402
+import linkedin  # noqa: E402
 
 OUT = crm_mod.ROOT / "out" / "dashboard.html"
 STATUS_LABEL = {
@@ -105,7 +106,10 @@ def build(alerts: list[str]) -> str:
     now = datetime.now(crm_mod.IST)
     by_score = lambda xs: sorted(xs, key=lambda l: -(l.get("score") or 0))  # noqa: E731
 
-    todays = by_score([l for l in leads if l.get("added_on") == today])
+    latest_day = max((l.get("added_on") or "" for l in leads), default="")
+    todays = by_score([l for l in leads if latest_day and l.get("added_on") == latest_day])
+    batch_label = "Today's new leads" if latest_day == today else (
+        f"New leads from {datetime.fromisoformat(latest_day).strftime('%d %b')}" if latest_day else "Today's new leads")
     needs_you = by_score([l for l in leads if l.get("status") in ("replied", "call_requested")])
     waiting = [l for l in leads if l.get("status") == "drafted" or l.get("followup_draft_pending")]
     calls = []
@@ -152,11 +156,24 @@ def build(alerts: list[str]) -> str:
         f'<td>{pill(l.get("status","new"))}</td><td class="num">{e(crm_mod.last_touch(l) or l.get("added_on") or "")}</td></tr>'
         for l in recent)
 
+    post = linkedin.today_post()
+    if post:
+        src = (f'<a href="{e(post["source_url"])}" target="_blank" rel="noopener">{e(post.get("source_title") or "Source")}</a>')
+        comment = post.get("first_comment") or f'Source: {post["source_url"]}'
+        li_html = (f'<div class="post"><p class="meta">Topic: {e(post["topic"])} · {src}</p>'
+                   f'<pre>{e(post["text"])}</pre>'
+                   f'<div class="post-actions"><button type="button" data-copy="{e(post["text"])}">Copy post</button>'
+                   f'<button type="button" data-copy="{e(comment)}">Copy first comment</button>'
+                   f'<a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">Open LinkedIn</a></div>'
+                   + (f'<p class="muted"><span class="k">Image idea</span> {e(post["image_idea"])}</p>' if post.get("image_idea") else "")
+                   + '</div>')
+    else:
+        li_html = '<p class="empty">Today\'s LinkedIn post appears here after the morning run.</p>'
     last_run = (crm.get("runs") or [{}])[-1].get("at", now.isoformat(timespec="minutes"))
     return TEMPLATE.format(
         date=now.strftime("%A, %d %B %Y"), last_run=fmt_when(last_run), alerts=alert_html,
         n_wait=len(waiting), n_reply=len(needs_you), n_calls=len(calls), n_active=len(active),
-        n_today=len(todays), calls=calls_html, needs=needs_html, today=today_html,
+        n_today=len(todays), batch_label=batch_label, calls=calls_html, linkedin=li_html, needs=needs_html, today=today_html,
         followups=(f'<section><h2>Follow-ups drafted today <span class="count">{len(followups_today)}</span></h2>'
                    f'<div class="grid">{fu_html}</div></section>') if followups_today else "",
         pipeline=pipeline or '<p class="empty">Pipeline fills up as leads are added.</p>',
@@ -253,6 +270,10 @@ table {{ border-collapse: collapse; width: 100%; font-size: 0.85rem; min-width: 
 th, td {{ text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); }}
 th {{ position: sticky; top: 0; background: var(--surface); font: 500 0.7rem var(--f-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }}
 .empty {{ color: var(--muted); }}
+.post {{ background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; max-width: 720px; }}
+.post p {{ margin: 0; }}
+.post pre {{ white-space: pre-wrap; font: 0.92rem/1.6 var(--f-body); margin: 0; overflow-wrap: anywhere; }}
+.post-actions {{ display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 0.85rem; }}
 footer {{ font-size: 0.8rem; color: var(--muted); }}
 @media (max-width: 760px) {{
   .stats {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
@@ -277,6 +298,12 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
   </div>
 
   <section>
+    <h2>Today's LinkedIn post</h2>
+    <p class="hint">Copy it, post it on the NEXUS by DIL company page, then paste the first comment with the source link.</p>
+    {linkedin}
+  </section>
+
+  <section>
     <h2>Calls coming up</h2>
     <ul class="calls">{calls}</ul>
   </section>
@@ -288,7 +315,7 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
   </section>
 
   <section>
-    <h2>Today's new leads <span class="count">{n_today}</span></h2>
+    <h2>{batch_label} <span class="count">{n_today}</span></h2>
     <p class="hint">Highest priority first. To approve an email, open Gmail ({sender}) → Drafts → Send. Delete a draft to reject it.</p>
     <div class="grid">{today}</div>
   </section>

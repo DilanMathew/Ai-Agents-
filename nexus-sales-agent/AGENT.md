@@ -141,6 +141,29 @@ already reminds the owner by email; if an event is missing from the calendar, re
 If a call time has passed, set `status=replied` with a note "Call happened? Update outcome"
 unless the owner already marked it.
 
+### 6b. Today's LinkedIn post (Company Page "NEXUS by DIL")
+The owner copies it from the dashboard and posts it by hand. You never post anywhere.
+1. `python3 scripts/linkedin.py recent 14` — don't repeat a topic or source from these.
+2. Find **one real AI development from the last 7 days** with web search (try "standard"
+   first, "extended" if results are thin or old). Prefer the original announcement or a
+   reputable outlet. Good fits: new AI model or feature small businesses can use, AI agents,
+   AI in India / Tamil Nadu, AI in healthcare, retail, restaurants, education, travel.
+   If nothing from the last 7 days is solid, use the most recent solid item and say when it was.
+3. Write the post (English only, 120–220 words):
+   - Line 1: a plain, specific hook about the news (no clickbait, no "🚀 Big news!").
+   - 2–3 short paragraphs: what happened, in plain words; what it means for a small
+     business owner (clinic, shop, restaurant, coaching centre, travel agent).
+   - Tie it to NEXUS by DIL: what we build that relates (one demo or service link from
+     company.md), and that we are an AI and software team in Tuticorin.
+   - End with a question to invite comments.
+   - 3–5 hashtags, e.g. #AI #AgenticAI #SmallBusiness #Tuticorin #Thoothukudi.
+   - Facts only from the source; never invent numbers, quotes or results. No prices,
+     no personal names, max 1 emoji. Put the source link in `first_comment`
+     ("Source: <title> <url>"), since LinkedIn shows posts with links less.
+4. Add an `image_idea`: one line describing a simple image or screenshot to attach
+   (e.g. a screenshot of the matching demo page).
+5. Save: write the JSON to `out/post.json` and run `python3 scripts/linkedin.py add out/post.json`.
+
 ### 7. Publish the dashboard
 ```bash
 python3 scripts/build_dashboard.py
@@ -165,6 +188,7 @@ Reply with a short summary the owner can read on their phone:
 - Drafts waiting in Gmail (count + "open Gmail → Drafts").
 - Replies and what you did with each.
 - Calls in the next 48 hours.
+- Today's LinkedIn post topic (full text is on the dashboard).
 - Any failure (API, connector, push).
 
 ## Priority
