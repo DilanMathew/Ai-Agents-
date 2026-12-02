@@ -55,6 +55,39 @@ def prio(p: str) -> str:
     return f'<span class="prio prio-{e((p or "low").lower())}">{e(p or "Low")}</span>'
 
 
+RATING_TONE = {"high": "good", "medium": "warn", "low": "mute",
+               "must-have": "hot", "strong need": "warn", "nice to have": "mute"}
+
+
+def _rating(label: str, r: dict | None) -> str:
+    if not r or not r.get("rating"):
+        return ""
+    tone = RATING_TONE.get(str(r["rating"]).lower(), "")
+    return f'<span class="pill {tone}">{e(label)}: {e(r["rating"])}</span>'
+
+
+def brief_html(b: dict | None) -> str:
+    """Collapsible proposal brief (step 5b). Ratings show in the summary line."""
+    if not b:
+        return ""
+    profit, essential = b.get("profit") or {}, b.get("essential") or {}
+    rows = [
+        ("What we build", b.get("what_we_build")),
+        ("What is needed", b.get("what_is_needed")),
+        ("Profit for us", f'{profit.get("rating", "")}. {profit.get("why", "")}'.strip(". ") if profit else ""),
+        ("Client payback", b.get("client_payback")),
+        ("Demand now", b.get("demand_now")),
+        ("How essential", f'{essential.get("rating", "")}. {essential.get("why", "")}'.strip(". ") if essential else ""),
+    ]
+    body = "".join(f'<dt>{e(k)}</dt><dd>{e(v)}</dd>' for k, v in rows if v)
+    premium = b.get("premium") or []
+    if premium:
+        body += '<dt>Going the extra mile</dt><dd><ul>' + "".join(f"<li>{e(p)}</li>" for p in premium) + '</ul></dd>'
+    return (f'<details class="draft brief"><summary><span class="k">Proposal brief</span> '
+            f'{_rating("Profit", profit)} {_rating("Essential", essential)}</summary>'
+            f'<dl>{body}</dl></details>')
+
+
 def lead_card(l: dict, open_draft: bool = False) -> str:
     seg = SEGMENT_LABEL.get(l.get("segment"), l.get("category", ""))
     contact = []
@@ -81,6 +114,7 @@ def lead_card(l: dict, open_draft: bool = False) -> str:
     if l.get("reply"):
         r = l["reply"]
         reply = f'<p class="reply"><span class="k">Their reply · {e(r.get("date",""))}</span> {e(r.get("summary"))}</p>'
+    brief = brief_html(l.get("brief"))
     insight = f'<p class="insight">{e(l["insight"])}</p>' if l.get("insight") else ""
     rating = f' · {e(l.get("rating"))}★ ({e(l.get("reviews"))})' if l.get("rating") else ""
     return f"""
@@ -94,7 +128,7 @@ def lead_card(l: dict, open_draft: bool = False) -> str:
   <ul class="reasons">{reasons}</ul>
   <div class="contact">{''.join(contact) or '<span class="muted">No contact found yet</span>'}</div>
   <div class="links">{' · '.join(links)}</div>
-  {draft}
+  {brief}{draft}
 </article>"""
 
 
@@ -255,6 +289,11 @@ a {{ color: var(--accent); }}
 .draft summary {{ cursor: pointer; font-weight: 600; }}
 .draft summary .k {{ display: inline; margin-right: 6px; }}
 .draft pre {{ white-space: pre-wrap; font: 0.88rem/1.55 var(--f-body); background: var(--bg); border-radius: 8px; padding: 10px 12px; margin: 8px 0; overflow-wrap: anywhere; }}
+.brief summary .pill {{ margin-right: 4px; }}
+.brief dl {{ margin: 8px 0 0; display: grid; gap: 6px; font-size: 0.88rem; }}
+.brief dt {{ font: 500 0.7rem var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }}
+.brief dd {{ margin: 0 0 4px; }}
+.brief dd ul {{ margin: 0; padding-left: 18px; }}
 .pill {{ flex: none; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }}
 .pill.hot {{ background: var(--hot-soft); color: var(--hot); }} .pill.warn {{ background: var(--warn-soft); color: var(--warn); }}
 .pill.good {{ background: var(--good-soft); color: var(--good); }} .pill.mute {{ background: var(--line); color: var(--muted); }}

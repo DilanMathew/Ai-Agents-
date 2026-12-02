@@ -140,6 +140,34 @@ Create a Gmail draft to the lead's email. Store
 For `no_email` leads, write a short WhatsApp/phone opener instead (3 sentences, same
 observation and demo link) in `draft.whatsapp` — the owner can send it by hand.
 
+### 5b. Proposal brief
+For every new lead, write a short brief the owner can use on the call and when writing a
+proposal. Save it with:
+```bash
+python3 scripts/crm.py set-json <id> brief '<json>'
+```
+Fields (all plain English, one or two sentences each unless noted):
+- `what_we_build`: the product we would build for them, from the company.md table.
+- `what_is_needed`: the gap or pain we saw that makes it needed.
+- `profit`: `{"rating": "High" | "Medium" | "Low", "why": "..."}`, how good a deal this is for
+  NEXUS (size of the build, chance of follow-on work, how ready they look).
+- `client_payback`: how the client gets their money's worth (time saved, enquiries not lost,
+  more bookings), in words, not figures.
+- `demand_now`: why they would want it now (what we saw: busy listing, new branch, dead site...).
+- `essential`: `{"rating": "Must-have" | "Strong need" | "Nice to have", "why": "..."}`, how
+  essential it is to their business.
+- `premium`: a list of 2–4 ways NEXUS goes the extra mile for them.
+
+Rules:
+- Base every claim only on what you saw (their site, Google listing, social pages, the lead
+  record) or on `config/company.md`. Where something is a likely guess, say "likely".
+- No invented numbers: no revenue, footfall, ROI or percentages. Only numbers you saw
+  (e.g. their review count).
+- No prices, ranges or budgets anywhere in the brief.
+- `premium` items come only from company.md (selling points, demos, owner can edit text,
+  code and data ownership, local team, the free "3 AI ideas" tool). Anything else must end
+  with "(proposal idea)" so the owner knows it is not something we already offer.
+
 ### 6. Calls and reminders
 List calls in the next 48 hours (status `call_scheduled`) for the dashboard. Calendar
 already reminds the owner by email; if an event is missing from the calendar, recreate it.
