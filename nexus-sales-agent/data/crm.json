@@ -569,6 +569,415 @@
         "whatsapp": "Hello Sculptor's Fitness team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your Google listing links to sculptorsindia.com, which still shows 'Coming soon'. We can finish it for you with class booking, phone-number check-in and renewal reminders, try it here: https://nexusbydil.com/demos/gym/ Could we show you in a 15-minute call this week?",
         "created": "2026-12-01T23:33+05:30"
       }
+    },
+    "cid:4468986625317087719": {
+      "id": "cid:4468986625317087719",
+      "name": "Aardvark Cafe",
+      "segment": "restaurant",
+      "category": "Restaurant & café",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "0461 233 0941",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=4468986625317087719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 3.9,
+      "reviews": 564,
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 564 Google reviews, 3.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "564 Google reviews but no website or online menu on the Google listing.",
+      "status": "no_email",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Aardvark Cafe, this is Team NEXUS by DIL from V.E. Road, Tuticorin. You have 564 Google reviews but no online menu linked on your listing, so people can't see your menu or order before they arrive. We build QR menu ordering with a live kitchen board, you can try it here: https://nexusbydil.com/demos/restaurant/ — could we show you in a 15-minute call this week?",
+        "created": "2026-12-02T08:07+05:30"
+      }
+    },
+    "cid:2381198902225789497": {
+      "id": "cid:2381198902225789497",
+      "name": "Live Fit Arena Fitness centre",
+      "segment": "gym",
+      "category": "Gym & fitness",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "0461 232 4360",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=2381198902225789497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 239,
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 239 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "239 Google reviews (4.7★), no website; memberships and class bookings likely handled by phone.",
+      "status": "no_email",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Live Fit Arena, this is Team NEXUS by DIL from V.E. Road, Tuticorin. You have 239 great Google reviews but no website, so new members can't see plans or book a class online. We build class booking, phone-number check-in and renewal reminders for gyms, you can try it here: https://nexusbydil.com/demos/gym/ — could we show you in a 15-minute call this week?",
+        "created": "2026-12-02T08:07+05:30"
+      }
+    },
+    "cid:9424476282707731572": {
+      "id": "cid:9424476282707731572",
+      "name": "Hi 5 CAR CARE",
+      "segment": "services",
+      "category": "Local services",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "095856 22855",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=9424476282707731572&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 204,
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 204 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "204 Google reviews at 4.9★ but no website; service bookings by phone.",
+      "status": "no_email",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Hi 5 Car Care, this is Team NEXUS by DIL from V.E. Road, Tuticorin. You have 204 Google reviews at 4.9★ but no website where customers can book a service slot. We build simple service booking and job tracking so customers book online and you see the day's cars on one screen: https://nexusbydil.com/services/saas-custom-software/ — could we show you in a 15-minute call this week?",
+        "created": "2026-12-02T08:07+05:30"
+      }
+    },
+    "cid:13641090885928945222": {
+      "id": "cid:13641090885928945222",
+      "name": "Trident Academy of Commerce",
+      "segment": "education",
+      "category": "Coaching & training",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "099425 72055",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=13641090885928945222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 93,
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 93 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "93 Google reviews at 4.9★, no website for batch details or admission enquiries.",
+      "status": "no_email",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Trident Academy of Commerce, this is Team NEXUS by DIL from V.E. Road, Tuticorin. You have 93 Google reviews at 4.9★ but no website where parents can see batches and timings or send an enquiry. We build simple coaching-centre websites with an enquiry tracker, you can see an example here: https://nexusbydil.com/demos/business-website/ — could we show you in a 15-minute call this week?",
+        "created": "2026-12-02T08:07+05:30"
+      }
+    },
+    "cid:518848261642694537": {
+      "id": "cid:518848261642694537",
+      "name": "DZeven Aesthetic Clinic",
+      "segment": "clinic",
+      "category": "Clinic",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "072787 07177",
+      "website": "http://www.dzeven.com/",
+      "maps_url": "https://maps.google.com/?cid=518848261642694537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 66,
+      "emails": [
+        "skincare@dzeven.com"
+      ],
+      "email_source": "own website (contact page)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: last updated ~2023",
+        "Busy: 66 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "Appointments are by phone only (two numbers on the site, no online booking); site footer still says © 2023.",
+      "status": "drafted",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        },
+        {
+          "at": "2026-12-02T10:02+05:30",
+          "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        }
+      ],
+      "draft": {
+        "subject": "Online appointments for DZeven Aesthetic Clinic",
+        "body": "Hello DZeven Aesthetic Clinic team,\n\nYour website lists two phone numbers for appointments, but there is no way for a patient to book a slot online.\n\nWe build simple online booking for clinics: patients pick a time on their phone, and your reception sees the day's list and live queue on one screen. You can try it like a patient would: https://nexusbydil.com/demos/clinic/\n\nWe are based on V.E. Road in Tuticorin and happy to meet you in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r7495313923277435218",
+        "created": "2026-12-02T10:02+05:30"
+      },
+      "thread_id": "1a23506103c5edc9"
+    },
+    "cid:2044926314938931570": {
+      "id": "cid:2044926314938931570",
+      "name": "Vinayaha Poly clinic",
+      "segment": "clinic",
+      "category": "Clinic",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "094870 51330",
+      "website": "http://www.vinayagapolyclinic.com/",
+      "maps_url": "https://maps.google.com/?cid=2044926314938931570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.2,
+      "reviews": 53,
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: site not loading",
+        "Busy: 53 Google reviews, 4.2★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "The website on the Google listing (vinayagapolyclinic.com) did not open when checked on 2 Dec 2026.",
+      "status": "no_email",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Vinayaha Poly Clinic, this is Team NEXUS by DIL from V.E. Road, Tuticorin. The website on your Google listing did not open when we tried it today, so patients searching online reach a dead link. We build clinic websites with online token booking and a live queue screen, you can try it here: https://nexusbydil.com/demos/clinic/ — could we show you in a 15-minute call this week?",
+        "created": "2026-12-02T08:07+05:30"
+      }
+    },
+    "cid:7827094142316432525": {
+      "id": "cid:7827094142316432525",
+      "name": "DREAM FITNESS STUDIO",
+      "segment": "gym",
+      "category": "Gym & fitness",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "088705 62913",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=7827094142316432525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5.0,
+      "reviews": 48,
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "insight": "Rated 5.0★ on 48 Google reviews but no website; memberships handled by phone.",
+      "status": "no_email",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Dream Fitness Studio, this is Team NEXUS by DIL from V.E. Road, Tuticorin. You have a perfect 5.0★ rating on Google but no website where new members can see plans or book a trial. We build class booking, check-in and renewal reminders for studios, you can try it here: https://nexusbydil.com/demos/gym/ — could we show you in a 15-minute call this week?",
+        "created": "2026-12-02T08:07+05:30"
+      }
+    },
+    "cid:15527326245402056832": {
+      "id": "cid:15527326245402056832",
+      "name": "KBR Builders",
+      "segment": "realestate",
+      "category": "Real estate",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "099440 80193",
+      "website": "https://kbrbuilders.in/",
+      "maps_url": "https://maps.google.com/?cid=15527326245402056832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 22,
+      "emails": [
+        "kbrbuilders2008@gmail.com"
+      ],
+      "email_source": "own website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: last updated ~2023"
+      ],
+      "insight": "Site still has placeholder 'Lorem Ipsum' text; no site-visit booking.",
+      "status": "drafted",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        },
+        {
+          "at": "2026-12-02T10:02+05:30",
+          "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        }
+      ],
+      "draft": {
+        "subject": "Site-visit booking for KBR Builders",
+        "body": "Hello KBR Builders team,\n\nYour website shows your recent projects well, but some sections still have placeholder \"Lorem Ipsum\" text and there is no way for a buyer to book a site visit.\n\nWe build builder websites with project listings, an EMI calculator, site-visit booking and a simple leads list so no enquiry gets missed. You can try it like a buyer would: https://nexusbydil.com/demos/real-estate/\n\nWe are based on V.E. Road in Tuticorin and happy to meet you in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r-1792550543220897290",
+        "created": "2026-12-02T10:02+05:30"
+      },
+      "thread_id": "1a235061271b93c0"
+    },
+    "cid:7703473600691651447": {
+      "id": "cid:7703473600691651447",
+      "name": "SK Builders",
+      "segment": "realestate",
+      "category": "Real estate",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "097896 92131",
+      "website": "http://www.skbuildersindia.com/",
+      "maps_url": "https://maps.google.com/?cid=7703473600691651447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 85,
+      "emails": [
+        "skbuilders.tn@gmail.com"
+      ],
+      "email_source": "own website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 85 Google reviews, 4.9★"
+      ],
+      "insight": "85 reviews at 4.9; estimate form but no site-visit booking or EMI calculator.",
+      "status": "drafted",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        },
+        {
+          "at": "2026-12-02T10:02+05:30",
+          "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        }
+      ],
+      "draft": {
+        "subject": "Turning SK Builders enquiries into site visits",
+        "body": "Hello SK Builders team,\n\n85 Google reviews at 4.9 stars, and your website already has a good estimate form. What it doesn't have yet is a way for a buyer to book a site visit or work out an EMI.\n\nWe could add site-visit booking, an EMI calculator and a simple leads pipeline so every estimate request is tracked to a meeting. You can try it like a buyer would: https://nexusbydil.com/demos/real-estate/\n\nWe are based on V.E. Road in Tuticorin and happy to meet you in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r5107676585048499238",
+        "created": "2026-12-02T10:02+05:30"
+      },
+      "thread_id": "1a2350614db36c14"
+    },
+    "cid:8529086048904096232": {
+      "id": "cid:8529086048904096232",
+      "name": "FRM Builders",
+      "segment": "realestate",
+      "category": "Real estate",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "phone": "097885 55100",
+      "website": "http://www.frmbuilders.in/",
+      "maps_url": "https://maps.google.com/?cid=8529086048904096232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 57,
+      "emails": [
+        "frmbuilders@gmail.com"
+      ],
+      "email_source": "own website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 57 Google reviews, 4.4★"
+      ],
+      "insight": "Quote form and WhatsApp, but no site-visit booking or EMI calculator; offices in Tuticorin and Chennai.",
+      "status": "drafted",
+      "added_on": "2026-12-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-02T10:01+05:30",
+          "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        },
+        {
+          "at": "2026-12-02T10:02+05:30",
+          "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        }
+      ],
+      "draft": {
+        "subject": "Site-visit booking for FRM Builders",
+        "body": "Hello FRM Builders team,\n\nYour website has a quote form and WhatsApp, but no way for a buyer to book a site visit or check an EMI before they call.\n\nWe build site-visit booking, an EMI calculator and a simple leads pipeline that sits alongside your current website, so enquiries from Tuticorin and Chennai are all tracked in one place. You can try it like a buyer would: https://nexusbydil.com/demos/real-estate/\n\nWe are based on V.E. Road in Tuticorin and happy to meet you in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
+        "gmail_draft_id": "r-8028788564147377934",
+        "created": "2026-12-02T10:02+05:30"
+      },
+      "thread_id": "1a2350616c4a8d9f"
     }
   },
   "searched": {
@@ -587,6 +996,9 @@
     },
     {
       "at": "2026-12-01T23:30+05:30"
+    },
+    {
+      "at": "2026-12-02T08:07+05:30"
     }
   ]
 }
