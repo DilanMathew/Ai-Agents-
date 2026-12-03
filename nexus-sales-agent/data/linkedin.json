@@ -9,6 +9,16 @@
       "text": "EY's AIdea of India 2026 report calls AI agents \"a digital workforce that never stops.\"\n\nThe same report is honest about the catch: agents can still get things wrong, and they work best with people supervising them. It also says getting value from them means redesigning how work is done, not just adding a tool.\n\nFor a clinic, salon, restaurant or coaching centre, that is good news. You don't need a big AI project. You need one agent that does one job well: answering patient questions at 10 pm, taking a booking, or following up on an enquiry. When something is unusual or sensitive, it hands over to a person.\n\nThat is how we build at NEXUS by DIL, an AI and software team in Tuticorin. Our agents plan the task, act only with the permissions they need, check their own work, and wait for a human to approve anything that matters.\n\nYou can see working examples for your type of business here: nexusbydil.com/demos\n\nWhat is one repetitive task in your business you would hand to an AI agent first?\n\n#AI #AgenticAI #SmallBusiness #Tuticorin #Thoothukudi",
       "first_comment": "Source: EY, The AIdea of India 2026: Agents and Digital Workforce https://www.ey.com/en_in/insights/ai/agentic-ai-india/agents-and-digital-workforce",
       "image_idea": "Screenshot of the 'Watch an agent work' panel on the nexusbydil.com home page (Plan, Retrieve, Act, Verify, Hand off steps)."
+    },
+    {
+      "date": "2026-12-03",
+      "status": "draft",
+      "topic": "Soket AI raises $27M led by IndiaAI Mission; open-weights EKA-1 model built for 22 Indian languages",
+      "source_title": "India leads Soket's $27M round after VCs doubted its AI model ambitions (TechCrunch, 1 Dec 2026)",
+      "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "text": "An Indian AI model that speaks 22 Indian languages just got a $27M boost from the IndiaAI Mission.\n\nBengaluru startup Soket AI has raised a $27M seed round, mostly from the government's IndiaAI Mission. Its EKA-1 model has open weights, so anyone can download and use it, and it was built to prioritise 22 Indian languages. It is small enough to run on a single laptop.\n\nWhy should a clinic, shop or coaching centre in Thoothukudi care? Because AI that understands Tamil and other Indian languages, and can run on your own machine, makes things like a customer-answering assistant cheaper and more practical for small businesses, not just big companies.\n\nAt NEXUS by DIL, an AI and software team in Tuticorin, we build exactly these tools: booking systems, simple business software and AI assistants that answer your customers' common questions, any time of day. You can see examples here: https://nexusbydil.com/demos/\n\nWould your customers use an AI assistant if it replied in Tamil? Tell us in the comments.\n\n#AI #IndiaAI #SmallBusiness #Tuticorin #Thoothukudi",
+      "first_comment": "Source: India leads Soket's $27M round after VCs doubted its AI model ambitions (TechCrunch) https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "image_idea": "Screenshot of the NEXUS restaurant demo's AI waiter answering a menu question, with the caption 'AI that speaks your customer's language'."
     }
   ]
 }
