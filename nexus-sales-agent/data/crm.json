@@ -41,7 +41,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Thoothukudi",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-01",
       "followups": 0,
       "history": [
@@ -52,6 +52,10 @@
         {
           "at": "2026-12-01T23:33+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
         }
       ],
       "insight": "1,000+ Google reviews; many courses (UPSC, TNPSC, SI, banking) means lots of batch/timing enquiry calls.",
@@ -81,7 +85,8 @@
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person",
           "Load their real course list and FAQs into the assistant before the first meeting so they see it answer their own questions (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-03"
     },
     "ChIJS_RnfnnvAzsRdJyomjLQPrM": {
       "id": "ChIJS_RnfnnvAzsRdJyomjLQPrM",
@@ -123,7 +128,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "restaurant in Thoothukudi",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-01",
       "followups": 0,
       "history": [
@@ -134,6 +139,10 @@
         {
           "at": "2026-12-01T23:33+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
         }
       ],
       "insight": "449 Google reviews; table bookings on the website go through a phone call.",
@@ -163,7 +172,8 @@
           "They own the code and data once paid",
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person"
         ]
-      }
+      },
+      "contacted_on": "2026-12-03"
     },
     "ChIJ13wQbU7vAzsRWY5hZlpLMKE": {
       "id": "ChIJ13wQbU7vAzsRWY5hZlpLMKE",
@@ -205,7 +215,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Thoothukudi",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-01",
       "followups": 0,
       "history": [
@@ -216,6 +226,10 @@
         {
           "at": "2026-12-01T23:33+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
         }
       ],
       "insight": "5.0 rating on 423 reviews; estimate requests come by phone and website form.",
@@ -245,7 +259,8 @@
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person",
           "Run the free \"3 AI ideas for your website\" tool for them and bring the results to the call"
         ]
-      }
+      },
+      "contacted_on": "2026-12-03"
     },
     "ChIJjTlZC5XvAzsRY2SgU5NuCiU": {
       "id": "ChIJjTlZC5XvAzsRY2SgU5NuCiU",
@@ -287,7 +302,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "beauty salon in Thoothukudi",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-01",
       "followups": 0,
       "history": [
@@ -298,6 +313,10 @@
         {
           "at": "2026-12-01T23:33+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
         }
       ],
       "insight": "358 reviews at 4.9; wide service list incl. bridal = busy appointment book.",
@@ -328,7 +347,8 @@
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person",
           "Reminder messages before each appointment to cut no-shows (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-03"
     },
     "ChIJncx7tGPvAzsRX6YfwAZpsRM": {
       "id": "ChIJncx7tGPvAzsRX6YfwAZpsRM",
@@ -370,7 +390,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Thoothukudi",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-01",
       "followups": 0,
       "history": [
@@ -381,6 +401,10 @@
         {
           "at": "2026-12-01T23:33+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
         }
       ],
       "insight": "NEET/JEE/CA coaching, just opened a new branch; parent updates and admission enquiries across branches.",
@@ -410,7 +434,8 @@
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person",
           "Set it up for both branches at once, with each branch seeing its own enquiries (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-03"
     },
     "ChIJ_159njfvAzsRyNviZdgRhvg": {
       "id": "ChIJ_159njfvAzsRyNviZdgRhvg",
@@ -447,7 +472,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-01",
       "followups": 0,
       "history": [
@@ -458,6 +483,10 @@
         {
           "at": "2026-12-01T23:33+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "insight": "24/7 service, packages Kashmir to Bali, 414 reviews; enquiries at all hours.",
@@ -784,8 +813,10 @@
       "maps_url": "https://maps.google.com/?cid=4468986625317087719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
       "rating": 3.9,
       "reviews": 564,
-      "emails": [],
-      "email_source": null,
+      "emails": [
+        "anjmot@gmail.com"
+      ],
+      "email_source": "Owner's own email sent from nexusbydil@gmail.com on 2026-12-03",
       "score": 95,
       "priority": "High",
       "reasons": [
@@ -795,13 +826,17 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "insight": "564 Google reviews but no website or online menu on the Google listing.",
-      "status": "no_email",
+      "status": "contacted",
       "added_on": "2026-12-02",
       "followups": 0,
       "history": [
         {
           "at": "2026-12-02T10:01+05:30",
           "event": "Picked by 2 Dec scheduled run; record restored from dashboard (run could not push)"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner wrote and sent their own email to anjmot@gmail.com on 2026-12-03 (Gmail Sent); now tracked for replies/follow-ups"
         }
       ],
       "draft": {
@@ -827,7 +862,9 @@
           "Owner can edit the website text themselves, no need to call us for small changes",
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person"
         ]
-      }
+      },
+      "contacted_on": "2026-12-03",
+      "thread_id": "1a23b420b4c10dbb"
     },
     "cid:2381198902225789497": {
       "id": "cid:2381198902225789497",
@@ -1029,7 +1066,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "insight": "Appointments are by phone only (two numbers on the site, no online booking); site footer still says © 2023.",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-02",
       "followups": 0,
       "history": [
@@ -1040,6 +1077,10 @@
         {
           "at": "2026-12-02T10:02+05:30",
           "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "draft": {
@@ -1209,7 +1250,7 @@
         "Weak website: last updated ~2023"
       ],
       "insight": "Site still has placeholder 'Lorem Ipsum' text; no site-visit booking.",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-02",
       "followups": 0,
       "history": [
@@ -1220,6 +1261,10 @@
         {
           "at": "2026-12-02T10:02+05:30",
           "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "draft": {
@@ -1274,7 +1319,7 @@
         "Busy: 85 Google reviews, 4.9★"
       ],
       "insight": "85 reviews at 4.9; estimate form but no site-visit booking or EMI calculator.",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-02",
       "followups": 0,
       "history": [
@@ -1285,6 +1330,10 @@
         {
           "at": "2026-12-02T10:02+05:30",
           "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "draft": {
@@ -1339,7 +1388,7 @@
         "Busy: 57 Google reviews, 4.4★"
       ],
       "insight": "Quote form and WhatsApp, but no site-visit booking or EMI calculator; offices in Tuticorin and Chennai.",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-02",
       "followups": 0,
       "history": [
@@ -1350,6 +1399,10 @@
         {
           "at": "2026-12-02T10:02+05:30",
           "event": "First email drafted in Gmail (verified claims; corrected where the run's claim was wrong)"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "draft": {
@@ -1421,7 +1474,7 @@
         "Busy: 58 Google reviews, 5★"
       ],
       "found_by": "builders and developers in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-03",
       "followups": 0,
       "history": [
@@ -1432,6 +1485,10 @@
         {
           "at": "2026-12-03T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "insight": "Site says 'We arrange site visits' but has no way to book one online; 'Plot for Sale' cards have no size or location details.",
@@ -1501,7 +1558,7 @@
         "Location: Tuticorin"
       ],
       "found_by": "builders and developers in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-03",
       "followups": 0,
       "history": [
@@ -1512,6 +1569,10 @@
         {
           "at": "2026-12-03T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "insight": "Site lists 3 houses for sale but 'Buy Now' only links to the contact page; no site-visit booking.",
@@ -1582,7 +1643,7 @@
         "Location: Tuticorin"
       ],
       "found_by": "builders and developers in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-03",
       "followups": 0,
       "history": [
@@ -1593,6 +1654,10 @@
         {
           "at": "2026-12-03T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-04T08:07+05:30",
+          "event": "Owner discarded the draft (draft found in Gmail Trash, nothing sent)"
         }
       ],
       "insight": "Website footer still says 2024; enquiries only via a quote form or phone/WhatsApp.",
@@ -2114,6 +2179,710 @@
           "Free '3 AI ideas for your website' tool on nexusbydil.com"
         ]
       }
+    },
+    "ChIJ-7dWF-nvAzsRLGJ5GeSiOP0": {
+      "id": "ChIJ-7dWF-nvAzsRLGJ5GeSiOP0",
+      "name": "Sugam physiotherapy centre",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Physical therapist",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "2solai complex, 6, Vadakku Radha Veedhi, near rasi kalyanamandabam, Tuticorin Melur, Thoothukudi, Tamil Nadu 628002",
+      "phone": "088074 59445",
+      "phone_intl": "+91 88074 59445",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=18246512990855193132&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 645,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 645 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "physiotherapy clinic in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "645 Google reviews (4.9) but no website on the listing; appointments likely by phone.",
+      "draft": {
+        "whatsapp": "Hello Sugam Physiotherapy team, this is NEXUS by DIL, a software team in Tuticorin. With 645 Google reviews you are clearly busy, but there is no website, so appointments likely come only by phone. We build online token booking with a live queue screen for clinics - try it like a patient would: https://nexusbydil.com/demos/clinic/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online token booking with a live queue screen and a reception dashboard, plus a simple clinic website.",
+        "what_is_needed": "645 reviews show a busy centre, but there is no website and appointments likely run by phone only.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy clinic (645 reviews) with nothing online yet: booking system plus website, with likely follow-on work (reminders, patient records)."
+        },
+        "client_payback": "Patients book a slot themselves and see the queue, so fewer calls at the desk and less waiting-room crowding.",
+        "demand_now": "Very busy Google listing (645 reviews, 4.9) with no website to send patients to.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A physiotherapy centre runs on repeat appointments; managing them by phone gets harder as it grows."
+        },
+        "premium": [
+          "Free working demo for their exact business type before they pay anything: https://nexusbydil.com/demos/clinic/",
+          "Local Tuticorin team who can meet in person",
+          "They own the code and data once paid",
+          "WhatsApp reminder before each session (proposal idea)"
+        ]
+      }
+    },
+    "ChIJne7YFZbvAzsRXmNOnlJJdeU": {
+      "id": "ChIJne7YFZbvAzsRXmNOnlJJdeU",
+      "name": "Gnanam Bakery",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "Palayamkottai Rd, Pudugramam, Thoothukudi, Tamil Nadu 628002",
+      "phone": "0461 233 4415",
+      "phone_intl": "+91 461 233 4415",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16534202226152727390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 605,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 605 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "605 Google reviews (4.5) on Palayamkottai Road but no website; cake and snack orders likely by phone or in person.",
+      "draft": {
+        "whatsapp": "Hello Gnanam Bakery team, this is NEXUS by DIL, a software team in Tuticorin. You have 605 Google reviews but no website, so customers can't see your menu or order before they come. We build simple online menus and ordering for bakeries and cafes - try it like a customer would: https://nexusbydil.com/demos/restaurant/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "A mobile-friendly website with the menu, and QR menu / pre-ordering for cakes and snacks.",
+        "what_is_needed": "Popular bakery (605 reviews) with no website or online menu.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website plus ordering; steady business that could add order tracking later."
+        },
+        "client_payback": "Customers see the menu and order cakes ahead, so fewer phone calls and fewer missed orders.",
+        "demand_now": "Busy listing with 605 reviews and nothing online beyond Google.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Cake pre-orders are common for bakeries and are likely handled by phone today."
+        },
+        "premium": [
+          "Free working demo for their exact business type before they pay anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, menu and branding on it in weeks; owner can edit the text",
+          "Local Tuticorin team who can meet in person",
+          "Free '3 AI ideas for your website' tool on nexusbydil.com"
+        ]
+      }
+    },
+    "ChIJ19drGpTvAzsRyoqNKHa_gek": {
+      "id": "ChIJ19drGpTvAzsRyoqNKHa_gek",
+      "name": "Wonder Decors & Events",
+      "segment": "services",
+      "demo": "website",
+      "category": "travel agency",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "40, Telegraph Office Rd, near Anthoniyar Kovil Street, Shanmugapuram, Thoothukudi, Tamil Nadu 628002",
+      "phone": "098943 88644",
+      "phone_intl": "+91 98943 88644",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16825940197040294602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 385,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 385 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event management in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "385 Google reviews (4.8) but no website; event enquiries likely by phone and WhatsApp.",
+      "draft": {
+        "whatsapp": "Hello Wonder Decors & Events team, this is NEXUS by DIL, a software team in Tuticorin. You have 385 Google reviews but no website to show your decoration work. We build websites with a photo gallery and an enquiry tracker so no event booking gets lost - see what we build: https://nexusbydil.com/services/saas-custom-software/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Website with a gallery of past events plus an enquiry and booking tracker for event dates.",
+        "what_is_needed": "Well-reviewed decorator (385 reviews) with no website to show work or take enquiries.",
+        "profit": {
+          "rating": "High",
+          "why": "Website plus enquiry/booking tool; events business likely to want gallery updates and more later."
+        },
+        "client_payback": "Couples and families see past work online and send enquiries that are tracked, so fewer lost leads.",
+        "demand_now": "Strong reviews but no place online to show the decorations; wedding season demand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Decorators sell on photos of past work; a gallery site is a key sales tool."
+        },
+        "premium": [
+          "Free working demos at https://nexusbydil.com/demos/",
+          "Local Tuticorin team who can meet in person",
+          "Their name and branding on it in weeks; owner can edit the text",
+          "They own the code and data once paid"
+        ]
+      }
+    },
+    "ChIJC3jGorzvAzsRzkpcoBn0ZE8": {
+      "id": "ChIJC3jGorzvAzsRzkpcoBn0ZE8",
+      "name": "Dharshini Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "Damodhara Nagar Main Rd, Thoothukudi, Tamil Nadu 628001",
+      "phone": "096295 19724",
+      "phone_intl": "+91 96295 19724",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=5720965817569135310&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 356,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 356 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "356 Google reviews (4.9) but no website; class bookings likely by phone.",
+      "draft": {
+        "whatsapp": "Hello Dharshini Driving School team, this is NEXUS by DIL, a software team in Tuticorin. You have 356 Google reviews but no website, so new learners can only call to ask about courses and slots. We build simple sites with online class booking and enquiry tracking - see what we build: https://nexusbydil.com/services/saas-custom-software/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "A website with course details and online booking of driving slots, plus an admin view of learners and dates.",
+        "what_is_needed": "Busy school (356 reviews) with no website; bookings and enquiries likely by phone only.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website plus booking tool; small but clear scope."
+        },
+        "client_payback": "Learners book slots themselves and the school sees the day's schedule at a glance, fewer calls to handle.",
+        "demand_now": "356 reviews show steady demand, with nothing online beyond Google.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The school works today by phone; online booking saves time as it grows."
+        },
+        "premium": [
+          "Free working demos at https://nexusbydil.com/demos/",
+          "Local Tuticorin team who can meet in person",
+          "They own the code and data once paid",
+          "SMS/WhatsApp reminder before each class (proposal idea)"
+        ]
+      }
+    },
+    "ChIJYZAr-1zvAzsR7EoZyr8dfPc": {
+      "id": "ChIJYZAr-1zvAzsR7EoZyr8dfPc",
+      "name": "Nithin Physiotherapy Centre",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Doctor",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "3, Street Number 1, Pudukudi, 3rd Mile, Thoothukudi, Tamil Nadu 628008",
+      "phone": "098431 59385",
+      "phone_intl": "+91 98431 59385",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=17833161334046935788&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 324,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 324 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "physiotherapy clinic in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "324 Google reviews with a 5.0 rating but no website; appointments likely by phone.",
+      "draft": {
+        "whatsapp": "Hello Nithin Physiotherapy team, this is NEXUS by DIL, a software team in Tuticorin. 324 Google reviews at 5.0 is excellent, but there is no website, so patients likely book only by phone. We build online token booking with a live queue screen for clinics - try it like a patient would: https://nexusbydil.com/demos/clinic/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online token booking with a live queue screen and reception dashboard, plus a clinic website.",
+        "what_is_needed": "Highly rated centre (324 reviews, 5.0) with no website; appointments likely by phone.",
+        "profit": {
+          "rating": "High",
+          "why": "Booking system plus website for a busy clinic, with likely follow-on work."
+        },
+        "client_payback": "Patients pick a slot themselves, fewer calls and less waiting at the centre.",
+        "demand_now": "Strong reputation online but nowhere to book or read about treatments.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Physiotherapy runs on repeat sessions; booking by phone does not scale well."
+        },
+        "premium": [
+          "Free working demo for their exact business type before they pay anything: https://nexusbydil.com/demos/clinic/",
+          "Local Tuticorin team who can meet in person",
+          "They own the code and data once paid",
+          "Free '3 AI ideas for your website' tool on nexusbydil.com"
+        ]
+      }
+    },
+    "ChIJDZ65E3vvAzsR43MV3ajPudw": {
+      "id": "ChIJDZ65E3vvAzsR43MV3ajPudw",
+      "name": "Veva's Bakehouse",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "119 /A St.Antonys, Church St, Shanmugapuram, Thoothukudi, Tamil Nadu 628002",
+      "phone": "090037 89522",
+      "phone_intl": "+91 90037 89522",
+      "website": "https://www.instagram.com/vevasbakehouse?igsh=MThkNTllaG9ndHZt",
+      "maps_url": "https://maps.google.com/?cid=15904971883206243299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 315,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Only a social/directory page, no website",
+        "Busy: 315 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "315 Google reviews (4.9); the Google listing's website link goes to their Instagram page, not a website.",
+      "draft": {
+        "whatsapp": "Hello Veva's Bakehouse team, this is NEXUS by DIL, a software team in Tuticorin. Your Google listing has 315 reviews but its website link goes to Instagram, so cake orders likely come through DMs and calls. We build simple online catalogues where customers pick a cake and place an order - try it like a customer would: https://nexusbydil.com/demos/retail-store/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "An online catalogue with cart and order tracking for cakes and bakes, linked from Instagram.",
+        "what_is_needed": "Listing links to Instagram only; orders likely taken through DMs and calls.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue and orders site; owner already active online, so likely ready to buy."
+        },
+        "client_payback": "Customers order with full details in one place, fewer back-and-forth messages and missed orders.",
+        "demand_now": "315 reviews and an active Instagram show demand, but no proper ordering page.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A home-style bakery lives on custom orders, which are hard to track in DMs."
+        },
+        "premium": [
+          "Free working demo for their exact business type before they pay anything: https://nexusbydil.com/demos/retail-store/",
+          "Their name, menu and branding on it in weeks; owner can edit the text",
+          "Local Tuticorin team who can meet in person",
+          "Free '3 AI ideas for your website' tool on nexusbydil.com"
+        ]
+      }
+    },
+    "ChIJt7b4Sb_vAzsR0nwdn9BERy4": {
+      "id": "ChIJt7b4Sb_vAzsR0nwdn9BERy4",
+      "name": "Rajesh Heavy Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "51/5a, 2nd St, Subbiah Puram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "099449 70977",
+      "phone_intl": "+91 99449 70977",
+      "website": "http://www.rajeshdrivingschool.com/",
+      "maps_url": "https://maps.google.com/?cid=3334709711904537810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 454,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "singhdivyam772@gmail.com"
+        ]
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 454 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "Email on the listed website (singhdivyam772@gmail.com) belongs to a different Delhi driving school; not used"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "454 Google reviews (4.9), but the website on the Google listing (rajeshdrivingschool.com) is the site of a different Rajesh Driving School in Vasant Kunj, New Delhi.",
+      "draft": {
+        "whatsapp": "Hello Rajesh Heavy Driving School team, this is NEXUS by DIL, a software team in Tuticorin. We noticed the website on your Google listing opens a different Rajesh Driving School in New Delhi, so your 454 reviewers may land on the wrong page. We can build your own site with course details and online slot booking - see what we build: https://nexusbydil.com/services/saas-custom-software/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Their own website with heavy-vehicle course details and online slot booking, and fix the Google listing link.",
+        "what_is_needed": "The Google listing's website link opens a Delhi driving school's site, so customers see the wrong business.",
+        "profit": {
+          "rating": "High",
+          "why": "Clear, urgent problem that is easy to explain; website plus booking tool for a busy school (454 reviews)."
+        },
+        "client_payback": "People who find them on Google reach the right school and can enquire or book, instead of leaving.",
+        "demand_now": "The wrong website is live on their listing right now.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Their Google listing currently sends visitors to another business."
+        },
+        "premium": [
+          "Free working demos at https://nexusbydil.com/demos/",
+          "Local Tuticorin team who can meet in person",
+          "They own the code and data once paid",
+          "Help correcting the website link on their Google listing (proposal idea)"
+        ]
+      }
+    },
+    "ChIJ72F_eWrvAzsRh1pjVRr5rs8": {
+      "id": "ChIJ72F_eWrvAzsRh1pjVRr5rs8",
+      "name": "Pinky Blush Makeup Tuticorin",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Make-up artist",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "38/A5, Mela Shanmugapuram 1st St, West Shanmugapuram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "093429 78207",
+      "phone_intl": "+91 93429 78207",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=14965172503295777415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 90,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 90 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bridal makeup studio in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "90 Google reviews with a 5.0 rating but no website; bridal bookings likely by phone or WhatsApp.",
+      "draft": {
+        "whatsapp": "Hello Pinky Blush Makeup team, this is NEXUS by DIL, a software team in Tuticorin. 90 Google reviews at 5.0 is lovely, but there is no website, so brides likely book by phone or WhatsApp. We build booking pages where clients pick a service, date and slot - try it like a customer would: https://nexusbydil.com/demos/salon-booking/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online booking by service, date and slot with a staff calendar, plus a portfolio page.",
+        "what_is_needed": "Top-rated makeup studio with no website; bookings likely by phone/WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Booking site for a small studio; good fit, smaller build."
+        },
+        "client_payback": "Clients book dates themselves, so fewer double bookings in wedding season.",
+        "demand_now": "Wedding season and a perfect 5.0 rating, but nowhere to book online.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Bridal makeup depends on locking in dates early."
+        },
+        "premium": [
+          "Free working demo for their exact business type before they pay anything: https://nexusbydil.com/demos/salon-booking/",
+          "Their name, services and branding on it in weeks; owner can edit the text",
+          "Local Tuticorin team who can meet in person",
+          "Free '3 AI ideas for your website' tool on nexusbydil.com"
+        ]
+      }
+    },
+    "ChIJ6d4i1gnvAzsR_JCn54VTqu8": {
+      "id": "ChIJ6d4i1gnvAzsR_JCn54VTqu8",
+      "name": "Annai Audios and event management",
+      "segment": "services",
+      "demo": "website",
+      "category": "travel agency",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "79B, 1, Poobalarayerpuram 5th St, main, Therepuram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "073589 66427",
+      "phone_intl": "+91 73589 66427",
+      "website": "https://www.instagram.com/annai_audios_events?stkn=a3hqd2xldGsxMDJj",
+      "maps_url": "https://maps.google.com/?cid=17269707555687862524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 165,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Only a social/directory page, no website",
+        "Busy: 165 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event management in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "165 Google reviews with a 5.0 rating; the Google listing's website link goes to their Instagram page, not a website.",
+      "draft": {
+        "whatsapp": "Hello Annai Audios team, this is NEXUS by DIL, a software team in Tuticorin. Your Google listing has 165 five-star reviews but its website link goes to Instagram, so event enquiries likely arrive by DMs and calls. We build websites with an enquiry and booking tracker so no event date is missed - see what we build: https://nexusbydil.com/services/saas-custom-software/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "A website with services and past events plus an enquiry and date-booking tracker.",
+        "what_is_needed": "Listing links to Instagram only; enquiries likely through DMs and calls.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website plus enquiry tracker; events business that may want more later."
+        },
+        "client_payback": "Every enquiry and booked date is in one place, so fewer clashes and lost enquiries.",
+        "demand_now": "165 five-star reviews but no proper website.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They get work today through Instagram; a site and tracker make it easier to handle."
+        },
+        "premium": [
+          "Free working demos at https://nexusbydil.com/demos/",
+          "Local Tuticorin team who can meet in person",
+          "They own the code and data once paid",
+          "Their name and branding on it in weeks; owner can edit the text"
+        ]
+      }
+    },
+    "ChIJb4BI7abvAzsRyMPxjvgSIVc": {
+      "id": "ChIJb4BI7abvAzsRyMPxjvgSIVc",
+      "name": "Maya Bridal Studio",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Make-up artist",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "7C, Jeyaraj Rd, opposite Aravind Eye Hospital, Meenakshipuram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "090257 32613",
+      "phone_intl": "+91 90257 32613",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=6278320214290580424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 76,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 76 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bridal makeup studio in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-04",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-04T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-04T08:09+05:30",
+          "event": "No public email found; WhatsApp opener and proposal brief written for owner"
+        }
+      ],
+      "insight": "76 Google reviews with a 5.0 rating but no website; bridal bookings likely by phone or WhatsApp.",
+      "draft": {
+        "whatsapp": "Hello Maya Bridal Studio team, this is NEXUS by DIL, a software team in Tuticorin. You have 76 five-star Google reviews but no website, so brides likely book by phone or WhatsApp. We build booking pages where clients choose a service, date and slot - try it like a customer would: https://nexusbydil.com/demos/salon-booking/ - could we show you in a 15-minute call?",
+        "created": "2026-12-04T08:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online booking by service, date and slot with a staff calendar, plus a portfolio page.",
+        "what_is_needed": "Top-rated bridal studio with no website; bookings likely by phone/WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Booking site for a small studio; good fit, smaller build."
+        },
+        "client_payback": "Clients book dates themselves, so fewer double bookings in wedding season.",
+        "demand_now": "Wedding season and a perfect 5.0 rating with nowhere to book online.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Bridal studios depend on locking in dates early."
+        },
+        "premium": [
+          "Free working demo for their exact business type before they pay anything: https://nexusbydil.com/demos/salon-booking/",
+          "Their name, services and branding on it in weeks; owner can edit the text",
+          "Local Tuticorin team who can meet in person",
+          "Free '3 AI ideas for your website' tool on nexusbydil.com"
+        ]
+      }
     }
   },
   "searched": {
@@ -2132,7 +2901,15 @@
     "handloom store in Thoothukudi": "2026-12-03",
     "builders and developers in Thoothukudi": "2026-12-03",
     "tuition centre in Thoothukudi": "2026-12-03",
-    "car service centre in Thoothukudi": "2026-12-03"
+    "car service centre in Thoothukudi": "2026-12-03",
+    "physiotherapy clinic in Thoothukudi": "2026-12-04",
+    "bridal makeup studio in Thoothukudi": "2026-12-04",
+    "bakery in Thoothukudi": "2026-12-04",
+    "yoga studio in Thoothukudi": "2026-12-04",
+    "mobile shop in Thoothukudi": "2026-12-04",
+    "driving school in Thoothukudi": "2026-12-04",
+    "event management in Thoothukudi": "2026-12-04",
+    "diagnostic lab in Thoothukudi": "2026-12-04"
   },
   "runs": [
     {
@@ -2146,6 +2923,9 @@
     },
     {
       "at": "2026-12-03T08:06+05:30"
+    },
+    {
+      "at": "2026-12-04T08:06+05:30"
     }
   ]
 }
