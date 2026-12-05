@@ -2883,6 +2883,781 @@
           "Free '3 AI ideas for your website' tool on nexusbydil.com"
         ]
       }
+    },
+    "ChIJM2h10ZzvAzsREMk969d2ujQ": {
+      "id": "ChIJM2h10ZzvAzsREMk969d2ujQ",
+      "name": "Omega Interior",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "112/1, Muthu Krishna Puram, 2nd Street, Tuticorin Kelur, Near SS Pillai Market, Kandhasamy Puram, Thoothukudi, Tamil Nadu 628002",
+      "phone": "095665 53011",
+      "phone_intl": "+91 95665 53011",
+      "website": "https://omegainteriors.in/",
+      "maps_url": "https://maps.google.com/?cid=3799479905377175824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 183,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2022,
+        "emails": [
+          "omegainteriordesigner@gmail.com",
+          "omegainteriordesigner@gmail.com.com"
+        ]
+      },
+      "emails": [
+        "omegainteriordesigner@gmail.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: last updated ~2022",
+        "Busy: 183 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Site-visit bookings for Omega Interiors",
+        "body": "Hello Omega Interiors team,\n\n183 Google reviews at 4.9 stars is a great record, but your website footer still says © 2022.\n\nWe could refresh it into a fast, mobile-friendly site with your latest projects, a simple \"book a site visit\" form, and an enquiries inbox so no lead gets lost on WhatsApp. You can try a working example like a customer would: https://nexusbydil.com/demos/business-website/\n\nWe are based on V.E. Road in Tuticorin, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r5685305118035511000",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "thread_id": "1a2441137456e817",
+      "insight": "183 Google reviews at 4.9★, but the website footer still says © 2022; enquiries go by phone/WhatsApp.",
+      "brief": {
+        "what_we_build": "A refreshed, mobile-friendly business website with a project gallery, site-visit booking and an enquiries inbox.",
+        "what_is_needed": "The site has not been updated since 2022 (footer) and has no online site-visit booking.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy, well-rated firm (183 reviews) with a site already, so they value the web; likely follow-on work like a quote/lead tracker."
+        },
+        "client_payback": "Fewer enquiries lost in WhatsApp and calls, and a current portfolio that helps convert people who find them on Google.",
+        "demand_now": "183 reviews at 4.9★ shows steady demand, but the website looks dated against that reputation.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Interior jobs are high-value and people check the website before calling, so a dated site likely costs leads."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Owner can edit text and photos",
+          "You own the code and data once paid",
+          "Local Tuticorin team that can meet in person"
+        ]
+      }
+    },
+    "ChIJPYHppWnvAzsRvzVSWaymcYo": {
+      "id": "ChIJPYHppWnvAzsRvzVSWaymcYo",
+      "name": "Saran Modular Kitchen and Interior Works",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "Sundaram Arulraj Hospital, 948/4, opposite Thoothukudi, KVK Nagar, Muthukrishna Nagar, Thoothukudi, Tamil Nadu 628002",
+      "phone": "098945 56956",
+      "phone_intl": "+91 98945 56956",
+      "website": "https://saraninterior.com/",
+      "maps_url": "https://maps.google.com/?cid=9975937908765504959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 58,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2022,
+        "emails": [
+          "m.saraninterior@gmail.com"
+        ]
+      },
+      "emails": [
+        "m.saraninterior@gmail.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: last updated ~2022",
+        "Busy: 58 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "A fresher website for Saran Interiors",
+        "body": "Hello Saran Interiors team,\n\nYour customers rate you 4.8 stars on Google, but the website footer still shows © 2022.\n\nWe could update it with your recent kitchens and wardrobes, a site-visit booking form, and an enquiries inbox you can follow up from, all on a fast, mobile-friendly site you can edit yourself. You can try a working example like a customer would: https://nexusbydil.com/demos/business-website/\n\nWe are based in Tuticorin too, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-4455889432664786669",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "thread_id": "1a244113856bf68c",
+      "insight": "4.8★ on Google (58 reviews) but the website footer still shows © 2022.",
+      "brief": {
+        "what_we_build": "An updated business website with project gallery, site-visit booking and an enquiries inbox.",
+        "what_is_needed": "Website last updated around 2022 (footer); estimates are requested through a basic form.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Established 15-year firm with an existing site; a refresh plus lead tracking is a moderate build."
+        },
+        "client_payback": "Every estimate request lands in one inbox with follow-up status, so fewer jobs are lost.",
+        "demand_now": "Good reviews and an active estimate form, but a dated site.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already get work through reviews and referrals; a better site likely helps convert more."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Owner can edit text",
+          "You own the code and data once paid",
+          "Local Tuticorin team"
+        ]
+      }
+    },
+    "ChIJV160VI_vAzsRIhsmIDiYCno": {
+      "id": "ChIJV160VI_vAzsRIhsmIDiYCno",
+      "name": "Modular kitchen and Interior Design Cupboard Works in Tuticorin Ganesh Interior",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "5/103 Athimarapatti Main Road, Chooka Lingam Compound, Third St, Subash nagar, Athimarapatti, Thoothukudi, Tamil Nadu 628005",
+      "phone": "082487 26299",
+      "phone_intl": "+91 82487 26299",
+      "website": "http://sriganeshinterior.in/",
+      "maps_url": "https://maps.google.com/?cid=8794008589219273506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 93,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "shanmuganathan50@gmail.com"
+        ]
+      },
+      "emails": [
+        "shanmuganathan50@gmail.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 93 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Online site-visit booking for Ganesh Interiors",
+        "body": "Hello Ganesh Interiors team,\n\nYou have 93 Google reviews at 4.8 stars, yet a customer who finds your website can only call or ask for a quote; there is no way to book a site visit online.\n\nWe could add online site-visit booking, a project gallery and an enquiries inbox that shows every lead and its status, so quotes don't slip through. You can try a working example like a customer would: https://nexusbydil.com/demos/business-website/\n\nWe are based in Tuticorin, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8398050582623287676",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "thread_id": "1a244113bdd97176",
+      "insight": "93 Google reviews at 4.8★; website offers call or 'Get a Quote' only, no online site-visit booking.",
+      "brief": {
+        "what_we_build": "Site-visit booking and an enquiries/quote tracker added to their website, plus a project gallery.",
+        "what_is_needed": "No online booking for site visits; quotes requested by phone or form with no visible tracking.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Busy local firm; booking plus a simple lead pipeline is a focused build with room for an admin tool later."
+        },
+        "client_payback": "Quote requests and site visits are tracked in one place, so fewer leads go cold.",
+        "demand_now": "93 reviews at 4.8★ shows regular new customers.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Every job starts with a site visit; making that easy likely brings more jobs."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "You own the code and data once paid",
+          "Local Tuticorin team that can meet in person",
+          "Free '3 AI ideas for your website' tool on our home page"
+        ]
+      }
+    },
+    "ChIJEyfispXvAzsRd1dOk9vjgOU": {
+      "id": "ChIJEyfispXvAzsRd1dOk9vjgOU",
+      "name": "Thirumala Interior | Curtains in Thoothukudi | Mosquito Net Thoothukudi",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "51/2, Toovipuram 3rd Street Kirubai Nagar, Opp. to Pathirakali Amman Koil near 500m from Tuticorin Central Bus Stand, Toovipuram, Thoothukudi, Tamil Nadu 628001",
+      "phone": "099446 61999",
+      "phone_intl": "+91 99446 61999",
+      "website": "https://www.thirumalainterior.com/",
+      "maps_url": "https://maps.google.com/?cid=16537468363913189239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 45,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2020,
+        "emails": [
+          "contact@thirumalainterior.com",
+          "thirumalainterior1@gmail.com"
+        ]
+      },
+      "emails": [
+        "contact@thirumalainterior.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: last updated ~2020",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Online booking for Thirumala Interior",
+        "body": "Hello Thirumala Interior team,\n\nYour website lists many services, from curtains to mosquito nets, but customers can't book a measurement or site visit online; it is phone or enquiry form only.\n\nWe could add online booking by service and time slot, plus an enquiries inbox that tracks each customer until the job is done. You can try a working example like a customer would: https://nexusbydil.com/demos/business-website/\n\nWe are based in Tuticorin, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8133243045398574422",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "thread_id": "1a244113def98680",
+      "insight": "Website lists many services (curtains, mosquito nets, interiors) but bookings are phone or enquiry form only.",
+      "brief": {
+        "what_we_build": "Online booking by service and slot, with an enquiry tracker, on a refreshed website.",
+        "what_is_needed": "No online booking for measurement or site visits; many service lines handled by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Many service lines means a booking + tracking tool with likely follow-on work."
+        },
+        "client_payback": "Customers book themselves, and staff see every job from enquiry to fitting in one place.",
+        "demand_now": "45 Google reviews at 4.9★ near the central bus stand; steady walk-in and call traffic likely.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Many small jobs booked by phone are easy to miss; a booking tool likely saves calls."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Owner can edit text",
+          "You own the code and data once paid",
+          "Local Tuticorin team"
+        ]
+      }
+    },
+    "ChIJuYnzry-RAzsRQNfw0lpKoPk": {
+      "id": "ChIJuYnzry-RAzsRQNfw0lpKoPk",
+      "name": "Catwalk Beauty Parlour",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "#208/5, RSP Complex, 2nd Floor, West, N Car St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "097897 74984",
+      "phone_intl": "+91 97897 74984",
+      "website": "https://catwalkbeautyparlour.lyzoo.co.in/",
+      "maps_url": "https://maps.google.com/?cid=17987458665664272192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 200,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "catwalkparlour@gmail.com"
+        ]
+      },
+      "emails": [
+        "catwalkparlour@gmail.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 65,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Busy: 200 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Tiruchendur",
+      "status": "drafted",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Online appointments for Catwalk Beauty Parlour",
+        "body": "Hello Catwalk Beauty Parlour team,\n\nWith 200 Google reviews, you are clearly busy, but customers still have to call to book; your web page has no online booking.\n\nWe could set up online booking by service and time slot, with a staff calendar, so bridal and salon bookings come in even after hours. You can try it like a customer would: https://nexusbydil.com/demos/salon-booking/\n\nWe are based in Tuticorin, close to Tiruchendur, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r7099406358103611239",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "thread_id": "1a244113ff7af6e3",
+      "insight": "200 Google reviews, but only a directory-style web page with no online booking; bookings by phone.",
+      "brief": {
+        "what_we_build": "Salon online booking by service, stylist and slot, with a staff calendar, on their own website.",
+        "what_is_needed": "Bookings are by phone; their only web page is a directory listing page with no booking.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Busy parlour plus academy; booking system with likely later add-ons for academy enquiries."
+        },
+        "client_payback": "Bookings come in after hours and fewer missed calls mean fewer lost appointments, especially bridal bookings.",
+        "demand_now": "200 Google reviews show a busy parlour in a temple town with steady wedding demand (likely).",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A salon runs on appointments; phone-only booking likely loses some."
+        },
+        "premium": [
+          "Try the salon booking demo before paying anything",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Academy course enquiry form (proposal idea)"
+        ]
+      }
+    },
+    "ChIJl9695pfvAzsRUg6OsAw2mHA": {
+      "id": "ChIJl9695pfvAzsRUg6OsAw2mHA",
+      "name": "Royal Furniture",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Furniture store",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "VE Rd, Thoothukudi, Tamil Nadu 628002",
+      "phone": "0461 232 5623",
+      "phone_intl": "+91 461 232 5623",
+      "website": "https://www.royalfurniture.in/",
+      "maps_url": "https://maps.google.com/?cid=8113294156837555794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.1,
+      "reviews": 137,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@royalfurniture.in"
+        ]
+      },
+      "emails": [
+        "info@royalfurniture.in"
+      ],
+      "email_source": "own website (home page)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Tuticorin",
+        "Busy: 137 Google reviews, 4.1★"
+      ],
+      "found_by": "furniture store in Thoothukudi",
+      "status": "drafted",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "An online catalogue for Royal Furniture",
+        "body": "Hello Royal Furniture team,\n\nYour website footer still says © 2015 - 2018, and customers can't browse your range or ask for a quote online.\n\nWe could build an online catalogue of your office, home and school furniture with quote requests, orders and simple stock tracking. You can try it like a customer would: https://nexusbydil.com/demos/retail-store/\n\nWe are on V.E. Road in Tuticorin too, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r925358505621353922",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "thread_id": "1a2441140d285482",
+      "insight": "137 Google reviews; website footer says © 2015 - 2018 and has no product catalogue or online quote.",
+      "brief": {
+        "what_we_build": "Online catalogue with cart/quote requests, orders and stock with low-stock alerts.",
+        "what_is_needed": "Website dates from 2015-2018 and shows no browsable range or online quote.",
+        "profit": {
+          "rating": "High",
+          "why": "Catalogue plus stock tracking is a bigger build; they also supply offices and schools, so likely bulk-quote features later."
+        },
+        "client_payback": "Customers and institutions can see the range and request quotes without calling; stock is easier to manage.",
+        "demand_now": "137 Google reviews on V.E. Road; the site is clearly out of date.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Furniture buyers compare online first; a dated site likely sends them elsewhere."
+        },
+        "premium": [
+          "Try the retail store demo before paying anything",
+          "Owner can edit products and prices",
+          "You own the code and data once paid",
+          "Same road as our office, so in-person meetings are easy"
+        ]
+      }
+    },
+    "ChIJKY1klfXvAzsRF5tEzYbLDqY": {
+      "id": "ChIJKY1klfXvAzsRF5tEzYbLDqY",
+      "name": "Rejoice Music Academy",
+      "segment": "education",
+      "demo": "website",
+      "category": "Store",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "70, 3rd St, Anna Nagar, Thoothukudi, Tamil Nadu 628008",
+      "phone": "074491 03084",
+      "phone_intl": "+91 74491 03084",
+      "website": "https://www.youtube.com/@Rejoicemusicacedemytuticorin",
+      "maps_url": "https://maps.google.com/?cid=11965725039799868183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 109,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": false,
+        "copyright_year": null,
+        "emails": []
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "Weak website: not mobile-friendly",
+        "Busy: 109 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "music school in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Rejoice Music Academy, this is Team NEXUS by DIL from Tuticorin. You have 109 five-star Google reviews, but your listing links only to YouTube, so parents can't see courses or book a trial class online. We build simple websites with class enquiry and booking forms; you can see an example here: https://nexusbydil.com/demos/business-website/ Could we have a 15-minute chat this week?",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "insight": "Rejoice Music Academy has 109 five-star Google reviews, but its Google listing links to a YouTube channel, not a website.",
+      "brief": {
+        "what_we_build": "A mobile-friendly academy website with courses, batch timings and trial-class/enquiry booking.",
+        "what_is_needed": "No website; the Google listing links to a YouTube channel only.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website plus class booking is a moderate build; later fee reminders or student admin are possible."
+        },
+        "client_payback": "Parents can see courses and book a trial without calling, so fewer enquiries are missed.",
+        "demand_now": "109 Google reviews at 5★ show a popular academy in Anna Nagar.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Admissions start with parents searching online; no site likely means lost enquiries."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Owner can edit text",
+          "You own the code and data once paid",
+          "Local Tuticorin team"
+        ]
+      }
+    },
+    "ChIJ_3nQU0iPAzsRjEbYpwDt-a8": {
+      "id": "ChIJ_3nQU0iPAzsRjEbYpwDt-a8",
+      "name": "Sangeetham Veg Restaurant",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Vegetarian restaurant",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "No 19, D5, to, Thoothukudi Main Road, Thiruchendur, Veerapandianpattinam, Tamil Nadu 628217",
+      "phone": "079804 50549",
+      "phone_intl": "+91 79804 50549",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=12680426812910093964&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 3.8,
+      "reviews": 418,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 418 Google reviews, 3.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Sangeetham Veg Restaurant, this is Team NEXUS by DIL from Tuticorin. You have 418 Google reviews but no website or online menu for the pilgrims searching for you. We build QR menu ordering with a live kitchen board; you can try it like a customer would: https://nexusbydil.com/demos/restaurant/ Could we have a 15-minute chat this week?",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "insight": "Sangeetham Veg Restaurant has 418 Google reviews but no website or online menu on its listing.",
+      "brief": {
+        "what_we_build": "QR menu ordering, live kitchen board and a simple website with the menu.",
+        "what_is_needed": "No website or online menu on the Google listing despite heavy traffic.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy restaurant (418 reviews); ordering system plus website, with likely add-ons."
+        },
+        "client_payback": "Faster table ordering in rush hours and a menu visitors can see before they arrive.",
+        "demand_now": "418 reviews on the Thoothukudi main road into Tiruchendur, a pilgrim route.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Visitors decide where to eat from Google; no menu online likely loses some."
+        },
+        "premium": [
+          "Try the restaurant demo before paying anything",
+          "AI waiter that answers menu questions",
+          "You own the code and data once paid",
+          "Local team close to Tiruchendur"
+        ]
+      }
+    },
+    "ChIJDTDXh0blAzsR6lNKd0tq_qI": {
+      "id": "ChIJDTDXh0blAzsR6lNKd0tq_qI",
+      "name": "GEM Furniture",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Furniture store",
+      "tier": 1,
+      "tier_label": "Tuticorin",
+      "city": "Thoothukudi",
+      "address": "Shop No 4, Ettayapuram, Oppo, R4GJ+52 Royal enfield show room, 8, Ettayapuram Rd, nearby Shri Mangala Anjaneyar Temple, Thalamuthu Nagar, Thoothukudi, Tamil Nadu 628002",
+      "phone": "093848 18439",
+      "phone_intl": "+91 93848 18439",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=11744941750585283562&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 149,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: Tuticorin",
+        "No website",
+        "Busy: 149 Google reviews, 4.8★"
+      ],
+      "found_by": "furniture store in Thoothukudi",
+      "status": "no_email",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello GEM Furniture, this is Team NEXUS by DIL from Tuticorin. You have 149 Google reviews at 4.8 stars but no website where people can browse your furniture. We build online catalogues with orders and stock alerts; you can try one like a customer would: https://nexusbydil.com/demos/retail-store/ Could we have a 15-minute chat this week?",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "insight": "GEM Furniture has 149 Google reviews at 4.8★ but no website.",
+      "brief": {
+        "what_we_build": "Online catalogue with orders/enquiries and stock with low-stock alerts.",
+        "what_is_needed": "No website; buyers can't browse the range online.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue plus stock is a solid build for a well-reviewed shop."
+        },
+        "client_payback": "Customers shortlist pieces online and come in ready to buy; stock is easier to manage.",
+        "demand_now": "149 reviews at 4.8★ on Ettayapuram Road.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Furniture buyers browse online first; no site likely loses them."
+        },
+        "premium": [
+          "Try the retail store demo before paying anything",
+          "Owner can edit products",
+          "You own the code and data once paid",
+          "Local Tuticorin team"
+        ]
+      }
+    },
+    "ChIJWc-nXoCRAzsR3IBLtVLSQbQ": {
+      "id": "ChIJWc-nXoCRAzsR3IBLtVLSQbQ",
+      "name": "Niranj Restaurant",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Restaurant",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "Santhana Mari Amman, No. 306/37, Kovil St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "080987 38393",
+      "phone_intl": "+91 80987 38393",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=12988894052983996636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 34,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-05",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-05T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-05T08:09+05:30",
+          "event": "No public email found; WhatsApp opener written"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Niranj Restaurant, this is Team NEXUS by DIL from Tuticorin. Your 4.9-star Google rating is excellent, but there is no website or menu online for temple visitors looking for a place to eat. We build QR menu ordering and simple restaurant websites; you can try it like a customer would: https://nexusbydil.com/demos/restaurant/ Could we have a 15-minute chat this week?",
+        "created": "2026-12-05T08:30+05:30"
+      },
+      "insight": "Niranj Restaurant near the Tiruchendur temple has 4.9★ (34 reviews) but no website or online menu.",
+      "brief": {
+        "what_we_build": "Simple restaurant website with menu, plus QR menu ordering.",
+        "what_is_needed": "No website or online menu on the listing.",
+        "profit": {
+          "rating": "Low",
+          "why": "Smaller restaurant (34 reviews); likely a smaller build."
+        },
+        "client_payback": "Visitors see the menu before coming, and table ordering is quicker at rush time.",
+        "demand_now": "4.9★ near the temple on Kovil Street, a high-footfall area (likely).",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already get good reviews; online menu likely brings extra visitors."
+        },
+        "premium": [
+          "Try the restaurant demo before paying anything",
+          "You own the code and data once paid",
+          "Local team close to Tiruchendur"
+        ]
+      }
     }
   },
   "searched": {
@@ -2909,7 +3684,15 @@
     "mobile shop in Thoothukudi": "2026-12-04",
     "driving school in Thoothukudi": "2026-12-04",
     "event management in Thoothukudi": "2026-12-04",
-    "diagnostic lab in Thoothukudi": "2026-12-04"
+    "diagnostic lab in Thoothukudi": "2026-12-04",
+    "furniture store in Thoothukudi": "2026-12-05",
+    "music school in Thoothukudi": "2026-12-05",
+    "interior designer in Thoothukudi": "2026-12-05",
+    "courier service in Thoothukudi": "2026-12-05",
+    "dental clinic in Tiruchendur": "2026-12-05",
+    "beauty salon in Tiruchendur": "2026-12-05",
+    "restaurant in Tiruchendur": "2026-12-05",
+    "gym in Tiruchendur": "2026-12-05"
   },
   "runs": [
     {
@@ -2926,6 +3709,9 @@
     },
     {
       "at": "2026-12-04T08:06+05:30"
+    },
+    {
+      "at": "2026-12-05T08:06+05:30"
     }
   ]
 }
