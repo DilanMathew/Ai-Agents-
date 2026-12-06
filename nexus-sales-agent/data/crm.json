@@ -3658,6 +3658,744 @@
           "Local team close to Tiruchendur"
         ]
       }
+    },
+    "ChIJucEGKvGPAzsR1jmJDWRrxAg": {
+      "id": "ChIJucEGKvGPAzsR1jmJDWRrxAg",
+      "name": "Cafe Annapurni",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Vegetarian restaurant",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "Tiruchendur Road, Kanthasamypuram Arumuganeri Tiruchendur Taluk, Veerapandianpattinam, Tamil Nadu 628202",
+      "phone": "095246 33400",
+      "phone_intl": "+91 95246 33400",
+      "website": "https://www.cafeannapurni.com/",
+      "maps_url": "https://maps.google.com/?cid=631747925206710742&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 360,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@cafeannapurni.com"
+        ]
+      },
+      "emails": [
+        "info@cafeannapurni.com"
+      ],
+      "email_source": "own website (home page)",
+      "score": 65,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Busy: 360 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Tiruchendur",
+      "status": "drafted",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "360 Google reviews (4.5★) on Tiruchendur Road; a busy restaurant where QR table ordering would help at peak hours.",
+      "draft": {
+        "subject": "Table ordering for Cafe Annapurni",
+        "body": "Hello Cafe Annapurni team,\n\nWith 360 Google reviews, Cafe Annapurni is clearly one of the busiest veg restaurants on Tiruchendur Road.\n\nFor busy hours, we could add QR menu ordering at each table, a live kitchen board and an AI waiter that answers menu questions, all with your own menu and branding. You can try it like a customer would: https://nexusbydil.com/demos/restaurant/\n\nWe are based in Tuticorin, so we can meet you in person.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r3449796220133343354",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "QR menu ordering at tables, a live kitchen board and an AI waiter that answers menu questions, added to their existing site.",
+        "what_is_needed": "A busy restaurant (360 reviews); table ordering likely speeds up service at peak hours. Their site already exists, so this is an add-on.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Ordering system plus kitchen board is a solid build; they already have a modern website, so the website itself is not needed."
+        },
+        "client_payback": "Orders reach the kitchen faster and fewer mistakes in busy hours; staff spend less time taking orders.",
+        "demand_now": "360 Google reviews at 4.5★ show steady footfall on Tiruchendur Road.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They run well today; table ordering is an upgrade, not a fix."
+        },
+        "premium": [
+          "Try the restaurant demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their own menu, prices and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      },
+      "thread_id": "1a2493792b38a753"
+    },
+    "ChIJ2Vz4f0sRBDsRi_woHsLC-PY": {
+      "id": "ChIJ2Vz4f0sRBDsRi_woHsLC-PY",
+      "name": "Aks Real Estate",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Services",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "10B/1H/7, Thirumalai Complex, Trivandrum Rd, Palayamkottai, Tirunelveli, Tamil Nadu 627002",
+      "phone": "094898 86464",
+      "phone_intl": "+91 94898 86464",
+      "website": "https://aksreals.com/",
+      "maps_url": "https://maps.google.com/?cid=17796188066539961483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 35,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "aksreals@gmail.com",
+          "u003eaksreals@gmail.com"
+        ]
+      },
+      "emails": [
+        "aksreals@gmail.com"
+      ],
+      "email_source": "own website (header)",
+      "score": 35,
+      "priority": "Low",
+      "reasons": [
+        "Location: Near Tuticorin"
+      ],
+      "found_by": "real estate agent in Tiruchendur",
+      "status": "drafted",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Website footer still says © 2023 - 2024; they post many property videos on YouTube.",
+      "draft": {
+        "subject": "Site-visit booking for AKS Real Estate",
+        "body": "Hello AKS Real Estate team,\n\nYour website footer still says © 2023 - 2024, even though you keep adding new property videos.\n\nWe could build a property site where buyers filter your listings, use an EMI calculator and book a site visit in a few taps, with every enquiry landing in a simple leads pipeline for your team. You can try it like a customer would: https://nexusbydil.com/demos/real-estate/\n\nWe are based in Tuticorin, so we can meet you in person in Tirunelveli.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8664057305239591761",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Property listings site with filters, EMI calculator, site-visit booking and a leads pipeline.",
+        "what_is_needed": "Footer copyright stuck at 2023 - 2024; listings are mainly shared as YouTube videos.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Listings plus leads pipeline is a decent build, but they already have a working site and say they offer marketing services themselves, so likely a harder sell."
+        },
+        "client_payback": "Buyers book visits themselves and every enquiry is tracked, so fewer leads get lost in calls and WhatsApp.",
+        "demand_now": "35 Google reviews at 5★ and a steady stream of new property videos.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They have a working site; this is an upgrade to how they capture leads."
+        },
+        "premium": [
+          "Try the real-estate demo before paying anything: https://nexusbydil.com/demos/real-estate/",
+          "Owner can edit text themselves",
+          "You own the code and data once paid",
+          "Local team, can meet in Tirunelveli"
+        ]
+      },
+      "thread_id": "1a249379471885cc"
+    },
+    "ChIJN1N6wzrPADsRsufyIvrvZbw": {
+      "id": "ChIJN1N6wzrPADsRsufyIvrvZbw",
+      "name": "Tiruchendur Cafe",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "South Indian restaurant",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "6, RC Church Street, Tirupparankunram Rd, Palangantham, Madurai, Tamil Nadu 625003",
+      "phone": "097894 50666",
+      "phone_intl": "+91 97894 50666",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=13575520509385435058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 3.8,
+      "reviews": 369,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 369 Google reviews, 3.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "369 Google reviews but no website, so people can't see the menu online.",
+      "draft": {
+        "whatsapp": "Hello Tiruchendur Cafe team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your cafe has 369 Google reviews but no website where people can see your menu. We build restaurant websites with QR menu ordering. You can try one here: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Restaurant website with their menu, plus QR menu ordering and a live kitchen board.",
+        "what_is_needed": "369 reviews and no website; the menu is not online.",
+        "profit": {
+          "rating": "High",
+          "why": "Full build from scratch for a busy cafe."
+        },
+        "client_payback": "People who find them on Google can see the menu first; table ordering speeds up busy hours.",
+        "demand_now": "369 Google reviews show strong footfall (listing address is on Tirupparankunram Rd, Madurai).",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Diners look for a menu online before choosing."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJU68zp_ORAzsRfXVdk0UBHgI": {
+      "id": "ChIJU68zp_ORAzsRfXVdk0UBHgI",
+      "name": "Jacob’s Cafe",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Food court",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "first floor, Ap Mobiles, 142, N Car St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "087544 97224",
+      "phone_intl": "+91 87544 97224",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=152560835713922429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 68,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 68 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "4.9★ from 68 Google reviews on N Car St, but no website or online menu.",
+      "draft": {
+        "whatsapp": "Hello Jacob's Cafe team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your cafe has a 4.9★ rating from 68 Google reviews but no website where people can see your menu. We build restaurant websites with QR menu ordering. You can try one here: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Restaurant website with menu and QR table ordering.",
+        "what_is_needed": "No website; menu not online.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Smaller cafe; website plus ordering is a modest build."
+        },
+        "client_payback": "Temple visitors searching on Google can see the menu and find them easily.",
+        "demand_now": "4.9★ from 68 reviews near the temple car streets.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Tourist footfall relies on Google search; a menu online likely brings more walk-ins."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJAwX5GiOQAzsR-QFuGg0jnUA": {
+      "id": "ChIJAwX5GiOQAzsR-QFuGg0jnUA",
+      "name": "Tiruchendur Travels",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "32/1, Near Railway Station, Opp. Bus Stand, Thiruchendur, Tamil Nadu 628215",
+      "phone": "099766 95594",
+      "phone_intl": "+91 99766 95594",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=4655916128955924985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 55,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 55 Google reviews, 4.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "55 Google reviews, opposite the bus stand, but no website, so trips can only be booked by phone or in person.",
+      "draft": {
+        "whatsapp": "Hello Tiruchendur Travels team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your travels has 55 Google reviews but no website where pilgrims can see your trips and book. We build travel websites with online booking and an enquiry tracker. You can try one here: https://nexusbydil.com/services/saas-custom-software/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Travel website with trip/vehicle listings, online booking and enquiry tracking, plus an AI assistant answering common questions.",
+        "what_is_needed": "No website; bookings likely by phone only.",
+        "profit": {
+          "rating": "High",
+          "why": "Booking plus enquiry tracking is a solid build; likely follow-on work (AI assistant)."
+        },
+        "client_payback": "Pilgrims from outside can book before arriving; fewer missed calls and lost enquiries.",
+        "demand_now": "Located opposite the bus stand near the railway station in a temple town with heavy visitor traffic.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Visitors plan trips online before they arrive."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person",
+          "Free '3 AI ideas for your website' tool on our home page"
+        ]
+      }
+    },
+    "ChIJsbLSXkyNAzsRjO1haO1RWjQ": {
+      "id": "ChIJsbLSXkyNAzsRjO1haO1RWjQ",
+      "name": "Dudes cafe",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Pizza restaurant",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "25/5 LST Complex Adaikalapuram, Road, Kayalpattinam, Tamil Nadu 628202",
+      "phone": "095667 53096",
+      "phone_intl": "+91 95667 53096",
+      "website": "https://www.swiggy.com/menu/1023596?source=sharing",
+      "maps_url": "https://maps.google.com/?cid=3772417717976558988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 299,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": false,
+        "copyright_year": null,
+        "emails": [
+          "support@swiggy.in"
+        ]
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Weak website: not mobile-friendly",
+        "Busy: 299 Google reviews, 4.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Removed support@swiggy.in: belongs to Swiggy, not the cafe"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "299 Google reviews but the listing links to a Swiggy page instead of their own website.",
+      "draft": {
+        "whatsapp": "Hello Dudes cafe team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your cafe has 299 Google reviews, but the listing links to Swiggy instead of your own website. We build restaurant websites with your own menu and direct ordering. You can try one here: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Own restaurant website with menu and direct ordering, QR table ordering and a kitchen board.",
+        "what_is_needed": "Google listing points to Swiggy, so they have no site of their own.",
+        "profit": {
+          "rating": "High",
+          "why": "Full build for a busy cafe (299 reviews)."
+        },
+        "client_payback": "Customers can order directly from them, and the brand is not only shown inside Swiggy.",
+        "demand_now": "299 reviews at 4.4★ in Kayalpattinam.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "They depend on a delivery app for their online presence."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJJSgNxICRAzsRpeedAgM5r8o": {
+      "id": "ChIJJSgNxICRAzsRpeedAgM5r8o",
+      "name": "Vijaya travels",
+      "segment": "services",
+      "demo": "website",
+      "category": "Car rental agency",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "No. 01, Kovil St, near Siva Murugan lodge l, opposite Siva Murugan lodge, Thiruchendur, Tamil Nadu 628215",
+      "phone": "080725 76628",
+      "phone_intl": "+91 80725 76628",
+      "website": "https://sites.google.com/view/vijayatravels/home",
+      "maps_url": "https://maps.google.com/?cid=14604954801677395877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 242,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": []
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Busy: 242 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "242 Google reviews (5★); website is a free Google Sites page with no online booking.",
+      "draft": {
+        "whatsapp": "Hello Vijaya Travels team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your travels has 242 Google reviews at 5★, but the website is a basic Google Sites page with no online booking. We build travel websites with online booking and an enquiry tracker. You can try one here: https://nexusbydil.com/services/saas-custom-software/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Proper travel website with vehicle/trip booking, enquiry tracking and an AI assistant.",
+        "what_is_needed": "Current site is a free Google Sites page with no booking.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy operator; booking system plus follow-on features likely."
+        },
+        "client_payback": "Bookings and enquiries come in online and are tracked; fewer missed calls.",
+        "demand_now": "242 reviews at 5★ near the temple.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Pilgrims book trips online before arriving."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJs8BZsfCRAzsR4r2nlqFETbs": {
+      "id": "ChIJs8BZsfCRAzsR4r2nlqFETbs",
+      "name": "Tiruchendur Kutti Travels Tours",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "25, Mutharamman Kovil St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "072007 03204",
+      "phone_intl": "+91 72007 03204",
+      "website": "https://sites.google.com/view/kutti-travels",
+      "maps_url": "https://maps.google.com/?cid=13496519119107243490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 237,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": []
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Busy: 237 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "237 Google reviews (4.8★); website is a free Google Sites page with no online booking.",
+      "draft": {
+        "whatsapp": "Hello Kutti Travels team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your travels has 237 Google reviews at 4.8★, but the website is a basic Google Sites page with no online booking. We build travel websites with online booking and an enquiry tracker. You can try one here: https://nexusbydil.com/services/saas-custom-software/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Proper travel website with tour/vehicle booking, enquiry tracking and an AI assistant.",
+        "what_is_needed": "Current site is a free Google Sites page with no booking.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy operator; booking system plus follow-on features likely."
+        },
+        "client_payback": "Bookings and enquiries come in online and are tracked; fewer missed calls.",
+        "demand_now": "237 reviews at 4.8★ in Tiruchendur.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Tour customers compare and book online."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJyTdmgF-RAzsRDro0ia025V4": {
+      "id": "ChIJyTdmgF-RAzsRDro0ia025V4",
+      "name": "All Win TRB Coaching centre",
+      "segment": "education",
+      "demo": "website",
+      "category": "coaching centre",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "puliadi, street Saba Path, Thiruchendur, Tamil Nadu 628215",
+      "phone": "086677 66399",
+      "phone_intl": "+91 86677 66399",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=6837931728191142414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 14,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "coaching centre in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "TRB coaching centre with 14 Google reviews (4.7★) and no website.",
+      "draft": {
+        "whatsapp": "Hello All Win TRB Coaching team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your coaching centre has good Google reviews but no website where students can see batches and enrol. We build coaching websites with batch enquiries, enrolment tracking and an AI assistant for student questions. You can try one here: https://nexusbydil.com/services/saas-custom-software/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Coaching centre website with batch details, enquiry/enrolment tracking and an AI assistant.",
+        "what_is_needed": "No website; batch info and enquiries likely by phone only.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small centre; modest build with possible admin features later."
+        },
+        "client_payback": "Students can see batches and enquire any time; enquiries are tracked.",
+        "demand_now": "4.7★ from 14 reviews; TRB aspirants search online for coaching.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Students compare coaching centres online first."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJcWClVtyRAzsRmqDKqb7a_Jc": {
+      "id": "ChIJcWClVtyRAzsRmqDKqb7a_Jc",
+      "name": "Dhiya Bridal Gallery",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Make-up artist",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "West, N Car St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "062623 86863",
+      "phone_intl": "+91 62623 86863",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=10951868906285473946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 35,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 55,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website"
+      ],
+      "found_by": "boutique in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-06",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-06T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-06T08:09+05:30",
+          "event": "No email found; WhatsApp opener written"
+        }
+      ],
+      "insight": "4.9★ from 35 Google reviews on N Car St, but no website or online catalogue.",
+      "draft": {
+        "whatsapp": "Hello Dhiya Bridal Gallery team, this is NEXUS by DIL from V.E. Road, Tuticorin. Your shop has 4.9★ from 35 Google reviews but no website where brides can browse your collection. We build online catalogues with enquiries and orders. You can try one here: https://nexusbydil.com/demos/retail-store/ Could we show you in a 15-minute call this week?",
+        "created": "2026-12-06T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online catalogue of their bridal collection with enquiries, orders and stock alerts.",
+        "what_is_needed": "No website; collection can only be seen in person or on social media (likely).",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue build for a small shop; possible stock features later."
+        },
+        "client_payback": "Customers can browse and shortlist before visiting; fewer repeated phone questions.",
+        "demand_now": "4.9★ from 35 reviews in the main temple street.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Bridal buyers often visit in person, but browsing online first is common."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/retail-store/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
     }
   },
   "searched": {
@@ -3692,7 +4430,15 @@
     "dental clinic in Tiruchendur": "2026-12-05",
     "beauty salon in Tiruchendur": "2026-12-05",
     "restaurant in Tiruchendur": "2026-12-05",
-    "gym in Tiruchendur": "2026-12-05"
+    "gym in Tiruchendur": "2026-12-05",
+    "boutique in Tiruchendur": "2026-12-06",
+    "real estate agent in Tiruchendur": "2026-12-06",
+    "coaching centre in Tiruchendur": "2026-12-06",
+    "travel agency in Tiruchendur": "2026-12-06",
+    "skin clinic in Tiruchendur": "2026-12-06",
+    "spa in Tiruchendur": "2026-12-06",
+    "cafe in Tiruchendur": "2026-12-06",
+    "fitness studio in Tiruchendur": "2026-12-06"
   },
   "runs": [
     {
@@ -3712,6 +4458,9 @@
     },
     {
       "at": "2026-12-05T08:06+05:30"
+    },
+    {
+      "at": "2026-12-06T08:06+05:30"
     }
   ]
 }
