@@ -56,6 +56,10 @@
         {
           "at": "2026-12-04T08:07+05:30",
           "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-07T08:07+05:30",
+          "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
         }
       ],
       "insight": "1,000+ Google reviews; many courses (UPSC, TNPSC, SI, banking) means lots of batch/timing enquiry calls.",
@@ -64,7 +68,8 @@
         "subject": "Admission enquiries at Suresh IAS Academy",
         "body": "Hello Suresh IAS Academy team,\n\nWith over 1,000 Google reviews and courses from UPSC and TNPSC to SI and banking, your office must get a steady stream of calls about batches and timings.\n\nWe build simple AI assistants that answer these questions on your website and WhatsApp at any hour, and an enquiry tracker so your staff can follow up with every interested student.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
         "gmail_draft_id": "r4895321066650417574",
-        "created": "2026-12-01T23:33+05:30"
+        "created": "2026-12-07T08:30+05:30",
+        "followup_draft_id": "r7608210311134879099"
       },
       "brief": {
         "what_we_build": "An AI assistant that answers course, batch and timing questions on their website and WhatsApp, plus an enquiry tracker so staff follow up every interested student; a refresh of their website.",
@@ -86,7 +91,8 @@
           "Load their real course list and FAQs into the assistant before the first meeting so they see it answer their own questions (proposal idea)"
         ]
       },
-      "contacted_on": "2026-12-03"
+      "contacted_on": "2026-12-03",
+      "followup_draft_pending": true
     },
     "ChIJS_RnfnnvAzsRdJyomjLQPrM": {
       "id": "ChIJS_RnfnnvAzsRdJyomjLQPrM",
@@ -143,6 +149,10 @@
         {
           "at": "2026-12-04T08:07+05:30",
           "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-07T08:07+05:30",
+          "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
         }
       ],
       "insight": "449 Google reviews; table bookings on the website go through a phone call.",
@@ -151,7 +161,8 @@
         "subject": "QR menu ordering for Thamira",
         "body": "Hello Thamira team,\n\nYour Chettinad and seafood dishes have earned 449 Google reviews, and right now table bookings on your website go through a phone call.\n\nWe build QR menu ordering for restaurants: guests scan at the table and order, the kitchen sees it on a live screen, and an AI waiter answers menu questions. You can try it as a customer here: https://nexusbydil.com/demos/restaurant/\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
         "gmail_draft_id": "r-1456943494618799453",
-        "created": "2026-12-01T23:33+05:30"
+        "created": "2026-12-07T08:30+05:30",
+        "followup_draft_id": "r461457590028371679"
       },
       "brief": {
         "what_we_build": "QR menu ordering at the table, a live kitchen board and an AI waiter that answers menu questions; online table booking on their existing site.",
@@ -173,7 +184,8 @@
           "Local Tuticorin team on V.E. Road: we set it up with their staff in person"
         ]
       },
-      "contacted_on": "2026-12-03"
+      "contacted_on": "2026-12-03",
+      "followup_draft_pending": true
     },
     "ChIJ13wQbU7vAzsRWY5hZlpLMKE": {
       "id": "ChIJ13wQbU7vAzsRWY5hZlpLMKE",
@@ -230,6 +242,10 @@
         {
           "at": "2026-12-04T08:07+05:30",
           "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-07T08:07+05:30",
+          "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
         }
       ],
       "insight": "5.0 rating on 423 reviews; estimate requests come by phone and website form.",
@@ -238,7 +254,8 @@
         "subject": "Never miss a trip enquiry at KR Tours",
         "body": "Hello KR Tours & Travels team,\n\nA 5.0 rating across 423 Google reviews is impressive. With estimate requests coming in by phone and through your website, it is easy for one to slip through on a busy day.\n\nWe build a simple enquiry tracker for travel agencies, so every request gets a status and a follow-up reminder, plus an AI assistant that answers package questions on your website and WhatsApp.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
         "gmail_draft_id": "r8017060686893431379",
-        "created": "2026-12-01T23:33+05:30"
+        "created": "2026-12-07T08:30+05:30",
+        "followup_draft_id": "r-8174560867066431405"
       },
       "brief": {
         "what_we_build": "An enquiry tracker for trip and estimate requests with status and follow-up reminders, and an AI assistant that answers package questions on their website and WhatsApp.",
@@ -260,7 +277,8 @@
           "Run the free \"3 AI ideas for your website\" tool for them and bring the results to the call"
         ]
       },
-      "contacted_on": "2026-12-03"
+      "contacted_on": "2026-12-03",
+      "followup_draft_pending": true
     },
     "ChIJjTlZC5XvAzsRY2SgU5NuCiU": {
       "id": "ChIJjTlZC5XvAzsRY2SgU5NuCiU",
@@ -317,6 +335,10 @@
         {
           "at": "2026-12-04T08:07+05:30",
           "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-07T08:07+05:30",
+          "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
         }
       ],
       "insight": "358 reviews at 4.9; wide service list incl. bridal = busy appointment book.",
@@ -325,7 +347,8 @@
         "subject": "Staff calendar and reminders for Akssha",
         "body": "Hello Akssha Beauty Parlour team,\n\n358 Google reviews at 4.9 stars, with services from threading to bridal makeup, means a busy appointment book.\n\nWe build salon booking where customers pick a service, stylist and time slot, with a staff calendar you run the day from and reminder messages that cut no-shows. You can try it as a customer here: https://nexusbydil.com/demos/salon-booking/\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
         "gmail_draft_id": "r5537382983792029082",
-        "created": "2026-12-01T23:33+05:30"
+        "created": "2026-12-07T08:30+05:30",
+        "followup_draft_id": "r-6901153880882395730"
       },
       "brief": {
         "what_we_build": "Online salon booking by service, stylist and time slot, with a staff calendar they run the day from.",
@@ -348,7 +371,8 @@
           "Reminder messages before each appointment to cut no-shows (proposal idea)"
         ]
       },
-      "contacted_on": "2026-12-03"
+      "contacted_on": "2026-12-03",
+      "followup_draft_pending": true
     },
     "ChIJncx7tGPvAzsRX6YfwAZpsRM": {
       "id": "ChIJncx7tGPvAzsRX6YfwAZpsRM",
@@ -405,6 +429,10 @@
         {
           "at": "2026-12-04T08:07+05:30",
           "event": "Owner sent the first email on 2026-12-03 (found in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-07T08:07+05:30",
+          "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
         }
       ],
       "insight": "NEET/JEE/CA coaching, just opened a new branch; parent updates and admission enquiries across branches.",
@@ -413,7 +441,8 @@
         "subject": "Parent and student portal for Pearls Academy",
         "body": "Hello Pearls Academy team,\n\nCongratulations on opening your new branch. With NEET, JEE, foundation and CA batches, keeping parents updated and tracking admission enquiries takes real effort.\n\nWe build simple portals for coaching centres: admission enquiry tracking, test marks and attendance that parents can check on their phone, and an AI assistant that answers course questions on your website.\n\nWe are based on V.E. Road in Tuticorin and happy to meet in person. Would a 15-minute call this week work? Reply with a time that suits you, or WhatsApp us on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply \"no\" and we won't write again.",
         "gmail_draft_id": "r4958965573760574083",
-        "created": "2026-12-01T23:33+05:30"
+        "created": "2026-12-07T08:30+05:30",
+        "followup_draft_id": "r834634282417344316"
       },
       "brief": {
         "what_we_build": "Admission enquiry tracking and an AI assistant that answers course questions on their website; a parent and student portal for marks and attendance (proposal idea).",
@@ -435,7 +464,8 @@
           "Set it up for both branches at once, with each branch seeing its own enquiries (proposal idea)"
         ]
       },
-      "contacted_on": "2026-12-03"
+      "contacted_on": "2026-12-03",
+      "followup_draft_pending": true
     },
     "ChIJ_159njfvAzsRyNviZdgRhvg": {
       "id": "ChIJ_159njfvAzsRyNviZdgRhvg",
@@ -837,11 +867,16 @@
         {
           "at": "2026-12-04T08:07+05:30",
           "event": "Owner wrote and sent their own email to anjmot@gmail.com on 2026-12-03 (Gmail Sent); now tracked for replies/follow-ups"
+        },
+        {
+          "at": "2026-12-07T08:07+05:30",
+          "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
         }
       ],
       "draft": {
         "whatsapp": "Hello Aardvark Cafe, this is Team NEXUS by DIL from V.E. Road, Tuticorin. You have 564 Google reviews but no online menu linked on your listing, so people can't see your menu or order before they arrive. We build QR menu ordering with a live kitchen board, you can try it here: https://nexusbydil.com/demos/restaurant/ — could we show you in a 15-minute call this week?",
-        "created": "2026-12-02T08:07+05:30"
+        "created": "2026-12-07T08:30+05:30",
+        "followup_draft_id": "r660327866063785025"
       },
       "brief": {
         "what_we_build": "A café website with the menu, QR menu ordering and a live kitchen board.",
@@ -864,7 +899,8 @@
         ]
       },
       "contacted_on": "2026-12-03",
-      "thread_id": "1a23b420b4c10dbb"
+      "thread_id": "1a23b420b4c10dbb",
+      "followup_draft_pending": true
     },
     "cid:2381198902225789497": {
       "id": "cid:2381198902225789497",
@@ -4396,6 +4432,694 @@
           "Local Tuticorin team, can meet in person"
         ]
       }
+    },
+    "ChIJ_ZX1uSOQAzsR6s4QDRefvRk": {
+      "id": "ChIJ_ZX1uSOQAzsR6s4QDRefvRk",
+      "name": "Santhi Bakery",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "No.19/14, Kayalpatinam, Main Road, opp. to Bhagat Singh Bus Stand, Govindammal Colony, Thiruchendur, Tamil Nadu 628215",
+      "phone": "094883 70003",
+      "phone_intl": "+91 94883 70003",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=1854813542898781930&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.2,
+      "reviews": 1009,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 1009 Google reviews, 4.2★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "1,009 Google reviews at 4.2 but no website or online menu on the Google listing.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Santhi Bakery team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. Your bakery has over 1,000 Google reviews, but there is no website or online menu for customers to see or pre-order cakes. We build simple online menus with ordering, including cake pre-orders. Try it like a customer would: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Website with online menu and cake/sweet pre-ordering, plus an order board for the counter.",
+        "what_is_needed": "No website or online menu; orders and cake bookings likely come by phone or walk-in.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy shop (1,009 reviews); ordering system can grow into festival and bulk orders."
+        },
+        "client_payback": "Fewer missed phone orders and less time on the phone during rush hours; cake orders written down clearly.",
+        "demand_now": "1,009 Google reviews on the Kayalpattinam main road shows heavy footfall.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy bakery with no online presence loses pre-orders to shops that have one."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJYZs7CGORAzsRPWC7u5snUzk": {
+      "id": "ChIJYZs7CGORAzsRPWC7u5snUzk",
+      "name": "Sri Ambikai Bone and Joint Clinic",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Medical clinic",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "PTR Nagar, Palai Road, opposite Venuva Tiles, Thiruchendur, Tamil Nadu 628215",
+      "phone": "088384 16580",
+      "phone_intl": "+91 88384 16580",
+      "website": "https://m.facebook.com/sriambikaiboneandjointclinic/",
+      "maps_url": "https://maps.google.com/?cid=4130688833051910205&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 499,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to m.facebook.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Only a social/directory page, no website",
+        "Busy: 499 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "physiotherapy clinic in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "499 Google reviews at 4.9; listing links only to a Facebook page, no booking site.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Sri Ambikai Bone and Joint Clinic team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. Your clinic has 499 Google reviews at 4.9, but the listing only links to a Facebook page, so patients cannot book a token online. We build online token booking with a live queue screen for the waiting room. Try it like a patient would: https://nexusbydil.com/demos/clinic/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Online token booking, live queue screen and reception dashboard.",
+        "what_is_needed": "Only a Facebook page; appointments likely by phone or walk-in queue.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy, well-rated clinic; booking + website + reminders is a solid build with follow-on work."
+        },
+        "client_payback": "Patients wait less in the clinic, reception handles fewer calls, no lost appointments.",
+        "demand_now": "499 reviews at 4.9 suggests a steady queue of patients.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy orthopaedic clinic runs on appointments and queues every day."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/clinic/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJQ0TTpsiRAzsRPVERgvnZaVg": {
+      "id": "ChIJQ0TTpsiRAzsRPVERgvnZaVg",
+      "name": "KM cake land",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "181, Thiruchendur, Tamil Nadu 628215",
+      "phone": "079047 44621",
+      "phone_intl": "+91 79047 44621",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=6370862813544534333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 67,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 67 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "67 Google reviews at 4.5 and no website; custom cake orders likely by phone.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello KM cake land team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. You have 67 Google reviews at 4.5 but no website, so customers cannot see your cakes or place an order online. We build simple online menus where customers pick a cake and order ahead. Try it like a customer would: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Simple website with cake catalogue and online pre-ordering.",
+        "what_is_needed": "No website; custom cake orders likely taken by phone or WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small build, quick to deliver, could add delivery later."
+        },
+        "client_payback": "Orders come in with the details written down; fewer back-and-forth calls.",
+        "demand_now": "67 reviews at 4.5 for a small cake shop shows regular customers.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Shop works today; online ordering helps birthday and festival rushes."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJ2V1N1TaRAzsRL5fKyzHLeN8": {
+      "id": "ChIJ2V1N1TaRAzsRL5fKyzHLeN8",
+      "name": "Sree Thirumal Constructions",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Services",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "Puliyadi Street, Thiruchendur, Tamil Nadu 628215",
+      "phone": "075980 68281",
+      "phone_intl": "+91 75980 68281",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16102843882396096303&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 55,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Busy: 55 Google reviews, 5★"
+      ],
+      "found_by": "builders and developers in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "55 Google reviews at 5.0 and no website to show past projects.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Sree Thirumal Constructions team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. You have 55 Google reviews at 5.0, but no website where new clients can see your finished projects. We build websites with project galleries, site-visit booking and an enquiry tracker. Try it like a buyer would: https://nexusbydil.com/demos/real-estate/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Builder website with project gallery, site-visit booking and enquiry tracker.",
+        "what_is_needed": "No website; new clients can only judge them by Google reviews and word of mouth.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Real-estate site plus leads pipeline is a fair-sized build."
+        },
+        "client_payback": "Enquiries collected in one place and followed up; past work builds trust before the first meeting.",
+        "demand_now": "55 reviews, all 5.0, shows happy clients they can showcase.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Builders win work on trust; a portfolio site is a key sales tool."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/real-estate/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJ1dYyuAqRAzsR6WZsbLNn0XE": {
+      "id": "ChIJ1dYyuAqRAzsR6WZsbLNn0XE",
+      "name": "Revathi Makeup Artist",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Make-up artist",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "Santhana Mari Amman, 237, Kovil St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "073958 66380",
+      "phone_intl": "+91 73958 66380",
+      "website": "https://www.instagram.com/revu_bridalmakeup_artist?igsh=MTY0dWc1cDM5Z214cA%3D%3D&utm_source=qr",
+      "maps_url": "https://maps.google.com/?cid=8201450416734234345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 27,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Only a social/directory page, no website",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bridal makeup studio in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "27 Google reviews at 5.0; listing links only to Instagram, bookings likely by DM/phone.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Revathi Makeup Artist team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. You have 27 Google reviews at 5.0, but your listing only links to Instagram, so brides have to DM or call to check dates. We build simple booking pages where clients pick a service and a date. Try it like a client would: https://nexusbydil.com/demos/salon-booking/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Booking page for bridal and party makeup with a date calendar and portfolio.",
+        "what_is_needed": "Instagram only; bookings likely by DM or phone.",
+        "profit": {
+          "rating": "Low",
+          "why": "Solo artist, small build."
+        },
+        "client_payback": "Fewer DMs asking 'are you free on this date?'; no double bookings.",
+        "demand_now": "All 27 reviews are 5.0; wedding season demand.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Instagram works for her today; booking page saves time."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/salon-booking/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJWagbSFaRAzsRKaEX9c36RH8": {
+      "id": "ChIJWagbSFaRAzsRKaEX9c36RH8",
+      "name": "A2 Bridal Studio & Academy",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "No 1, 2nd Floor, N Car St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "075022 91233",
+      "phone_intl": "+91 75022 91233",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=9170730503720378665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 13,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bridal makeup studio in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "Bridal studio plus academy with 4.9 rating but no website for bookings or course enquiries.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello A2 Bridal Studio & Academy team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. Your studio runs both bridal makeup and an academy, but there is no website for brides to book or students to enquire about courses. We build booking pages with service, date and slot, plus a course enquiry form. Try it like a client would: https://nexusbydil.com/demos/salon-booking/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Website with bridal booking calendar and academy course enquiry/enrolment form.",
+        "what_is_needed": "No website; both bookings and course enquiries likely by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Two needs (salon booking + academy enquiries) in one build."
+        },
+        "client_payback": "Bookings and student enquiries in one place, nothing lost in phone calls.",
+        "demand_now": "4.9 rating; running an academy means a steady flow of student enquiries.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Two lines of business both depend on enquiries being handled well."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/salon-booking/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJQYrg-oORAzsRFdwSKO3qcoU": {
+      "id": "ChIJQYrg-oORAzsRFdwSKO3qcoU",
+      "name": "Suganthi Home Made Cakes",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "103 ,Kalyana Sundra Vinayagar, Kovil St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "093849 50929",
+      "phone_intl": "+91 93849 50929",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=9616006458689903637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 17,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "17 Google reviews at 5.0; home bakery with no website, orders by phone.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Suganthi Home Made Cakes team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. Your home-made cakes have 17 Google reviews, all 5.0, but there is no website for customers to see your cakes and order ahead. We build simple order pages for home bakers. Try it like a customer would: https://nexusbydil.com/demos/restaurant/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Simple cake catalogue with order-ahead form.",
+        "what_is_needed": "No website; orders by phone/WhatsApp (likely).",
+        "profit": {
+          "rating": "Low",
+          "why": "Home business, small build."
+        },
+        "client_payback": "Customers see options and order with details, saving calls.",
+        "demand_now": "All 17 reviews at 5.0.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Small home business; helps grow beyond word of mouth."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/restaurant/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJm8V5GFCRAzsRPO76Z2u5Gcw": {
+      "id": "ChIJm8V5GFCRAzsRPO76Z2u5Gcw",
+      "name": "Bhavani Constructions",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Services",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "1/449-6, Kurinji Nagar, வீரபாண்டியன்பட்டணம், தமிழ் நாடு 628216",
+      "phone": "087600 06727",
+      "phone_intl": "+91 87600 06727",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=14706989929112202812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 36,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 55,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website"
+      ],
+      "found_by": "builders and developers in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "36 Google reviews at 5.0 and no website to show projects.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Bhavani Constructions team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. You have 36 Google reviews at 5.0 but no website where new clients can see your work. We build builder websites with project galleries, site-visit booking and an enquiry tracker. Try it like a buyer would: https://nexusbydil.com/demos/real-estate/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Builder website with project gallery, site-visit booking and enquiry tracker.",
+        "what_is_needed": "No website; portfolio not visible online.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Real-estate site plus leads pipeline."
+        },
+        "client_payback": "Enquiries tracked and followed up; past work builds trust early.",
+        "demand_now": "36 reviews all at 5.0.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Construction work is won on trust and portfolio."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/real-estate/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJ23knmRmQAzsRMI715zYllx4": {
+      "id": "ChIJ23knmRmQAzsRMI715zYllx4",
+      "name": "Arumugam textiles",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "118, N Car St, Thiruchendur, Tamil Nadu 628215",
+      "phone": "089038 40425",
+      "phone_intl": "+91 89038 40425",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=2204271460371238448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 33,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 55,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "No website"
+      ],
+      "found_by": "handloom store in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "33 Google reviews at 4.4 and no website or online catalogue.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello Arumugam textiles team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. Your shop has 33 Google reviews but no website where customers can see your collection. We build online catalogues with enquiries, orders and stock alerts. Try it like a customer would: https://nexusbydil.com/demos/retail-store/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Online catalogue with enquiries/orders and stock alerts.",
+        "what_is_needed": "No website or catalogue online.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue build; stock features later."
+        },
+        "client_payback": "Customers shortlist before visiting; fewer repeated phone questions.",
+        "demand_now": "33 reviews; temple-town footfall (likely).",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Shop runs on walk-ins; catalogue adds reach."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/retail-store/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
+    },
+    "ChIJQ2eVYEGRAzsRLV-Z0_NVfvE": {
+      "id": "ChIJQ2eVYEGRAzsRLV-Z0_NVfvE",
+      "name": "ABIRAMI TUTORIAL CENTRE",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 2,
+      "tier_label": "Near Tuticorin",
+      "city": "Tiruchendur",
+      "address": "TB road, near Bus stand, near golden grand lodge, Thiruchendur, Tamil Nadu 628215",
+      "phone": "093858 48775",
+      "phone_intl": "+91 93858 48775",
+      "website": "https://abiramitutorial.in/",
+      "maps_url": "https://maps.google.com/?cid=17401440515921633069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 3,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": false,
+        "notes": "Site not loading (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl)"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: Near Tuticorin",
+        "Weak website: site not loading",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tuition centre in Tiruchendur",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T08:08+05:30",
+          "event": "Added; no public email found (web search). WhatsApp opener written."
+        }
+      ],
+      "insight": "Website abiramitutorial.in did not load when checked on 7 Dec 2026.",
+      "draft": {
+        "created": "2026-12-07T08:45+05:30",
+        "whatsapp": "Hello ABIRAMI TUTORIAL CENTRE team, this is NEXUS by DIL from V.E. Road, Tuticorin, close to you. When we tried your website abiramitutorial.in today it did not load, so parents searching online cannot reach you. We build fast websites for tuition centres with an admission enquiry form and batch timings. See what we build: https://nexusbydil.com/services/saas-custom-software/ Could we show you in a 15-minute call this week? WhatsApp +91 7810031787."
+      },
+      "brief": {
+        "what_we_build": "Fast website with courses, batch timings and admission enquiry tracker.",
+        "what_is_needed": "Current website did not load when checked.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website rebuild plus enquiry tracker; possible fee/attendance tools later."
+        },
+        "client_payback": "Parents can find them and enquire online; enquiries tracked so none are missed.",
+        "demand_now": "A site that does not load loses enquiries right now.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "An existing domain that does not load looks worse than none."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Local Tuticorin team, can meet in person"
+        ]
+      }
     }
   },
   "searched": {
@@ -4438,7 +5162,15 @@
     "skin clinic in Tiruchendur": "2026-12-06",
     "spa in Tiruchendur": "2026-12-06",
     "cafe in Tiruchendur": "2026-12-06",
-    "fitness studio in Tiruchendur": "2026-12-06"
+    "fitness studio in Tiruchendur": "2026-12-06",
+    "handloom store in Tiruchendur": "2026-12-07",
+    "builders and developers in Tiruchendur": "2026-12-07",
+    "tuition centre in Tiruchendur": "2026-12-07",
+    "car service centre in Tiruchendur": "2026-12-07",
+    "physiotherapy clinic in Tiruchendur": "2026-12-07",
+    "bridal makeup studio in Tiruchendur": "2026-12-07",
+    "bakery in Tiruchendur": "2026-12-07",
+    "yoga studio in Tiruchendur": "2026-12-07"
   },
   "runs": [
     {
@@ -4461,6 +5193,9 @@
     },
     {
       "at": "2026-12-06T08:06+05:30"
+    },
+    {
+      "at": "2026-12-07T08:06+05:30"
     }
   ]
 }
