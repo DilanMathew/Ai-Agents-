@@ -5120,6 +5120,830 @@
           "Local Tuticorin team, can meet in person"
         ]
       }
+    },
+    "ChIJtXjbxXnAQIYRe0OVm8qnG44": {
+      "id": "ChIJtXjbxXnAQIYRe0OVm8qnG44",
+      "name": "houston medical center dental Group",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dentist",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "6400 Fannin St #2040, Houston, TX 77030",
+      "phone": "(713) 795-0608",
+      "phone_intl": "+1 713-795-0608",
+      "website": "http://www.houstonmedicalcenterdental.com/",
+      "maps_url": "https://maps.google.com/?cid=10239962666392437627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 49,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2015,
+        "emails": [
+          "tmcdental02@yahoo.com"
+        ]
+      },
+      "emails": [
+        "tmcdental02@yahoo.com"
+      ],
+      "email_source": "their own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2015",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental office in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "Online appointment requests for Houston Medical Center Dental",
+        "body": "Hi Houston Medical Center Dental team,\n\nI noticed the footer on your website still says © 2015, and new patients have to call to get an appointment.\n\nWe build fast, mobile-friendly websites for dental offices where patients can request an appointment online, get automatic reminders, and your front desk sees the day's schedule in one place. You can try it like a patient would: https://nexusbydil.com/demos/clinic/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r6633105346926515655",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "New mobile-friendly dental website with online appointment requests, reminders and a front-desk schedule view.",
+        "what_is_needed": "Site footer dated 2015 on an older WordPress theme; appointments by phone only; practice email is a Yahoo address.",
+        "profit": {
+          "rating": "High",
+          "why": "Full website rebuild plus booking; dental offices often add reminders and forms later."
+        },
+        "client_payback": "Fewer phone calls at the front desk, fewer missed appointments, a site that looks current to new patients.",
+        "demand_now": "Two dentists listed on the site, in the Texas Medical Center area; 49 Google reviews at 4.8.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Patients judge a dental office by its website before booking."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/clinic/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "Website footer still says © 2015; no online appointment booking found, patients call 713.795.0608.",
+      "thread_id": "1a24f09b6a35369e"
+    },
+    "ChIJk6wW6qC4QIYRyFV4IOyvY2A": {
+      "id": "ChIJk6wW6qC4QIYRyFV4IOyvY2A",
+      "name": "Shine in the Heights",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Hair salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "518 E 11th St, Houston, TX 77008",
+      "phone": "(713) 864-1977",
+      "phone_intl": "+1 713-864-1977",
+      "website": "https://www.shineintheheights.com/",
+      "maps_url": "https://maps.google.com/?cid=6945588479027336648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1254,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2023,
+        "emails": [
+          "shineintheheights@gmail.com"
+        ]
+      },
+      "emails": [
+        "shineintheheights@gmail.com"
+      ],
+      "email_source": "their own website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2023",
+        "Busy: 1254 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "hair salon in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "An AI front desk for Shine in the Heights",
+        "body": "Hi Shine team,\n\nWith 1,254 Google reviews at 4.9, you must get a lot of questions about extensions, color and pricing. I also noticed your website footer still says © 2023.\n\nWe build AI assistants for salons that answer those questions on your website any time of day, in your own words, and send clients straight to booking. You can try our salon demo like a client would: https://nexusbydil.com/demos/salon-booking/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-2704273110049884956",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "AI assistant answering service and pricing questions, linked to their existing booking.",
+        "what_is_needed": "Busy salon; questions likely handled by staff by phone/DM.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Add-on to an existing site with online booking."
+        },
+        "client_payback": "Staff answer fewer repetitive questions; more visitors go straight to booking.",
+        "demand_now": "1,254 reviews at 4.9, two Heights locations (Shine and Shine On).",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already book online."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/salon-booking/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "1,254 Google reviews at 4.9; website footer still says © 2023.",
+      "thread_id": "1a24f09c3e8ef7f6"
+    },
+    "ChIJ9zfz_bbNQIYRsD8BtyPdu3A": {
+      "id": "ChIJ9zfz_bbNQIYRsD8BtyPdu3A",
+      "name": "Houston Boxing Club",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Sports coaching",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "6982 FM 1960 W ste b, Houston, TX 77069",
+      "phone": "(346) 471-4909",
+      "phone_intl": "+1 346-471-4909",
+      "website": "https://www.houstonboxingclub.com/",
+      "maps_url": "https://maps.google.com/?cid=8123329498356727728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 23,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "trout@houstonboxingclub.com"
+        ]
+      },
+      "emails": [
+        "trout@houstonboxingclub.com"
+      ],
+      "email_source": "their own website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "boxing gym in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "Class booking for Houston Boxing Club",
+        "body": "Hi Houston Boxing Club team,\n\nOn your website, new members register for a free class through a form at the bottom of the home page.\n\nWe build class booking systems for gyms: members book group classes or private sessions online, check in with their phone number, and get renewal reminders, and you see everything in one dashboard. You can try it like a member would: https://nexusbydil.com/demos/gym/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-4974154803971001615",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Class and private-session booking, member check-in and renewal reminders.",
+        "what_is_needed": "Sign-up is a single form; no online class booking.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small gym (23 reviews) but run by a known former champion; room to grow."
+        },
+        "client_payback": "Trial sign-ups turn into booked classes without back-and-forth.",
+        "demand_now": "Group, private, kids and Parkinson's boxing programs listed.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Works today; booking helps them grow."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/gym/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "New members register for a free class via a form at the bottom of the home page.",
+      "thread_id": "1a24f09bea0f12e7"
+    },
+    "ChIJxeUNeSTCQIYRE_n3X3MPXuc": {
+      "id": "ChIJxeUNeSTCQIYRE_n3X3MPXuc",
+      "name": "Houston City Dental",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dentist",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "5901 Bellaire Blvd Ste 105, Houston, TX 77081",
+      "phone": "(832) 582-7171",
+      "phone_intl": "+1 832-582-7171",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16671779858777897235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 449,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "No website",
+        "Busy: 449 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental office in Houston, TX",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US lead, no published email found; message for Facebook/Instagram DM or the contact form written"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Dental website with online appointment requests and reminders.",
+        "what_is_needed": "No website at all on the Google listing.",
+        "profit": {
+          "rating": "High",
+          "why": "Full website and booking from scratch for a busy practice."
+        },
+        "client_payback": "New patients can learn about the office and request appointments online.",
+        "demand_now": "449 reviews at 4.9 on Bellaire Blvd.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "A dental office without a website loses new patients to ones with one."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/clinic/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "449 Google reviews at 4.9 but no website on the Google listing.",
+      "draft": {
+        "whatsapp": "Hi Houston City Dental team! We're NEXUS by DIL, a small software team. Your office has 449 Google reviews at 4.9, but there's no website on your Google listing for new patients to visit. We build dental websites with online appointment requests and reminders: https://nexusbydil.com/demos/clinic/ Would a quick 15-minute call help? Reply here with a time that suits you.",
+        "created": "2026-12-07T11:20+05:30"
+      }
+    },
+    "ChIJtbjG7KfHQIYRT1pfcVgbBFo": {
+      "id": "ChIJtbjG7KfHQIYRT1pfcVgbBFo",
+      "name": "Ciao Bella Nail Spa",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Nail salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "1111 Shepherd Dr Ste 300, Houston, TX 77007",
+      "phone": "(346) 306-9362",
+      "phone_intl": "+1 346-306-9362",
+      "website": "https://www.ciaobellanailspa.com/",
+      "maps_url": "https://maps.google.com/?cid=6486339429993503311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 1093,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2025,
+        "emails": [
+          "demo@gmail.com",
+          "contact123@gmail.com"
+        ]
+      },
+      "emails": [],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 1093 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "nail salon in Houston, TX",
+      "status": "no_email",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US lead, no published email found; message for Facebook/Instagram DM or the contact form written"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Clean salon website with correct contact details and online booking by service and technician.",
+        "what_is_needed": "Live site shows template placeholders (Lorem Ipsum, sample phone, demo@gmail.com).",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website fix plus booking for a very busy salon (1,093 reviews)."
+        },
+        "client_payback": "Customers see correct contact details and can book without calling.",
+        "demand_now": "1,093 reviews at 4.8 in the Heights.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Wrong contact details on a live site lose customers."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/salon-booking/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "Website still shows template text: Lorem Ipsum in the service menu, a placeholder phone (456) 789 10 12 and demo@gmail.com as contact email.",
+      "draft": {
+        "whatsapp": "Hi Ciao Bella team! We're NEXUS by DIL, a small software team. We noticed your website still shows some template text, like 'Lorem ipsum' in the service menu and a sample phone number and email on the contact form. We can fix that and add proper online booking with your own services and staff: https://nexusbydil.com/demos/salon-booking/ Would a quick 15-minute call help? Reply here with a time that suits you.",
+        "created": "2026-12-07T11:20+05:30"
+      }
+    },
+    "ChIJCae6gNDCQIYREPfvRjR0Q78": {
+      "id": "ChIJCae6gNDCQIYREPfvRjR0Q78",
+      "name": "MT Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "6201 Corporate Dr, Houston, TX 77036",
+      "phone": "(832) 640-9567",
+      "phone_intl": "+1 832-640-9567",
+      "website": "http://www.mtdriversed.com/",
+      "maps_url": "https://maps.google.com/?cid=13781987052561102608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 771,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "mtdrivingschool.houston@gmail.com"
+        ]
+      },
+      "emails": [
+        "mtdrivingschool.houston@gmail.com"
+      ],
+      "email_source": "their own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 771 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "Online lesson booking for MT Driving School",
+        "body": "Hi MT Driving School team,\n\nWith 771 Google reviews, you're clearly busy, but your website asks students to call or email to set up lessons and packages.\n\nWe build booking systems for driving schools: students pick a package and a lesson slot online, get reminders before each lesson, and you see every instructor's schedule and every enquiry in one simple dashboard. Here's what we build: https://nexusbydil.com/services/saas-custom-software/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r767245519330230169",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Lesson and package booking with instructor schedules, reminders and an enquiry tracker, added to their site.",
+        "what_is_needed": "No online lesson booking; scheduling by phone/email.",
+        "profit": {
+          "rating": "High",
+          "why": "Booking + scheduling system for a busy school; follow-on work likely (payments, road-test slots)."
+        },
+        "client_payback": "Less time on the phone arranging lessons, fewer no-shows thanks to reminders.",
+        "demand_now": "771 reviews at 4.8 and authorised DPS road tests: steady student flow.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A driving school runs on its lesson schedule."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "771 Google reviews at 4.8; website asks students to call or email to set up lessons and packages.",
+      "thread_id": "1a24f09b996f2b74"
+    },
+    "ChIJFSTN29DCQIYRI8mW5U7Zvas": {
+      "id": "ChIJFSTN29DCQIYRI8mW5U7Zvas",
+      "name": "Dynamic Driving",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "9730 Town Park Dr #95, Houston, TX 77036",
+      "phone": "(832) 859-2519",
+      "phone_intl": "+1 832-859-2519",
+      "website": "https://dynamic.areacar.eu/",
+      "maps_url": "https://maps.google.com/?cid=12375286283966531875&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 736,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "dynamic.driving.houston@gmail.com"
+        ]
+      },
+      "emails": [
+        "dynamic.driving.houston@gmail.com"
+      ],
+      "email_source": "their own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 736 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "A website that matches your 736 reviews",
+        "body": "Hi Dynamic Driving team,\n\nYou have 736 Google reviews at 5.0, but your Google listing links to dynamic.areacar.eu, a page with only a gallery, reviews and contact details. There are no packages or prices for students to compare.\n\nWe build fast, mobile-friendly websites on your own domain, with your lesson packages, online booking and an enquiry inbox, and you can edit the text yourself. You can try one like a customer would: https://nexusbydil.com/demos/business-website/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8209467982033556771",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Website on their own domain with lesson packages, online booking and an enquiry inbox.",
+        "what_is_needed": "Current page sits on someone else's domain (areacar.eu) and has no packages or booking.",
+        "profit": {
+          "rating": "High",
+          "why": "Website + booking from scratch for a very busy school."
+        },
+        "client_payback": "Students can compare packages and book without calling; the business owns its web address.",
+        "demand_now": "736 reviews, all 5.0.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Their online presence depends on a third-party page."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/business-website/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "736 Google reviews at 5.0, but the listing links to dynamic.areacar.eu, a page with only gallery, reviews and contact.",
+      "thread_id": "1a24f09b8bd6ae14"
+    },
+    "ChIJF6ElMtLFQIYRqdF4qW7ruj0": {
+      "id": "ChIJF6ElMtLFQIYRqdF4qW7ruj0",
+      "name": "Houston Plumbing Services",
+      "segment": "services",
+      "demo": "website",
+      "category": "Plumber",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "7807 Long Point Rd Ste 330, Houston, TX 77055",
+      "phone": "(713) 231-3309",
+      "phone_intl": "+1 713-231-3309",
+      "website": "https://www.houstonplumbingservices.com/?utm_source=gbp_gen&utm_medium=gbp&utm_campaign=gbp_houston",
+      "maps_url": "https://maps.google.com/?cid=4448126442503983529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 250,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "hpsplumbingllc@outlook.com"
+        ]
+      },
+      "emails": [
+        "hpsplumbingllc@outlook.com"
+      ],
+      "email_source": "their own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 250 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "plumber in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "Answering 2 AM plumbing enquiries automatically",
+        "body": "Hi Houston Plumbing Services team,\n\nYour website offers 24/7 service, which means people with a burst pipe at 2 AM land on your site and have to call.\n\nWe build AI assistants for service businesses that answer common questions on your website, take the job details (address, problem, photos) and pass every request to you, so no late-night lead is lost. Here's what we build: https://nexusbydil.com/services/saas-custom-software/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8358968245345739870",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "AI assistant on their site that answers questions and captures job details, plus an enquiry tracker.",
+        "what_is_needed": "24/7 promise relies on someone answering the phone at all hours (likely).",
+        "profit": {
+          "rating": "Medium",
+          "why": "AI assistant add-on; site already exists."
+        },
+        "client_payback": "Late-night enquiries captured with full details instead of missed calls.",
+        "demand_now": "250 reviews at 4.9; they compete on 24/7 availability.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already have a working site and phone line."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "Website advertises 24/7 plumbing; enquiries are by call/text or form.",
+      "thread_id": "1a24f09bdf712ee7"
+    },
+    "ChIJB4JQbuvFQIYRLu_R3msXkTM": {
+      "id": "ChIJB4JQbuvFQIYRLu_R3msXkTM",
+      "name": "Texas Castro Landscaping LLC",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "6658 Thornwall St, Houston, TX 77092",
+      "phone": "(832) 889-9786",
+      "phone_intl": "+1 832-889-9786",
+      "website": "https://www.texascastroslandscapingllc.com/",
+      "maps_url": "https://maps.google.com/?cid=3715776919624609582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 109,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "texascastrolandscaping@gmail.com"
+        ]
+      },
+      "emails": [
+        "texascastrolandscaping@gmail.com"
+      ],
+      "email_source": "their own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 109 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "landscaping company in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "Online estimate requests for Texas Castro Landscaping",
+        "body": "Hi Texas Castro Landscaping team,\n\nYour website asks customers to get in touch to schedule an appointment or request a free estimate, so every job starts with a call or a contact form.\n\nWe build simple tools for service businesses: customers request an estimate online with photos and their address, pick a visit time, and you track every job from estimate to done in one place. Here's what we build: https://nexusbydil.com/services/saas-custom-software/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r6200082103286501103",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online estimate requests with photos, visit booking and a simple job tracker.",
+        "what_is_needed": "Estimates only via call or contact form.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small, practical build; could grow into scheduling crews."
+        },
+        "client_payback": "Faster quotes and fewer back-and-forth calls.",
+        "demand_now": "109 reviews at 4.8; 12 years in business, covering 20 miles around Houston.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Business works today; tool saves time."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/services/saas-custom-software/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "Website asks customers to get in touch to schedule an appointment or request a free estimate.",
+      "thread_id": "1a24f09c0eba8608"
+    },
+    "ChIJTWsgeb3DQIYR8UaWnHJocAw": {
+      "id": "ChIJTWsgeb3DQIYR8UaWnHJocAw",
+      "name": "The One Dance Studio",
+      "segment": "education",
+      "demo": "website",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "address": "6515 Corporate Dr STE M2, Houston, TX 77036",
+      "phone": "(346) 855-0688",
+      "phone_intl": "+1 346-855-0688",
+      "website": "https://the1dancestudio.com/",
+      "maps_url": "https://maps.google.com/?cid=896331167309383409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 62,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "theonedancestudiohouston@gmail.com",
+          "the1dancestudiokaty2026@gmail.com"
+        ]
+      },
+      "emails": [
+        "theonedancestudiohouston@gmail.com"
+      ],
+      "email_source": "their own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 62 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dance studio in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-07",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-07T11:15+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-07T11:17+05:30",
+          "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "draft": {
+        "subject": "Class sign-ups for The One Dance Studio",
+        "body": "Hi The One Dance Studio team,\n\nI saw that sign-ups for your classes and masterclasses go through Google Forms, across both your Chinatown and Katy locations.\n\nWe build class booking systems for studios: students pick a class and pay online, check in with their phone number, and get reminders when their pass is about to run out. You see both locations in one dashboard. You can try it like a student would: https://nexusbydil.com/demos/gym/\n\nWe're a small software team working remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8025973432438054701",
+        "created": "2026-12-07T11:20+05:30"
+      },
+      "brief": {
+        "what_we_build": "Class booking and passes for both locations, phone-number check-in, renewal reminders.",
+        "what_is_needed": "Registrations via Google Forms; no class booking system.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Two-location booking system; studio is small (62 reviews)."
+        },
+        "client_payback": "No manual copying from forms; classes fill and renew with less admin.",
+        "demand_now": "Running masterclasses and expanding across two locations.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Forms get messy fast with two locations."
+        },
+        "premium": [
+          "Try a working demo before paying anything: https://nexusbydil.com/demos/gym/",
+          "Their name, services and branding on it in weeks",
+          "You own the code and data once paid",
+          "Remote team working on US hours over email, phone and Google Meet"
+        ]
+      },
+      "insight": "Class and masterclass sign-ups go through Google Forms; two locations (Chinatown, Katy).",
+      "thread_id": "1a24f09bbab3c44a"
     }
   },
   "searched": {
@@ -5170,7 +5994,36 @@
     "physiotherapy clinic in Tiruchendur": "2026-12-07",
     "bridal makeup studio in Tiruchendur": "2026-12-07",
     "bakery in Tiruchendur": "2026-12-07",
-    "yoga studio in Tiruchendur": "2026-12-07"
+    "yoga studio in Tiruchendur": "2026-12-07",
+    "dental office in Houston, TX": "2026-12-07",
+    "hair salon in Houston, TX": "2026-12-07",
+    "family restaurant in Houston, TX": "2026-12-07",
+    "boxing gym in Houston, TX": "2026-12-07",
+    "boutique in Houston, TX": "2026-12-07",
+    "real estate agent in Houston, TX": "2026-12-07",
+    "tutoring center in Houston, TX": "2026-12-07",
+    "auto repair shop in Houston, TX": "2026-12-07",
+    "chiropractor in Houston, TX": "2026-12-07",
+    "nail salon in Houston, TX": "2026-12-07",
+    "cafe in Houston, TX": "2026-12-07",
+    "yoga studio in Houston, TX": "2026-12-07",
+    "furniture store in Houston, TX": "2026-12-07",
+    "home builder in Houston, TX": "2026-12-07",
+    "driving school in Houston, TX": "2026-12-07",
+    "plumber in Houston, TX": "2026-12-07",
+    "physical therapy clinic in Houston, TX": "2026-12-07",
+    "barber shop in Houston, TX": "2026-12-07",
+    "bakery in Houston, TX": "2026-12-07",
+    "pilates studio in Houston, TX": "2026-12-07",
+    "florist in Houston, TX": "2026-12-07",
+    "music school in Houston, TX": "2026-12-07",
+    "landscaping company in Houston, TX": "2026-12-07",
+    "med spa in Houston, TX": "2026-12-07",
+    "day spa in Houston, TX": "2026-12-07",
+    "martial arts school in Houston, TX": "2026-12-07",
+    "gift shop in Houston, TX": "2026-12-07",
+    "dance studio in Houston, TX": "2026-12-07",
+    "cleaning service in Houston, TX": "2026-12-07"
   },
   "runs": [
     {
