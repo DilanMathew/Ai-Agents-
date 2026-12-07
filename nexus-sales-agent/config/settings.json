@@ -8,67 +8,375 @@
     "website": "https://nexusbydil.com",
     "timezone": "Asia/Kolkata"
   },
-
   "daily_new_leads": 10,
   "followup_after_days": 4,
   "max_followups": 2,
   "default_call_minutes": 30,
-
   "dashboard_url": "https://claude.ai/artifact/3ht1XfgUx1VMYUKdypo9Ts",
-
   "geo_tiers": [
+    {
+      "tier": 5,
+      "label": "USA (East/Central)",
+      "score": 40,
+      "market": "us",
+      "region_code": "US",
+      "country": "USA",
+      "places": [
+        "Houston, TX",
+        "Dallas, TX",
+        "Atlanta, GA",
+        "Charlotte, NC",
+        "Tampa, FL",
+        "Orlando, FL",
+        "Nashville, TN",
+        "Raleigh, NC",
+        "Columbus, OH",
+        "Jacksonville, FL"
+      ]
+    },
+    {
+      "tier": 6,
+      "label": "USA (more cities)",
+      "score": 35,
+      "market": "us",
+      "region_code": "US",
+      "country": "USA",
+      "places": [
+        "San Antonio, TX",
+        "Austin, TX",
+        "Indianapolis, IN",
+        "Louisville, KY",
+        "Richmond, VA",
+        "Birmingham, AL",
+        "Memphis, TN",
+        "Oklahoma City, OK",
+        "Kansas City, MO",
+        "Phoenix, AZ"
+      ]
+    },
     {
       "tier": 1,
       "label": "Tuticorin",
       "score": 40,
-      "places": ["Thoothukudi"]
+      "places": [
+        "Thoothukudi"
+      ],
+      "market": "in",
+      "region_code": "IN",
+      "country": "India"
     },
     {
       "tier": 2,
       "label": "Near Tuticorin",
       "score": 30,
-      "places": ["Tiruchendur", "Kovilpatti", "Tirunelveli", "Kayalpattinam", "Srivaikuntam",
-                 "Sathankulam", "Vilathikulam", "Nagercoil", "Sivakasi", "Virudhunagar",
-                 "Madurai", "Ramanathapuram"]
+      "places": [
+        "Tiruchendur",
+        "Kovilpatti",
+        "Tirunelveli",
+        "Kayalpattinam",
+        "Srivaikuntam",
+        "Sathankulam",
+        "Vilathikulam",
+        "Nagercoil",
+        "Sivakasi",
+        "Virudhunagar",
+        "Madurai",
+        "Ramanathapuram"
+      ],
+      "market": "in",
+      "region_code": "IN",
+      "country": "India"
     },
     {
       "tier": 3,
       "label": "Chennai",
       "score": 20,
-      "places": ["Chennai", "Tambaram", "Velachery", "Anna Nagar Chennai", "Porur", "OMR Chennai"]
+      "places": [
+        "Chennai",
+        "Tambaram",
+        "Velachery",
+        "Anna Nagar Chennai",
+        "Porur",
+        "OMR Chennai"
+      ],
+      "market": "in",
+      "region_code": "IN",
+      "country": "India"
     },
     {
       "tier": 4,
       "label": "Nearby states",
       "score": 10,
-      "places": ["Thiruvananthapuram", "Kochi", "Bengaluru", "Puducherry", "Tirupati"]
+      "places": [
+        "Thiruvananthapuram",
+        "Kochi",
+        "Bengaluru",
+        "Puducherry",
+        "Tirupati"
+      ],
+      "market": "in",
+      "region_code": "IN",
+      "country": "India"
     }
   ],
-
   "segments": [
-    {"key": "clinic",      "queries": ["dental clinic", "skin clinic", "physiotherapy clinic", "diagnostic lab"], "demo": "clinic",      "manual_ops": true},
-    {"key": "salon",       "queries": ["beauty salon", "spa", "bridal makeup studio"],                          "demo": "salon",       "manual_ops": true},
-    {"key": "restaurant",  "queries": ["restaurant", "cafe", "bakery"],                                         "demo": "restaurant",  "manual_ops": true},
-    {"key": "gym",         "queries": ["gym", "fitness studio", "yoga studio"],                                 "demo": "gym",         "manual_ops": true},
-    {"key": "shop",        "queries": ["boutique", "handloom store", "mobile shop", "furniture store"],         "demo": "shop",        "manual_ops": false},
-    {"key": "realestate",  "queries": ["real estate agent", "builders and developers"],                         "demo": "realestate",  "manual_ops": false},
-    {"key": "education",   "queries": ["coaching centre", "tuition centre", "driving school", "music school"],  "demo": "website",     "manual_ops": true},
-    {"key": "services",    "queries": ["travel agency", "car service centre", "event management", "interior designer", "courier service"], "demo": "website", "manual_ops": true}
+    {
+      "key": "clinic",
+      "queries": [
+        "dental clinic",
+        "skin clinic",
+        "physiotherapy clinic",
+        "diagnostic lab"
+      ],
+      "demo": "clinic",
+      "manual_ops": true,
+      "queries_by_market": {
+        "us": [
+          "dental office",
+          "chiropractor",
+          "physical therapy clinic",
+          "med spa"
+        ]
+      }
+    },
+    {
+      "key": "salon",
+      "queries": [
+        "beauty salon",
+        "spa",
+        "bridal makeup studio"
+      ],
+      "demo": "salon",
+      "manual_ops": true,
+      "queries_by_market": {
+        "us": [
+          "hair salon",
+          "nail salon",
+          "barber shop",
+          "day spa"
+        ]
+      }
+    },
+    {
+      "key": "restaurant",
+      "queries": [
+        "restaurant",
+        "cafe",
+        "bakery"
+      ],
+      "demo": "restaurant",
+      "manual_ops": true,
+      "queries_by_market": {
+        "us": [
+          "family restaurant",
+          "cafe",
+          "bakery"
+        ]
+      }
+    },
+    {
+      "key": "gym",
+      "queries": [
+        "gym",
+        "fitness studio",
+        "yoga studio"
+      ],
+      "demo": "gym",
+      "manual_ops": true,
+      "queries_by_market": {
+        "us": [
+          "boxing gym",
+          "yoga studio",
+          "pilates studio",
+          "martial arts school"
+        ]
+      }
+    },
+    {
+      "key": "shop",
+      "queries": [
+        "boutique",
+        "handloom store",
+        "mobile shop",
+        "furniture store"
+      ],
+      "demo": "shop",
+      "manual_ops": false,
+      "queries_by_market": {
+        "us": [
+          "boutique",
+          "furniture store",
+          "florist",
+          "gift shop"
+        ]
+      }
+    },
+    {
+      "key": "realestate",
+      "queries": [
+        "real estate agent",
+        "builders and developers"
+      ],
+      "demo": "realestate",
+      "manual_ops": false,
+      "queries_by_market": {
+        "us": [
+          "real estate agent",
+          "home builder"
+        ]
+      }
+    },
+    {
+      "key": "education",
+      "queries": [
+        "coaching centre",
+        "tuition centre",
+        "driving school",
+        "music school"
+      ],
+      "demo": "website",
+      "manual_ops": true,
+      "queries_by_market": {
+        "us": [
+          "tutoring center",
+          "driving school",
+          "music school",
+          "dance studio"
+        ]
+      }
+    },
+    {
+      "key": "services",
+      "queries": [
+        "travel agency",
+        "car service centre",
+        "event management",
+        "interior designer",
+        "courier service"
+      ],
+      "demo": "website",
+      "manual_ops": true,
+      "queries_by_market": {
+        "us": [
+          "auto repair shop",
+          "plumber",
+          "landscaping company",
+          "cleaning service",
+          "event planner"
+        ]
+      }
+    }
   ],
-
   "exclude": {
     "max_review_count": 1500,
-    "name_keywords": ["hospital", "medical college", "university", "bank", "port trust", "thermal",
-                      "power plant", "industries ltd", "limited", "pvt ltd", "corporation", "government",
-                      "kfc", "mcdonald", "domino", "pizza hut", "starbucks", "reliance", "tanishq",
-                      "apollo", "lenskart", "trends", "more supermarket", "d-mart", "dmart",
-                      "toni&guy", "toni & guy", "naturals", "lakme", "jawed habib", "limelite", "bounce salon",
-                      "clove dental", "sabka dentist", "cult.fit", "anytime fitness", "gold's gym", "zudio", "max fashion",
-                      "a2b", "adyar ananda bhavan", "saravana bhavan", "haldiram", "barbeque nation"],
-    "types": ["hospital", "university", "bank", "government_office", "local_government_office",
-              "city_hall", "police", "atm", "gas_station", "lodging"]
+    "name_keywords": [
+      "hospital",
+      "medical college",
+      "university",
+      "bank",
+      "port trust",
+      "thermal",
+      "power plant",
+      "industries ltd",
+      "limited",
+      "pvt ltd",
+      "corporation",
+      "government",
+      "kfc",
+      "mcdonald",
+      "domino",
+      "pizza hut",
+      "starbucks",
+      "reliance",
+      "tanishq",
+      "apollo",
+      "lenskart",
+      "trends",
+      "more supermarket",
+      "d-mart",
+      "dmart",
+      "toni&guy",
+      "toni & guy",
+      "naturals",
+      "lakme",
+      "jawed habib",
+      "limelite",
+      "bounce salon",
+      "clove dental",
+      "sabka dentist",
+      "cult.fit",
+      "anytime fitness",
+      "gold's gym",
+      "zudio",
+      "max fashion",
+      "a2b",
+      "adyar ananda bhavan",
+      "saravana bhavan",
+      "haldiram",
+      "barbeque nation",
+      "great clips",
+      "supercuts",
+      "sport clips",
+      "fantastic sams",
+      "subway",
+      "dunkin",
+      "chipotle",
+      "planet fitness",
+      "orangetheory",
+      "f45",
+      "crunch fitness",
+      "la fitness",
+      "massage envy",
+      "hand & stone",
+      "european wax",
+      "aspen dental",
+      "heartland dental",
+      "smile direct",
+      "kumon",
+      "mathnasium",
+      "sylvan",
+      "huntington learning",
+      "ulta",
+      "drybar",
+      "re/max",
+      "keller williams",
+      "coldwell banker",
+      "century 21",
+      "berkshire hathaway",
+      "sotheby",
+      "jiffy lube",
+      "midas",
+      "meineke",
+      "firestone",
+      "pep boys",
+      "valvoline",
+      "roto-rooter",
+      "servpro",
+      "molly maid",
+      "merry maids",
+      "the joint chiropractic",
+      "athletico",
+      "ati physical therapy",
+      "dominos",
+      "wingstop",
+      "panera",
+      "taco bell",
+      "walgreens"
+    ],
+    "types": [
+      "hospital",
+      "university",
+      "bank",
+      "government_office",
+      "local_government_office",
+      "city_hall",
+      "police",
+      "atm",
+      "gas_station",
+      "lodging",
+      "car_dealer"
+    ]
   },
-
   "scoring": {
     "no_website": 25,
     "weak_website": 15,
@@ -78,5 +386,11 @@
     "email_found": 5,
     "high_threshold": 70,
     "medium_threshold": 45
-  }
+  },
+  "focus_market": "us",
+  "us_send_window_ist": "18:30-21:30",
+  "us_call_window_ist": [
+    "19:00",
+    "23:00"
+  ]
 }
