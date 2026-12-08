@@ -5161,7 +5161,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Tiruchendur",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5172,6 +5172,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "146 Google reviews (4.9★); free demo class is requested through a contact form, so each one needs a call back to fix a time.",
@@ -5243,7 +5247,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Tiruchendur",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5254,6 +5258,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "Offices in Kayalpattinam, Tirunelveli, Chennai and Bangalore, 53 Google reviews, but the contact page has no enquiry form: clients can only email.",
@@ -5314,7 +5322,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5329,6 +5337,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "65 Google reviews (4.9★) but no website; event bookings and enquiries likely all by phone.",
@@ -5386,7 +5398,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dental clinic in Kovilpatti",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5397,6 +5409,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "209 Google reviews (4.9★), implant and facial surgery centre, but no website; appointments likely by phone only.",
@@ -5453,7 +5469,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5464,6 +5480,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "45 Google reviews, no website: no place online to show finished interiors.",
@@ -5520,7 +5540,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5531,6 +5551,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "22 Google reviews, no website; lesson and licence enquiries likely by phone only.",
@@ -5587,7 +5611,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5598,6 +5622,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "No website; events and decoration bookings likely by phone and WhatsApp.",
@@ -5654,7 +5682,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5665,6 +5693,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "No website; only 1 Google review, so little online proof of their work.",
@@ -5721,7 +5753,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5732,6 +5764,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "No website and no Google reviews yet; no online portfolio.",
@@ -5787,7 +5823,7 @@
         "No website"
       ],
       "found_by": "furniture store in Tiruchendur",
-      "status": "no_email",
+      "status": "lost",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5798,6 +5834,10 @@
         {
           "at": "2026-12-08T08:09+05:30",
           "event": "No public email found; WhatsApp opener written"
+        },
+        {
+          "at": "2026-12-08T10:24+05:30",
+          "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
         }
       ],
       "insight": "33 Google reviews on North Car Street but no website or online catalogue.",

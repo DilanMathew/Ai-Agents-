@@ -1,11 +1,11 @@
 """Find and score small-business lead candidates with the Google Places API (New).
 
-Works outward through the geography tiers in config/settings.json
-(Tuticorin -> nearby towns -> Chennai -> nearby states), skips businesses
+Works through the geography tiers in config/settings.json in the order they are
+listed, optionally only one region (--region us | north_india), skips businesses
 already in the CRM and searches run in the last 60 days, drops large or
 excluded businesses, checks each business's website, and scores them.
 
-  python3 scripts/find_leads.py [--want 30] [--per-query 4] [--max-queries 25] [--out out/candidates.json] [--no-site-check]
+  python3 scripts/find_leads.py [--region us|north_india] [--want 30] [--per-query 4] [--max-queries 25] [--out out/candidates.json] [--no-site-check]
 
 The API key comes from GOOGLE_PLACES_API_KEY if set. In a Claude cloud session
 the key is saved as a network secret for places.googleapis.com and the proxy
@@ -46,8 +46,8 @@ class PlacesError(RuntimeError):
     pass
 
 
-def places_search(query: str, page_token: str | None = None) -> dict:
-    body = {"textQuery": query, "regionCode": "IN", "languageCode": "en", "pageSize": 20}
+def places_search(query: str, region: str = "IN", page_token: str | None = None) -> dict:
+    body = {"textQuery": query, "regionCode": region, "languageCode": "en", "pageSize": 20}
     if page_token:
         body["pageToken"] = page_token
     req = urllib.request.Request(
@@ -178,17 +178,32 @@ def score(p: dict, tier: dict, seg: dict, site: dict, cfg: dict) -> tuple[int, l
     return pts, why + [f"Priority {prio}"]
 
 
-def search_plan(cfg: dict, searched: dict):
-    """Yield (tier, place, segment, query) in priority order, skipping recent searches."""
+def seg_queries(seg: dict, tier: dict) -> list[str]:
+    """Search phrases for a segment in this tier's market (US wording differs from Indian)."""
+    return (seg.get("queries_by_market") or {}).get(tier.get("market", "in"), seg["queries"])
+
+
+def tier_region(tier: dict) -> str:
+    return tier.get("region") or ("us" if tier.get("market") == "us" else "india")
+
+
+def search_plan(cfg: dict, searched: dict, region: str | None = None):
+    """Yield (tier, place, segment, query) in priority order, skipping recent searches.
+
+    Tiers in a paused region (settings "paused_regions") are never searched."""
     cutoff = (date.today() - timedelta(days=RESEARCH_AFTER_DAYS)).isoformat()
+    paused = set(cfg.get("paused_regions", []))
     for tier in cfg["geo_tiers"]:
+        if tier_region(tier) in paused or (region and tier_region(tier) != region):
+            continue
         for place in tier["places"]:
             # interleave segments so one day is not all salons
-            for i in range(max(len(s["queries"]) for s in cfg["segments"])):
+            for i in range(max(len(seg_queries(s, tier)) for s in cfg["segments"])):
                 for seg in cfg["segments"]:
-                    if i >= len(seg["queries"]):
+                    queries = seg_queries(seg, tier)
+                    if i >= len(queries):
                         continue
-                    q = f"{seg['queries'][i]} in {place}"
+                    q = f"{queries[i]} in {place}"
                     if searched.get(q, "") >= cutoff:
                         continue
                     yield tier, place, seg, q
@@ -200,6 +215,7 @@ def main(argv: list[str]) -> int:
     site_check = "--no-site-check" not in argv
     max_queries = int(argv[argv.index("--max-queries") + 1]) if "--max-queries" in argv else 25
     per_query = int(argv[argv.index("--per-query") + 1]) if "--per-query" in argv else 4
+    region = argv[argv.index("--region") + 1] if "--region" in argv else None
 
     cfg = crm_mod.load_settings()
     if "--recheck" in argv:  # re-run site checks and scores on an existing candidates file
@@ -226,11 +242,11 @@ def main(argv: list[str]) -> int:
     skipped: dict[str, int] = {}
     queries_run = 0
 
-    for tier, place, seg, q in search_plan(cfg, crm.setdefault("searched", {})):
+    for tier, place, seg, q in search_plan(cfg, crm.setdefault("searched", {}), region):
         if len(cands) >= want or queries_run >= max_queries:
             break
         try:
-            res = places_search(q)
+            res = places_search(q, tier.get("region_code", "IN"))
         except PlacesError as e:
             print(f"ERROR {e}", file=sys.stderr)
             if queries_run == 0:
@@ -259,6 +275,8 @@ def main(argv: list[str]) -> int:
                 "demo": seg["demo"],
                 "category": (p.get("primaryTypeDisplayName") or {}).get("text") or seg["queries"][0],
                 "tier": tier["tier"], "tier_label": tier["label"], "city": place,
+                "country": tier.get("country", "India"), "market": tier.get("market", "in"),
+                "region": tier_region(tier),
                 "address": p.get("formattedAddress"),
                 "phone": phone, "phone_intl": p.get("internationalPhoneNumber"),
                 "website": p.get("websiteUri"), "maps_url": p.get("googleMapsUri"),
@@ -282,7 +300,7 @@ def main(argv: list[str]) -> int:
     print(f"{len(ranked)} candidates from {queries_run} searches -> {out}")
     print(f"skipped: {skipped}")
     for c in ranked:
-        print(f"{c['priority']:6} {c['score']:3}  T{c['tier']} {c['name'][:40]:40} "
+        print(f"{c['priority']:6} {c['score']:3}  T{c['tier']} {c.get('country', '')[:5]:5} {c['name'][:40]:40} "
               f"{'email' if c['emails'] else 'no-email':8} {c['site_check'].get('kind')}")
     return 0
 

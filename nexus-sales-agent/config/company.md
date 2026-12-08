@@ -22,6 +22,13 @@ Source: https://nexusbydil.com (read 2026-12-01). Update this file when services
 
 All demos page: https://nexusbydil.com/demos/ · Free "3 AI ideas for your website" tool on the home page.
 
+## Selling points for US leads (main market from 8 Dec 2026)
+- Try a working demo for your exact business type before paying anything.
+- Your name, services and branding on it "in weeks"; plain communication and working software early.
+- You own the code and data once paid.
+- Remote team: we work over email, phone and Google Meet at a time that suits you (US mornings are our evenings).
+- Do NOT say "local team" or offer to meet in person for US leads. Do not mention cost savings of an Indian team or make claims about price.
+
 ## Selling points (use 1–2 per email, not all)
 - Try a working demo for your exact business type before paying anything.
 - Your name, menu, services, prices and branding on it "in weeks".
@@ -33,4 +40,4 @@ All demos page: https://nexusbydil.com/demos/ · Free "3 AI ideas for your websi
 Not published on the website. Do NOT quote prices in emails. If a lead asks, the draft reply offers a short call to scope it. (Owner: add starting prices here if you want them used.)
 
 ## Do not pitch
-Large enterprises, hospitals, factories, port/industrial firms, banks, government, national chains. Small and owner-run businesses only.
+Large enterprises, hospitals, factories, port/industrial firms, banks, government, national chains and franchise locations (e.g. a Great Clips or a RE/MAX office). Small and owner-run businesses only.

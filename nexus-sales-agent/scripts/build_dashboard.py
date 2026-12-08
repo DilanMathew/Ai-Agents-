@@ -123,7 +123,7 @@ def lead_card(l: dict, open_draft: bool = False) -> str:
     <div class="lead-title">{prio(l.get('priority'))}<h3>{e(l['name'])}</h3></div>
     {pill(l.get('status', 'new'))}
   </header>
-  <p class="meta">{e(seg)} · {e(l.get('city'))} <span class="tier">Tier {e(l.get('tier'))}</span>{rating} · score <b class="num">{e(l.get('score'))}</b></p>
+  <p class="meta">{e(seg)} · {e(l.get('city'))} <span class="tier">{e(l.get('tier_label') or ('Tier ' + str(l.get('tier'))))}</span>{rating} · score <b class="num">{e(l.get('score'))}</b></p>
   {insight}{reply}
   <ul class="reasons">{reasons}</ul>
   <div class="contact">{''.join(contact) or '<span class="muted">No contact found yet</span>'}</div>
@@ -355,7 +355,7 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
 
   <section>
     <h2>{batch_label} <span class="count">{n_today}</span></h2>
-    <p class="hint">Highest priority first. To approve an email, open Gmail ({sender}) → Drafts → Send. Delete a draft to reject it.</p>
+    <p class="hint">Highest priority first. To approve an email, open Gmail ({sender}) → Drafts → Send. Delete a draft to reject it. US leads: send between 6:30 and 9:30 PM IST (morning in the US), or use Gmail's Schedule send.</p>
     <div class="grid">{today}</div>
   </section>
 
