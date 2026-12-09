@@ -4,6 +4,7 @@
 """
 from __future__ import annotations
 
+import base64
 import html
 import sys
 from datetime import date, datetime, timedelta
@@ -12,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import crm as crm_mod  # noqa: E402
 import linkedin  # noqa: E402
+import post_image  # noqa: E402
 
 OUT = crm_mod.ROOT / "out" / "dashboard.html"
 STATUS_LABEL = {
@@ -132,6 +134,22 @@ def lead_card(l: dict, open_draft: bool = False) -> str:
 </article>"""
 
 
+def post_image_html(post: dict, alerts: list[str]) -> str:
+    """The post's image card as an embedded PNG the owner can save or copy and attach on LinkedIn."""
+    try:
+        png = post_image.render(post)
+    except Exception as err:  # noqa: BLE001 - show the failure, keep the dashboard
+        alerts.append(f"LinkedIn image could not be made: {err}")
+        return (f'<p class="muted"><span class="k">Image idea</span> {e(post["image_idea"])}</p>'
+                if post.get("image_idea") else "")
+    uri = "data:image/png;base64," + base64.b64encode(png.read_bytes()).decode()
+    alt = (post.get("image") or {}).get("headline") or post.get("image_idea") or "LinkedIn post image"
+    return (f'<figure class="post-img"><img src="{uri}" alt="{e(alt)}" width="1200" height="1200">'
+            f'<figcaption><button type="button" data-copy-img>Copy image</button>'
+            f'<span class="muted">or right-click / long-press the image → Save image, then attach it to the post.</span>'
+            f'</figcaption></figure>')
+
+
 def build(alerts: list[str]) -> str:
     crm = crm_mod.load()
     settings = crm_mod.load_settings()
@@ -172,7 +190,6 @@ def build(alerts: list[str]) -> str:
         f'<span class="bar"><i style="width:{100 * counts[s] / maxc:.0f}%"></i></span><b class="num">{counts[s]}</b></div>'
         for s in crm_mod.STATUSES if counts.get(s))
 
-    alert_html = "".join(f'<p class="alert">{e(a)}</p>' for a in alerts)
     calls_html = "".join(
         f'<li><time>{fmt_when(l["call"]["when"])}</time><div><b>{e(l["name"])}</b> · {e(l.get("city"))}'
         f'<br><span class="muted">{e((l.get("call") or {}).get("notes") or (l.get("reply") or {}).get("summary") or "")}</span></div>'
@@ -208,10 +225,11 @@ def build(alerts: list[str]) -> str:
                    f'<div class="post-actions"><button type="button" data-copy="{e(post["text"])}">Copy post</button>'
                    f'<button type="button" data-copy="{e(comment)}">Copy first comment</button>'
                    f'<a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">Open LinkedIn</a></div>'
-                   + (f'<p class="muted"><span class="k">Image idea</span> {e(post["image_idea"])}</p>' if post.get("image_idea") else "")
+                   + post_image_html(post, alerts)
                    + '</div>')
     else:
         li_html = '<p class="empty">No LinkedIn post due today.</p>'
+    alert_html = "".join(f'<p class="alert">{e(a)}</p>' for a in alerts)
     last_run = (crm.get("runs") or [{}])[-1].get("at", now.isoformat(timespec="minutes"))
     return TEMPLATE.format(
         date=now.strftime("%A, %d %B %Y"), last_run=fmt_when(last_run), alerts=alert_html,
@@ -321,6 +339,9 @@ th {{ position: sticky; top: 0; background: var(--surface); font: 500 0.7rem var
 .post {{ background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; max-width: 720px; }}
 .post p {{ margin: 0; }}
 .post pre {{ white-space: pre-wrap; font: 0.92rem/1.6 var(--f-body); margin: 0; overflow-wrap: anywhere; }}
+.post-img {{ margin: 0; display: grid; gap: 8px; max-width: 420px; }}
+.post-img img {{ width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }}
+.post-img figcaption {{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.8rem; }}
 .post-actions {{ display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 0.85rem; }}
 footer {{ font-size: 0.8rem; color: var(--muted); }}
 @media (max-width: 760px) {{
@@ -383,6 +404,20 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
   <footer>Updated every morning at 8:30 AM IST by the NEXUS sales agent. Nothing is emailed until you press Send in Gmail.</footer>
 </main>
 <script>
+document.addEventListener("click", function (ev) {{
+  var ib = ev.target.closest("button[data-copy-img]");
+  if (!ib) return;
+  var img = ib.closest("figure").querySelector("img"), old = ib.textContent;
+  function done(ok) {{ ib.textContent = ok ? "Copied" : "Right-click the image to save"; setTimeout(function () {{ ib.textContent = old; }}, 2200); }}
+  try {{
+    var c = document.createElement("canvas"); c.width = img.naturalWidth; c.height = img.naturalHeight;
+    c.getContext("2d").drawImage(img, 0, 0);
+    c.toBlob(function (blob) {{
+      try {{ navigator.clipboard.write([new ClipboardItem({{"image/png": blob}})]).then(function () {{ done(true); }}, function () {{ done(false); }}); }}
+      catch (err) {{ done(false); }}
+    }}, "image/png");
+  }} catch (err) {{ done(false); }}
+}});
 document.addEventListener("click", function (ev) {{
   var b = ev.target.closest("button[data-copy]");
   if (!b) return;

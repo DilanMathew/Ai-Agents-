@@ -235,7 +235,15 @@ The owner copies it from the dashboard and posts it by hand. You never post anyw
    - Facts only from the source; never invent numbers, quotes or results. No prices,
      no personal names, max 1 emoji. Put the source link in `first_comment`
      ("Source: <title> <url>"), since LinkedIn shows posts with links less.
-5. Add an `image_idea`: one line describing a simple image or screenshot to attach.
+5. Add an `image_idea` (one line describing the picture) and an `image` for the post's image card
+   (owner's instruction, 9 Dec 2026: every post comes with an image on the dashboard):
+   `"image": {"headline": "...", "points": ["...", "..."], "callout": "...", "kicker": "AI news · discussion"}`
+   - `headline`: the post's question or opinion, 12 words or fewer.
+   - `points`: 2–4 steps or facts from the post, 6 words or fewer each (shown as a numbered flow).
+   - `callout`: optional, the catch or open question, 8 words or fewer.
+   - Same rules as the post: facts only from the source, no invented numbers, no prices, no names.
+   The dashboard renders it as a 1200×1200 PNG (`scripts/post_image.py`) under the post, with
+   "Copy image". To check it by itself: `python3 scripts/post_image.py` → `out/linkedin/<date>.png`.
 6. Save: write the JSON to `out/post.json` and run `python3 scripts/linkedin.py add out/post.json`.
 
 ### 7. Publish the dashboard

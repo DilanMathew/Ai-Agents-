@@ -5,7 +5,8 @@
   python3 scripts/linkedin.py recent [N]          # last N posts (topics to avoid repeating)
   python3 scripts/linkedin.py add <post.json>     # save today's post
       post.json: {"topic": "...", "source_title": "...", "source_url": "...",
-                  "text": "...full post...", "image_idea": "...", "first_comment": "..."}
+                  "text": "...full post...", "image_idea": "...", "first_comment": "...",
+                  "image": {"headline": "...", "points": ["..."], "callout": "..."}}  # see post_image.py
   python3 scripts/linkedin.py posted [YYYY-MM-DD] # mark a day's post as posted (default today)
 """
 from __future__ import annotations
