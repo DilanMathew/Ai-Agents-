@@ -191,6 +191,15 @@ def build(alerts: list[str]) -> str:
         for l in recent)
 
     post = linkedin.today_post()
+    li_note = ""
+    if not post:
+        last = linkedin.latest_post()
+        nxt = linkedin.next_due()
+        li_note = (f'<p class="hint">New post every {linkedin.every_days()} days. Next one: {e(nxt)}.'
+                   + (f' Showing the {e(last["date"])} post, not yet marked as posted.' if last and last.get("status") != "posted" else "")
+                   + '</p>')
+        if last and last.get("status") != "posted":
+            post = last
     if post:
         src = (f'<a href="{e(post["source_url"])}" target="_blank" rel="noopener">{e(post.get("source_title") or "Source")}</a>')
         comment = post.get("first_comment") or f'Source: {post["source_url"]}'
@@ -202,12 +211,12 @@ def build(alerts: list[str]) -> str:
                    + (f'<p class="muted"><span class="k">Image idea</span> {e(post["image_idea"])}</p>' if post.get("image_idea") else "")
                    + '</div>')
     else:
-        li_html = '<p class="empty">Today\'s LinkedIn post appears here after the morning run.</p>'
+        li_html = '<p class="empty">No LinkedIn post due today.</p>'
     last_run = (crm.get("runs") or [{}])[-1].get("at", now.isoformat(timespec="minutes"))
     return TEMPLATE.format(
         date=now.strftime("%A, %d %B %Y"), last_run=fmt_when(last_run), alerts=alert_html,
         n_wait=len(waiting), n_reply=len(needs_you), n_calls=len(calls), n_active=len(active),
-        n_today=len(todays), batch_label=batch_label, calls=calls_html, linkedin=li_html, needs=needs_html, today=today_html,
+        n_today=len(todays), batch_label=batch_label, calls=calls_html, linkedin=li_note + li_html, needs=needs_html, today=today_html,
         followups=(f'<section><h2>Follow-ups drafted today <span class="count">{len(followups_today)}</span></h2>'
                    f'<div class="grid">{fu_html}</div></section>') if followups_today else "",
         pipeline=pipeline or '<p class="empty">Pipeline fills up as leads are added.</p>',
@@ -337,7 +346,7 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
   </div>
 
   <section>
-    <h2>Today's LinkedIn post</h2>
+    <h2>LinkedIn post</h2>
     <p class="hint">Copy it, post it on the NEXUS by DIL company page, then paste the first comment with the source link.</p>
     {linkedin}
   </section>

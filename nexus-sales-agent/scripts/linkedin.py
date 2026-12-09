@@ -1,4 +1,6 @@
-"""Daily LinkedIn post store (data/linkedin.json).
+"""LinkedIn post store (data/linkedin.json). One post every `linkedin.every_days` days (settings.json).
+
+  python3 scripts/linkedin.py due                 # "due" or "not due, next on YYYY-MM-DD"
 
   python3 scripts/linkedin.py recent [N]          # last N posts (topics to avoid repeating)
   python3 scripts/linkedin.py add <post.json>     # save today's post
@@ -31,10 +33,40 @@ def today_post(d: dict | None = None) -> dict | None:
     return next((p for p in reversed(d["posts"]) if p["date"] == crm.today()), None)
 
 
+def latest_post(d: dict | None = None) -> dict | None:
+    d = d or load()
+    return d["posts"][-1] if d["posts"] else None
+
+
+def every_days() -> int:
+    try:
+        s = json.loads((crm.ROOT / "config" / "settings.json").read_text())
+        return int(s.get("linkedin", {}).get("every_days", 1))
+    except Exception:
+        return 1
+
+
+def next_due() -> str:
+    """Date the next post is due (today if overdue or none yet)."""
+    from datetime import date, timedelta
+    last = latest_post()
+    if not last:
+        return crm.today()
+    due = date.fromisoformat(last["date"]) + timedelta(days=every_days())
+    return max(due.isoformat(), crm.today())
+
+
 def main(argv: list[str]) -> int:
     d = load()
     cmd = argv[0] if argv else ""
-    if cmd == "recent":
+    if cmd == "due":
+        if today_post(d):
+            print(f"done: today's post already saved; next on {next_due()}")
+        elif next_due() <= crm.today():
+            print("due")
+        else:
+            print(f"not due, next on {next_due()}")
+    elif cmd == "recent":
         n = int(argv[1]) if len(argv) > 1 else 14
         for p in d["posts"][-n:]:
             print(f"{p['date']}  {p.get('status','draft'):7}  {p['topic']}  ({p.get('source_url','')})")

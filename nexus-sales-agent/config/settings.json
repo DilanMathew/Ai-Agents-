@@ -457,5 +457,10 @@
   "us_call_window_ist": [
     "19:00",
     "23:00"
-  ]
+  ],
+  "linkedin": {
+    "every_days": 2,
+    "style": "discussion",
+    "note": "Owner's instruction 9 Dec 2026: one post every 2 days, written as a discussion of recent AI news, ending with what we build at NEXUS by DIL and a question."
+  }
 }
