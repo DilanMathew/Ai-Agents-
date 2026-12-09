@@ -60,6 +60,10 @@
         {
           "at": "2026-12-07T08:07+05:30",
           "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Follow-up draft discarded by owner (not sent). Tamil Nadu paused: no more follow-ups"
         }
       ],
       "insight": "1,000+ Google reviews; many courses (UPSC, TNPSC, SI, banking) means lots of batch/timing enquiry calls.",
@@ -92,7 +96,7 @@
         ]
       },
       "contacted_on": "2026-12-03",
-      "followup_draft_pending": true
+      "followup_draft_pending": false
     },
     "ChIJS_RnfnnvAzsRdJyomjLQPrM": {
       "id": "ChIJS_RnfnnvAzsRdJyomjLQPrM",
@@ -153,6 +157,10 @@
         {
           "at": "2026-12-07T08:07+05:30",
           "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Follow-up draft discarded by owner (not sent). Tamil Nadu paused: no more follow-ups"
         }
       ],
       "insight": "449 Google reviews; table bookings on the website go through a phone call.",
@@ -185,7 +193,7 @@
         ]
       },
       "contacted_on": "2026-12-03",
-      "followup_draft_pending": true
+      "followup_draft_pending": false
     },
     "ChIJ13wQbU7vAzsRWY5hZlpLMKE": {
       "id": "ChIJ13wQbU7vAzsRWY5hZlpLMKE",
@@ -246,6 +254,10 @@
         {
           "at": "2026-12-07T08:07+05:30",
           "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Follow-up draft discarded by owner (not sent). Tamil Nadu paused: no more follow-ups"
         }
       ],
       "insight": "5.0 rating on 423 reviews; estimate requests come by phone and website form.",
@@ -278,7 +290,7 @@
         ]
       },
       "contacted_on": "2026-12-03",
-      "followup_draft_pending": true
+      "followup_draft_pending": false
     },
     "ChIJjTlZC5XvAzsRY2SgU5NuCiU": {
       "id": "ChIJjTlZC5XvAzsRY2SgU5NuCiU",
@@ -339,6 +351,10 @@
         {
           "at": "2026-12-07T08:07+05:30",
           "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Follow-up draft discarded by owner (not sent). Tamil Nadu paused: no more follow-ups"
         }
       ],
       "insight": "358 reviews at 4.9; wide service list incl. bridal = busy appointment book.",
@@ -372,7 +388,7 @@
         ]
       },
       "contacted_on": "2026-12-03",
-      "followup_draft_pending": true
+      "followup_draft_pending": false
     },
     "ChIJncx7tGPvAzsRX6YfwAZpsRM": {
       "id": "ChIJncx7tGPvAzsRX6YfwAZpsRM",
@@ -433,6 +449,10 @@
         {
           "at": "2026-12-07T08:07+05:30",
           "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Follow-up draft discarded by owner (not sent). Tamil Nadu paused: no more follow-ups"
         }
       ],
       "insight": "NEET/JEE/CA coaching, just opened a new branch; parent updates and admission enquiries across branches.",
@@ -465,7 +485,7 @@
         ]
       },
       "contacted_on": "2026-12-03",
-      "followup_draft_pending": true
+      "followup_draft_pending": false
     },
     "ChIJ_159njfvAzsRyNviZdgRhvg": {
       "id": "ChIJ_159njfvAzsRyNviZdgRhvg",
@@ -871,6 +891,10 @@
         {
           "at": "2026-12-07T08:07+05:30",
           "event": "Follow-up 1 drafted in Gmail thread (no reply after 4 days)"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Follow-up draft discarded by owner (not sent). Tamil Nadu paused: no more follow-ups"
         }
       ],
       "draft": {
@@ -900,7 +924,7 @@
       },
       "contacted_on": "2026-12-03",
       "thread_id": "1a23b420b4c10dbb",
-      "followup_draft_pending": true
+      "followup_draft_pending": false
     },
     "cid:2381198902225789497": {
       "id": "cid:2381198902225789497",
@@ -2962,7 +2986,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-05",
       "followups": 0,
       "history": [
@@ -2973,6 +2997,10 @@
         {
           "at": "2026-12-05T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "draft": {
@@ -3045,7 +3073,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-05",
       "followups": 0,
       "history": [
@@ -3056,6 +3084,10 @@
         {
           "at": "2026-12-05T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "draft": {
@@ -3127,7 +3159,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-05",
       "followups": 0,
       "history": [
@@ -3138,6 +3170,10 @@
         {
           "at": "2026-12-05T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "draft": {
@@ -3210,7 +3246,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-05",
       "followups": 0,
       "history": [
@@ -3221,6 +3257,10 @@
         {
           "at": "2026-12-05T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "draft": {
@@ -3292,7 +3332,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "beauty salon in Tiruchendur",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-05",
       "followups": 0,
       "history": [
@@ -3303,6 +3343,10 @@
         {
           "at": "2026-12-05T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "draft": {
@@ -3373,7 +3417,7 @@
         "Busy: 137 Google reviews, 4.1★"
       ],
       "found_by": "furniture store in Thoothukudi",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-05",
       "followups": 0,
       "history": [
@@ -3384,6 +3428,10 @@
         {
           "at": "2026-12-05T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "draft": {
@@ -3735,7 +3783,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Tiruchendur",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-06",
       "followups": 0,
       "history": [
@@ -3746,6 +3794,10 @@
         {
           "at": "2026-12-06T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "insight": "360 Google reviews (4.5★) on Tiruchendur Road; a busy restaurant where QR table ordering would help at peak hours.",
@@ -3816,7 +3868,7 @@
         "Location: Near Tuticorin"
       ],
       "found_by": "real estate agent in Tiruchendur",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-06",
       "followups": 0,
       "history": [
@@ -3827,6 +3879,10 @@
         {
           "at": "2026-12-06T08:09+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Owner discarded the draft (not in Gmail Drafts, never sent)"
         }
       ],
       "insight": "Website footer still says © 2023 - 2024; they post many property videos on YouTube.",
@@ -5161,7 +5217,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Tiruchendur",
-      "status": "lost",
+      "status": "contacted",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5176,6 +5232,10 @@
         {
           "at": "2026-12-08T10:24+05:30",
           "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Gmail sync: owner sent the first email on 2026-12-08 (after withdrawal). Tamil Nadu paused: replies only, no follow-ups"
         }
       ],
       "insight": "146 Google reviews (4.9★); free demo class is requested through a contact form, so each one needs a call back to fix a time.",
@@ -5205,7 +5265,8 @@
           "They own the code and data once paid",
           "Show their own instruments and batches in the booking demo before the first call (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-08"
     },
     "ChIJ1aZtWUiTAzsReDwH5eAGGzI": {
       "id": "ChIJ1aZtWUiTAzsReDwH5eAGGzI",
@@ -5247,7 +5308,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Tiruchendur",
-      "status": "lost",
+      "status": "contacted",
       "added_on": "2026-12-08",
       "followups": 0,
       "history": [
@@ -5262,6 +5323,10 @@
         {
           "at": "2026-12-08T10:24+05:30",
           "event": "Withdrawn: added by mistake on 8 Dec after owner had stopped Tamil Nadu outreach"
+        },
+        {
+          "at": "2026-12-09T08:07+05:30",
+          "event": "Gmail sync: owner sent the first email on 2026-12-08 (after withdrawal). Tamil Nadu paused: replies only, no follow-ups"
         }
       ],
       "insight": "Offices in Kayalpattinam, Tirunelveli, Chennai and Bangalore, 53 Google reviews, but the contact page has no enquiry form: clients can only email.",
@@ -5290,7 +5355,8 @@
           "Local Tuticorin team: we can meet in person and set it up with their staff",
           "They own the code and data once paid"
         ]
-      }
+      },
+      "contacted_on": "2026-12-08"
     },
     "ChIJ0Q2ZYofvAzsRw13bD5VZq5k": {
       "id": "ChIJ0Q2ZYofvAzsRw13bD5VZq5k",
@@ -6768,6 +6834,803 @@
       "insight": "Class and masterclass sign-ups go through Google Forms; two locations (Chinatown, Katy).",
       "thread_id": "1a24f09bbab3c44a",
       "contacted_on": "2026-12-07"
+    },
+    "ChIJaa95HBECDTkRgLPRnXUUCM8": {
+      "id": "ChIJaa95HBECDTkRgLPRnXUUCM8",
+      "name": "Arora's Dental Clinic : Dental Clinic in Ashok Vihar (Dentist in Ashok Vihar, Delhi)",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Res-cum-Clinic, A-10, near Invitation Restaurant, Ashok Vihar II, Phase 2, Ashok Vihar, New Delhi, Delhi, 110052",
+      "phone": "099111 13357",
+      "phone_intl": "+91 99111 13357",
+      "website": "http://www.aroradentistindelhi.in/",
+      "maps_url": "https://maps.google.com/?cid=14918196261056263040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 104,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "dramanarora@yahoo.com"
+        ]
+      },
+      "emails": [
+        "dramanarora@yahoo.com"
+      ],
+      "email_source": "own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 104 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Delhi",
+      "status": "drafted",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Online token booking for Arora's Dental Clinic",
+        "gmail_draft_id": "r4663418633704358023",
+        "body": "Dear Dr. Arora,\n\nI came across Arora's Dental Clinic in Ashok Vihar, with 104 Google reviews at 4.9 stars. I noticed your website footer still shows 2024.\n\nWe build simple clinic systems: online token booking, a live queue screen for the waiting area and a reception dashboard, along with a fresh, mobile-friendly website. You can try it like a patient would here: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Clinic token booking with a live queue screen and reception dashboard, plus a refreshed mobile-friendly website.",
+        "what_is_needed": "The website looks dated (footer says 2024) and the clinic runs two daily sessions, so queues and phone bookings likely bunch up.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A three-dentist clinic: a clear booking build with likely follow-on work (website refresh, reminders)."
+        },
+        "client_payback": "Patients book a token instead of calling, the front desk spends less time on the phone, and fewer enquiries are lost after hours.",
+        "demand_now": "104 reviews at 4.9★ show steady demand; the dated footer suggests the site has not been touched in a while.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Clinics live on appointments; a smoother queue is a daily benefit."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "SMS/WhatsApp appointment reminders (proposal idea)"
+        ]
+      },
+      "thread_id": "1a258adb2cce0e0f",
+      "insight": "Website footer still shows 2024; 104 Google reviews at 4.9★; split hours 10–1 and 5–9 mean a busy reception."
+    },
+    "ChIJcfgNH4YDDTkRj5oE8LavG44": {
+      "id": "ChIJcfgNH4YDDTkRj5oE8LavG44",
+      "name": "SANRIX SALON",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "SHOP NO 2, PLOT, 2, Jwala Heri Main Rd, near Laxmi Narayan Mandir, Jwalaheri Village, Paschim Vihar, New Delhi, Delhi, 110063",
+      "phone": "099118 31623",
+      "phone_intl": "+91 99118 31623",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=10239971378002696847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 1485,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 1485 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "No published email found (Google listing, web search). WhatsApp opener saved for the owner"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello SANRIX SALON team, your salon has 1,485 Google reviews, but your Google listing has no website for new clients to see services or book. We build simple salon websites with online booking by service, stylist and time slot. You can try it like a customer would: https://nexusbydil.com/demos/salon-booking/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "insight": "1,485 Google reviews at 4.7★ but no website on the Google listing.",
+      "brief": {
+        "what_we_build": "Mobile-friendly salon website with online booking by service, stylist and slot, plus a staff calendar.",
+        "what_is_needed": "No website of its own; customers likely book or ask by phone/WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear need and a busy listing; owner must first be reached by WhatsApp."
+        },
+        "client_payback": "Clients book without calling, staff spend less time on the phone, fewer missed bookings.",
+        "demand_now": "1,485 Google reviews at 4.7★ but no website on the Google listing.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy business with no website is invisible to people searching online."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJfx-26C8BDTkRIlKaDK3-D34": {
+      "id": "ChIJfx-26C8BDTkRIlKaDK3-D34",
+      "name": "Roop Nikhar Herbal Beauty Salon - Delhi",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "BD-2, near Jaspal Kaur Public School, Block BD, West Shalimar Bagh, Shalimar Bagh, Delhi, 110088",
+      "phone": "099999 32456",
+      "phone_intl": "+91 99999 32456",
+      "website": "https://www.facebook.com/salonroopnikhar/",
+      "maps_url": "https://maps.google.com/?cid=9083758992623817250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 623,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.facebook.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Only a social/directory page, no website",
+        "Busy: 623 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "No published email found (Google listing, web search). WhatsApp opener saved for the owner"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Roop Nikhar team, your salon has 623 Google reviews at 5 stars, but your listing only links to a Facebook page. We build simple salon websites with online booking by service and slot, so clients can book without calling. You can try it like a customer would: https://nexusbydil.com/demos/salon-booking/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "insight": "623 Google reviews at 5.0★, but the listing links only to a Facebook page.",
+      "brief": {
+        "what_we_build": "Mobile-friendly salon website with online booking by service, stylist and slot, plus a staff calendar.",
+        "what_is_needed": "No website of its own (only a Facebook page); customers likely book or ask by phone/WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear need and a busy listing; owner must first be reached by WhatsApp."
+        },
+        "client_payback": "Clients book without calling, staff spend less time on the phone, fewer missed bookings.",
+        "demand_now": "623 Google reviews at 5.0★, but the listing links only to a Facebook page.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy business with no website is invisible to people searching online."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJ____D63jDDkRp5s9t8804Hg": {
+      "id": "ChIJ____D63jDDkRp5s9t8804Hg",
+      "name": "N' Idea Boutique",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "A-76, Central Market, Lajpat Nagar II, Lajpat Nagar, New Delhi, Delhi 110024",
+      "phone": "098101 09419",
+      "phone_intl": "+91 98101 09419",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=8710019746071681959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 234,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 234 Google reviews, 4.9★"
+      ],
+      "found_by": "boutique in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "No published email found (Google listing, web search). WhatsApp opener saved for the owner"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello N' Idea Boutique team, your boutique has 234 Google reviews at 4.9 stars, but no website where customers can browse your collection. We build online catalogues with cart, orders and stock alerts. You can try it like a customer would: https://nexusbydil.com/demos/retail-store/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "insight": "234 Google reviews at 4.9★ in Lajpat Nagar Central Market, no website on the listing.",
+      "brief": {
+        "what_we_build": "Online catalogue with cart, orders, stock and low-stock alerts on a mobile-friendly website.",
+        "what_is_needed": "No website of its own; customers likely book or ask by phone/WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear need and a busy listing; owner must first be reached by WhatsApp."
+        },
+        "client_payback": "Customers can browse and order without visiting or calling, so fewer lost enquiries.",
+        "demand_now": "234 Google reviews at 4.9★ in Lajpat Nagar Central Market, no website on the listing.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy business with no website is invisible to people searching online."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJq6qqqq8EDTkR1jqISPNrk0Q": {
+      "id": "ChIJq6qqqq8EDTkR1jqISPNrk0Q",
+      "name": "Glorria The Boutique",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Shop No B-4, C3/11, Ram Mandir Marg, opposite C4E Market, Block C3A, Block C3, Janakpuri, New Delhi, Delhi, 110058",
+      "phone": "093126 69872",
+      "phone_intl": "+91 93126 69872",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=4941411908793678550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 139,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 139 Google reviews, 4.8★"
+      ],
+      "found_by": "boutique in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "No published email found (Google listing, web search). WhatsApp opener saved for the owner"
+        }
+      ],
+      "draft": {
+        "whatsapp": "Hello Glorria The Boutique team, your boutique has 139 Google reviews at 4.8 stars, but no website where customers can see your latest designs. We build online catalogues with cart, orders and stock alerts. You can try it like a customer would: https://nexusbydil.com/demos/retail-store/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "insight": "139 Google reviews at 4.8★ in Janakpuri, no website on the listing.",
+      "brief": {
+        "what_we_build": "Online catalogue with cart, orders, stock and low-stock alerts on a mobile-friendly website.",
+        "what_is_needed": "No website of its own; customers likely book or ask by phone/WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear need and a busy listing; owner must first be reached by WhatsApp."
+        },
+        "client_payback": "Customers can browse and order without visiting or calling, so fewer lost enquiries.",
+        "demand_now": "139 Google reviews at 4.8★ in Janakpuri, no website on the listing.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy business with no website is invisible to people searching online."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJPzdvGtTBQIYRl9pQqy0XCGo": {
+      "id": "ChIJPzdvGtTBQIYRl9pQqy0XCGo",
+      "name": "Infinity Nail Spa",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Nail salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4102 Richmond Ave Ste B, Houston, TX 77027",
+      "phone": "(713) 492-2547",
+      "phone_intl": "+1 713-492-2547",
+      "website": "http://infinitynailspahouston.com/",
+      "maps_url": "https://maps.google.com/?cid=7640382252749216407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 526,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2023,
+        "emails": [
+          "infinitynailspa8@gmail.com"
+        ]
+      },
+      "emails": [
+        "infinitynailspa8@gmail.com"
+      ],
+      "email_source": "own website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2023",
+        "Busy: 526 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "nail salon in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Online booking for Infinity Nail Spa",
+        "gmail_draft_id": "r6870137767634449786",
+        "body": "Hi Infinity Nail Spa team,\n\nWith 526 Google reviews, your spa is clearly busy, but I couldn't find a way to book online on your website. It points guests to \"Call now\".\n\nWe're NEXUS by DIL, a small software team. We build simple booking for nail salons: clients pick a service, a technician and a time slot, and your staff see it all on one calendar. You can try it like a customer would: https://nexusbydil.com/demos/salon-booking/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Salon booking by service, technician and slot with a staff calendar, on a refreshed website.",
+        "what_is_needed": "No online booking on the site; every appointment is a phone call.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy salon (526 reviews) with a clear gap; booking plus website is a solid build with follow-on reminders work."
+        },
+        "client_payback": "Clients book any time without calling, staff are not interrupted by the phone, and fewer bookings are lost after hours.",
+        "demand_now": "Steady review volume shows constant traffic; footer copyright 2023 suggests the site has not been updated.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Most salon clients now expect to book online."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team working on US mornings (our evenings)"
+        ]
+      },
+      "thread_id": "1a258adb40d1c9d2",
+      "insight": "526 Google reviews but no online booking on the website: it only shows 'Call now'; footer copyright 2023."
+    },
+    "ChIJt18FVADBQIYRlbIkyQphm_I": {
+      "id": "ChIJt18FVADBQIYRlbIkyQphm_I",
+      "name": "Dorado Nail Bar",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Nail salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3157 W Holcombe Blvd, Houston, TX 77025",
+      "phone": "(346) 692-2324",
+      "phone_intl": "+1 346-692-2324",
+      "website": "https://doradonailbartx.com/",
+      "maps_url": "https://maps.google.com/?cid=17481673077520904853&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 953,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "doradonailbar@yahoo.com"
+        ]
+      },
+      "emails": [
+        "doradonailbar@yahoo.com"
+      ],
+      "email_source": "own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 953 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "nail salon in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "An AI assistant for Dorado Nail Bar",
+        "gmail_draft_id": "r-2879667485902677623",
+        "body": "Hi Dorado Nail Bar team,\n\n953 Google reviews is a great track record. I noticed your website footer still says 2024, so it may be a good time for a refresh.\n\nWe're NEXUS by DIL, a small software team. We build salon websites with online booking by service and technician, plus an AI assistant that answers common questions (hours, services, walk-ins) day and night. You can try the booking like a customer would: https://nexusbydil.com/demos/salon-booking/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Refreshed salon website with booking by service and technician, plus an AI assistant for customer questions.",
+        "what_is_needed": "Site looks dated (footer 2024); a busy salon likely gets many repeat questions by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "They already have a booking page, so the sell is the AI assistant and refresh; smaller but realistic."
+        },
+        "client_payback": "Fewer phone interruptions for the techs and questions answered after hours, so fewer lost bookings.",
+        "demand_now": "953 reviews show heavy traffic; the dated footer shows the site has not been touched this year.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They can already take bookings; the assistant is an upgrade."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Free '3 AI ideas for your website' tool to start the conversation"
+        ]
+      },
+      "thread_id": "1a258adb7eaaeae1",
+      "insight": "953 Google reviews; website footer still says 2024."
+    },
+    "ChIJXWqDKkS3QIYR1Wmu6Y9HEyQ": {
+      "id": "ChIJXWqDKkS3QIYR1Wmu6Y9HEyQ",
+      "name": "Raising Stars Tutoring and Learning Center LLC",
+      "segment": "education",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "507 N Sam Houston Pkwy E, Houston, TX 77060",
+      "phone": "(832) 219-5970",
+      "phone_intl": "+1 832-219-5970",
+      "website": "http://raisingstarstutoring.com/",
+      "maps_url": "https://maps.google.com/?cid=2599500093349325269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 53,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "raisingstarslearning@gmail.com"
+        ]
+      },
+      "emails": [
+        "raisingstarslearning@gmail.com"
+      ],
+      "email_source": "own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 53 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tutoring center in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Online enrollment for Raising Stars Tutoring",
+        "gmail_draft_id": "r-7812791170586450775",
+        "body": "Hi Raising Stars team,\n\nI saw on your website that you're now enrolling students. That's when parents tend to have the most questions.\n\nWe're NEXUS by DIL, a small software team. We build simple tools for tutoring centers: an online enrollment form, session booking, reminders for parents, and an AI assistant that answers common parent questions any time. You can see what we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online enrollment, session booking and parent reminders, with an AI assistant answering parent questions.",
+        "what_is_needed": "They are actively enrolling; likely enrollment runs through calls and the contact form.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small owner-run center (53 reviews); a modest ERP-style build with room to grow."
+        },
+        "client_payback": "Parents can enroll and book without phone tag, and the owner spends less time on admin.",
+        "demand_now": "Their homepage is running a 'Now Enrolling' promotion right now.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Enrollment is their main growth channel."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team working on US mornings (our evenings)"
+        ]
+      },
+      "thread_id": "1a258adb84f86b7a",
+      "insight": "Website banner says 'Now Enrolling Students' with special promotional rates: an active enrollment push."
+    },
+    "ChIJ_RAc0vrBQIYRBLmoUenk6tw": {
+      "id": "ChIJ_RAc0vrBQIYRBLmoUenk6tw",
+      "name": "Pavon Coffee Den",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Coffee shop",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1216 W Clay St Ste 300, Houston, TX 77019",
+      "phone": "(713) 261-6679",
+      "phone_intl": "+1 713-261-6679",
+      "website": "https://www.pavonhtx.com/",
+      "maps_url": "https://maps.google.com/?cid=15918787523642964228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 675,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "hello@pavonhtx.com"
+        ]
+      },
+      "emails": [
+        "hello@pavonhtx.com"
+      ],
+      "email_source": "own website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 675 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Coffee cart bookings for Pavon Coffee Den",
+        "gmail_draft_id": "r8506070423661226973",
+        "body": "Hi Pavon Coffee Den team,\n\nCongrats on adding mobile coffee cart bookings. I saw the note on your homepage. With 675 Google reviews in Montrose, those requests could pile up fast.\n\nWe're NEXUS by DIL, a small software team. We build simple booking and enquiry tracking for things like a coffee cart or private events: customers pick a date and details online, and you see every request in one place, with an AI assistant to answer the usual questions. More here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Coffee-cart and private-event booking with an enquiry tracker and an AI assistant for common questions.",
+        "what_is_needed": "A new service line (mobile coffee cart) that needs a way to take and track bookings.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear, scoped build tied to a new revenue line; could extend to private events."
+        },
+        "client_payback": "Every cart or event request captured in one place, fewer back-and-forth emails, fewer missed bookings.",
+        "demand_now": "They just announced coffee cart bookings on their homepage.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A new booking service needs a booking process."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team working on US mornings (our evenings)"
+        ]
+      },
+      "thread_id": "1a258adba9f27280",
+      "insight": "Homepage announces 'Mobile coffee cart bookings now available'; 675 Google reviews in Montrose."
+    },
+    "ChIJb_2V7oDbQIYRkvbUW_ASXg8": {
+      "id": "ChIJb_2V7oDbQIYRkvbUW_ASXg8",
+      "name": "HTX Boxing",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Sports coaching",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1500 Brittmoore Rd Ste 103, Houston, TX 77043",
+      "phone": "(832) 209-0041",
+      "phone_intl": "+1 832-209-0041",
+      "website": "http://htxboxing.net/",
+      "maps_url": "https://maps.google.com/?cid=1107343381921855122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 28,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@htxboxing.net"
+        ]
+      },
+      "emails": [
+        "info@htxboxing.net"
+      ],
+      "email_source": "own website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "boxing gym in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-09",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-09T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-09T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "draft": {
+        "subject": "Class booking for HTX Boxing",
+        "gmail_draft_id": "r-1997513097099579296",
+        "body": "Hi HTX Boxing team,\n\nYour Classes page lays out the early morning and youth sessions clearly, but I couldn't see a way for members to reserve a spot online.\n\nWe're NEXUS by DIL, a small software team. We build class booking for gyms: members book a class from their phone, check in with their phone number, and get renewal reminders. You can try it like a member would: https://nexusbydil.com/demos/gym/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-09T08:40+05:30"
+      },
+      "brief": {
+        "what_we_build": "Class booking, phone-number check-in and membership renewal reminders.",
+        "what_is_needed": "Class times are listed but there is (apparently) no online spot reservation.",
+        "profit": {
+          "rating": "Low",
+          "why": "Small studio (28 reviews); a smaller build, but quick to deliver."
+        },
+        "client_payback": "Members reserve spots ahead, classes fill predictably, and renewals are not forgotten.",
+        "demand_now": "They run classes most weekdays, including youth classes, so likely regular capacity questions.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "A small studio can run without it, but it saves admin time."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Remote team working on US mornings (our evenings)"
+        ]
+      },
+      "thread_id": "1a258adbd531648d",
+      "insight": "Classes page lists early-morning and youth class times but I couldn't see a way to reserve a spot online."
     }
   },
   "searched": {
@@ -6827,7 +7690,25 @@
     "music school in Tiruchendur": "2026-12-08",
     "interior designer in Tiruchendur": "2026-12-08",
     "courier service in Tiruchendur": "2026-12-08",
-    "dental clinic in Kovilpatti": "2026-12-08"
+    "dental clinic in Kovilpatti": "2026-12-08",
+    "dental clinic in Delhi": "2026-12-09",
+    "beauty salon in Delhi": "2026-12-09",
+    "restaurant in Delhi": "2026-12-09",
+    "gym in Delhi": "2026-12-09",
+    "boutique in Delhi": "2026-12-09",
+    "dental office in Houston, TX": "2026-12-09",
+    "hair salon in Houston, TX": "2026-12-09",
+    "family restaurant in Houston, TX": "2026-12-09",
+    "boxing gym in Houston, TX": "2026-12-09",
+    "boutique in Houston, TX": "2026-12-09",
+    "real estate agent in Houston, TX": "2026-12-09",
+    "tutoring center in Houston, TX": "2026-12-09",
+    "auto repair shop in Houston, TX": "2026-12-09",
+    "chiropractor in Houston, TX": "2026-12-09",
+    "nail salon in Houston, TX": "2026-12-09",
+    "cafe in Houston, TX": "2026-12-09",
+    "yoga studio in Houston, TX": "2026-12-09",
+    "furniture store in Houston, TX": "2026-12-09"
   },
   "runs": [
     {
@@ -6856,6 +7737,9 @@
     },
     {
       "at": "2026-12-08T08:06+05:30"
+    },
+    {
+      "at": "2026-12-09T08:06+05:30"
     }
   ]
 }
