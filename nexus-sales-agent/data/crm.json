@@ -6878,7 +6878,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dental clinic in Delhi",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-09",
       "followups": 0,
       "history": [
@@ -6889,6 +6889,10 @@
         {
           "at": "2026-12-09T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-10T08:06+05:30",
+          "event": "First email sent by owner on 2026-12-09 (found in Gmail Sent)"
         }
       ],
       "draft": {
@@ -6918,7 +6922,8 @@
         ]
       },
       "thread_id": "1a258adb2cce0e0f",
-      "insight": "Website footer still shows 2024; 104 Google reviews at 4.9★; split hours 10–1 and 5–9 mean a busy reception."
+      "insight": "Website footer still shows 2024; 104 Google reviews at 4.9★; split hours 10–1 and 5–9 mean a busy reception.",
+      "contacted_on": "2026-12-09"
     },
     "ChIJcfgNH4YDDTkRj5oE8LavG44": {
       "id": "ChIJcfgNH4YDDTkRj5oE8LavG44",
@@ -7251,7 +7256,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-09",
       "followups": 0,
       "history": [
@@ -7262,6 +7267,10 @@
         {
           "at": "2026-12-09T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-10T08:06+05:30",
+          "event": "First email sent by owner on 2026-12-09 (found in Gmail Sent)"
         }
       ],
       "draft": {
@@ -7291,7 +7300,8 @@
         ]
       },
       "thread_id": "1a258adb40d1c9d2",
-      "insight": "526 Google reviews but no online booking on the website: it only shows 'Call now'; footer copyright 2023."
+      "insight": "526 Google reviews but no online booking on the website: it only shows 'Call now'; footer copyright 2023.",
+      "contacted_on": "2026-12-09"
     },
     "ChIJt18FVADBQIYRlbIkyQphm_I": {
       "id": "ChIJt18FVADBQIYRlbIkyQphm_I",
@@ -7336,7 +7346,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Houston, TX",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-09",
       "followups": 0,
       "history": [
@@ -7347,6 +7357,10 @@
         {
           "at": "2026-12-09T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-10T08:06+05:30",
+          "event": "Owner discarded the draft"
         }
       ],
       "draft": {
@@ -7421,7 +7435,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tutoring center in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-09",
       "followups": 0,
       "history": [
@@ -7432,6 +7446,10 @@
         {
           "at": "2026-12-09T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-10T08:06+05:30",
+          "event": "First email sent by owner on 2026-12-09 (found in Gmail Sent)"
         }
       ],
       "draft": {
@@ -7461,7 +7479,8 @@
         ]
       },
       "thread_id": "1a258adb84f86b7a",
-      "insight": "Website banner says 'Now Enrolling Students' with special promotional rates: an active enrollment push."
+      "insight": "Website banner says 'Now Enrolling Students' with special promotional rates: an active enrollment push.",
+      "contacted_on": "2026-12-09"
     },
     "ChIJ_RAc0vrBQIYRBLmoUenk6tw": {
       "id": "ChIJ_RAc0vrBQIYRBLmoUenk6tw",
@@ -7506,7 +7525,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-09",
       "followups": 0,
       "history": [
@@ -7517,6 +7536,10 @@
         {
           "at": "2026-12-09T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-10T08:06+05:30",
+          "event": "First email sent by owner on 2026-12-09 (found in Gmail Sent)"
         }
       ],
       "draft": {
@@ -7546,7 +7569,8 @@
         ]
       },
       "thread_id": "1a258adba9f27280",
-      "insight": "Homepage announces 'Mobile coffee cart bookings now available'; 675 Google reviews in Montrose."
+      "insight": "Homepage announces 'Mobile coffee cart bookings now available'; 675 Google reviews in Montrose.",
+      "contacted_on": "2026-12-09"
     },
     "ChIJb_2V7oDbQIYRkvbUW_ASXg8": {
       "id": "ChIJb_2V7oDbQIYRkvbUW_ASXg8",
@@ -7590,7 +7614,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-09",
       "followups": 0,
       "history": [
@@ -7601,6 +7625,10 @@
         {
           "at": "2026-12-09T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-10T08:06+05:30",
+          "event": "First email sent by owner on 2026-12-09 (found in Gmail Sent)"
         }
       ],
       "draft": {
@@ -7630,7 +7658,848 @@
         ]
       },
       "thread_id": "1a258adbd531648d",
-      "insight": "Classes page lists early-morning and youth class times but I couldn't see a way to reserve a spot online."
+      "insight": "Classes page lists early-morning and youth class times but I couldn't see a way to reserve a spot online.",
+      "contacted_on": "2026-12-09"
+    },
+    "ChIJz4fANk_9DDkRhqRYAcmzeXE": {
+      "id": "ChIJz4fANk_9DDkRhqRYAcmzeXE",
+      "name": "Dazzle Luxury Spa",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Massage spa",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "First Floor, K-41, opposite Pvr Plaza, Block K, Connaught Place, Delhi, New Delhi, Delhi 110001",
+      "phone": "078910 12199",
+      "phone_intl": "+91 78910 12199",
+      "website": "https://www.dazzleluxuryspa.com/",
+      "maps_url": "https://maps.google.com/?cid=8176764274360231046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 696,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2021,
+        "emails": [
+          "info@dazzleluxuryspa.com"
+        ]
+      },
+      "emails": [
+        "info@dazzleluxuryspa.com"
+      ],
+      "email_source": "own website (dazzleluxuryspa.com)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2021",
+        "Busy: 696 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "spa in Delhi",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Online spa booking by service, therapist and slot, with a staff calendar, plus a refreshed website.",
+        "what_is_needed": "Bookings go through WhatsApp messages and the site footer still shows 2021, so the site looks untouched for years.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy single-location spa (696 reviews); booking plus website refresh, with likely follow-on work (reminders, offers)."
+        },
+        "client_payback": "Guests book themselves at any hour, staff spend less time replying on WhatsApp, and double bookings are avoided.",
+        "demand_now": "696 reviews at 4.9★ in a prime Connaught Place location show steady demand handled by hand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A spa runs on appointments; self-booking saves time every day."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit services and text themselves",
+          "WhatsApp booking reminders (proposal idea)"
+        ]
+      },
+      "insight": "696 Google reviews at 4.9★ in Connaught Place, but 'Book now' only opens WhatsApp and the website footer still says © 2021.",
+      "draft": {
+        "subject": "Online booking for Dazzle Luxury Spa",
+        "body": "Hello Dazzle Luxury Spa team,\n\nWith 696 Google reviews at 4.9 stars in Connaught Place, you are clearly busy. I noticed the 'Book now' button on your website opens WhatsApp, and the footer still says 2021.\n\nWe build online booking for spas: guests pick a service, therapist and time slot themselves, and your staff see it all on one calendar. You can try it like a customer would: https://nexusbydil.com/demos/salon-booking/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r4338166351528291385",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2e31cce74d"
+    },
+    "ChIJYyu-maoBDTkReFAXNxf_I0I": {
+      "id": "ChIJYyu-maoBDTkReFAXNxf_I0I",
+      "name": "Dr Mahima Wadhwa",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Doctor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "BJ, 14, Poorbi Shalimar Bag, Shalimar Bagh, New Delhi, Delhi, 110088",
+      "phone": "098994 90241",
+      "phone_intl": "+91 98994 90241",
+      "website": "https://www.skinvedcliniq.com/",
+      "maps_url": "https://maps.google.com/?cid=4765933305861722232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 929,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "drmahimawadhwaskinclinic@gmail.com"
+        ]
+      },
+      "emails": [
+        "drmahimawadhwaskinclinic@gmail.com"
+      ],
+      "email_source": "own website (skinvedcliniq.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 929 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "skin clinic in Delhi",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Online appointment/token booking with a live queue screen and reception dashboard, linked from the existing website.",
+        "what_is_needed": "Appointments are taken by phone, WhatsApp or email; no slot booking is visible on the site.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy skin clinic (929 reviews); a clear booking build with likely follow-on work (reminders, treatment packages)."
+        },
+        "client_payback": "Patients book without calling, reception handles fewer calls, and enquiries after hours are not lost.",
+        "demand_now": "929 reviews at 4.9★ show high patient volume managed by hand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy clinic's day runs on appointments and queues."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours over phone, WhatsApp and Google Meet",
+          "Follow-up session reminders for patients (proposal idea)"
+        ]
+      },
+      "insight": "929 Google reviews at 4.9★; appointments are taken by phone, WhatsApp or email with no slot booking on the website.",
+      "draft": {
+        "subject": "Online appointment booking for Skin CliniQ",
+        "body": "Dear Dr. Mahima Wadhwa,\n\nSkin CliniQ in Shalimar Bagh has 929 Google reviews at 4.9 stars, yet I couldn't find a way for patients to pick a slot on your website: it's by phone, WhatsApp or email.\n\nWe build simple clinic systems: online token booking, a live queue screen for the waiting area and a reception dashboard. You can try it like a patient would: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r3737172003687210604",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2e4f330bdd"
+    },
+    "ChIJfcWja2TjDDkRTTVAMzJf2GU": {
+      "id": "ChIJfcWja2TjDDkRTTVAMzJf2GU",
+      "name": "Dr. Jyoti Gupta",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Doctor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1st floor, B-43, opposite panchsheel enclave, Block B, Soami Nagar South, Soami Nagar, New Delhi, Delhi 110017",
+      "phone": "099997 39066",
+      "phone_intl": "+91 99997 39066",
+      "website": "https://www.drjyotigupta.com/",
+      "maps_url": "https://maps.google.com/?cid=7338720262013072717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 750,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "drjyotiguptaclinic@gmail.com"
+        ]
+      },
+      "emails": [
+        "drjyotiguptaclinic@gmail.com"
+      ],
+      "email_source": "own website (drjyotigupta.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 750 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "skin clinic in Delhi",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Slot-based appointment and token booking with a reception dashboard, added to the existing website.",
+        "what_is_needed": "Appointments fill 5–7 days ahead but booking is by request form, phone or WhatsApp, so staff confirm each one by hand.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy dermatology clinic (750 reviews) with a long waiting list; clear need and likely follow-on work."
+        },
+        "client_payback": "Patients see open slots and book instantly, reception stops the back-and-forth, and cancelled slots get refilled.",
+        "demand_now": "A 5–7 day booking lead time and 750 reviews show demand already outstrips the manual process.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "With a waiting list, every slot matters."
+        },
+        "premium": [
+          "Try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Waitlist that offers cancelled slots to the next patient (proposal idea)"
+        ]
+      },
+      "insight": "750 Google reviews at 4.9★; website says appointments are usually booked 5–7 days ahead, via a request form, phone or WhatsApp (no slot picker).",
+      "draft": {
+        "subject": "Slot booking for Dr. Jyoti Gupta's clinic",
+        "body": "Dear Dr. Jyoti Gupta,\n\nYour website says appointments are usually booked 5 to 7 days ahead, but patients can only send a request form, call or WhatsApp; they can't see and pick a free slot.\n\nWe build clinic booking systems: patients choose an open slot themselves, get a token, and your reception sees the day on one dashboard. You can try it like a patient would: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-1870874287324722507",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2e7bdd697c"
+    },
+    "ChIJrdEnvYoFDTkRjq045Sv8rMk": {
+      "id": "ChIJrdEnvYoFDTkRjq045Sv8rMk",
+      "name": "Dream To Travels - Tour and Travels delhi",
+      "segment": "services",
+      "demo": "website",
+      "category": "Tour agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "A-851, Jwalapuri Rd, Camp No 4, Jwalapuri, Nangloi, Delhi, 110041",
+      "phone": "070270 05176",
+      "phone_intl": "+91 70270 05176",
+      "website": "https://www.dreamtotravels.com/",
+      "maps_url": "https://maps.google.com/?cid=14532267363077238158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 327,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "email.dreamtotravels24@gmail.com",
+          "book.dreamtotravels24@gmail.com"
+        ]
+      },
+      "emails": [
+        "email.dreamtotravels24@gmail.com"
+      ],
+      "email_source": "own website (dreamtotravels.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 327 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Delhi",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Tour and vehicle booking/enquiry system with an admin tracker, plus an AI assistant for common questions.",
+        "what_is_needed": "Many packages and vehicles but enquiries come only by phone and email, with no online booking flow.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small agency (327 reviews); a useful build with likely follow-on work (website refresh, assistant)."
+        },
+        "client_payback": "Fewer enquiries lost after hours, quicker quotes, and one list of every booking instead of phone notes.",
+        "demand_now": "327 reviews at 4.8★ and a broad package list show steady enquiries handled by hand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Travel enquiries are time-sensitive; slow replies lose bookings."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Free '3 AI ideas for your website' tool on our home page",
+          "Remote team on their hours over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "insight": "327 Google reviews at 4.8★; tour packages and Tempo Traveller hire listed, but enquiries are by phone or email only.",
+      "draft": {
+        "subject": "Online enquiries and bookings for Dream To Travels",
+        "body": "Hello Dream To Travels team,\n\nYou offer a wide range of tours (Golden Triangle, Himachal, Kashmir and more) plus Innova and Tempo Traveller hire, but on your website customers can only call or email to enquire.\n\nWe build booking and enquiry systems for travel agencies: customers pick a package or vehicle and dates, you track every enquiry in one place, and an AI assistant can answer common questions any time. You can see what we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r5064253087147566758",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2e86b87f0e"
+    },
+    "ChIJ6amtJ4QDDTkRynpzEt4hVKQ": {
+      "id": "ChIJ6amtJ4QDDTkRynpzEt4hVKQ",
+      "name": "KBS Travels",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "MP Mall, office no 107A & 223-225, Delhi, Block UP, Poorvi Pitampura, Pitampura, New Delhi, Delhi, 110034",
+      "phone": "070421 11141",
+      "phone_intl": "+91 70421 11141",
+      "website": "https://www.kbstravels.com/",
+      "maps_url": "https://maps.google.com/?cid=11841126557939890890&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 626,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": false,
+        "notes": "Site not loading (<urlopen error _ssl.c:1018: The handshake operation timed out>)"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: site not loading",
+        "Busy: 626 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "No published email; opener/call script saved"
+        }
+      ],
+      "brief": {
+        "what_we_build": "A fast, mobile-friendly travel website with package listings, an enquiry/booking tracker and a simple admin.",
+        "what_is_needed": "Their website was not loading when we checked (timeout and a 503 error).",
+        "profit": {
+          "rating": "High",
+          "why": "Busy agency (626 reviews, offices in MP Mall); a full website plus booking build."
+        },
+        "client_payback": "Customers who search for them online reach a working site again, and enquiries are tracked instead of lost.",
+        "demand_now": "A broken site with 626 reviews means visitors are being turned away right now.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "A site that doesn't load costs enquiries every day."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text themselves",
+          "Uptime monitoring with alerts (proposal idea)"
+        ]
+      },
+      "insight": "626 Google reviews at 4.8★, but kbstravels.com was not loading when we checked (timeout, then a 503 error).",
+      "draft": {
+        "whatsapp": "Hello KBS Travels, I'm writing from NEXUS by DIL, an AI and software team. You have 626 Google reviews at 4.8 stars, but kbstravels.com wasn't loading when we tried it today, so some customers may be getting a blank page. We build fast travel websites with package enquiries and booking tracking (see https://nexusbydil.com/services/saas-custom-software/); could we have a 15-minute call this week?",
+        "created": "2026-12-10T08:30+05:30"
+      }
+    },
+    "ChIJz5PGQxLdQIYRad4VwJqHm7U": {
+      "id": "ChIJz5PGQxLdQIYRad4VwJqHm7U",
+      "name": "A+ Advantage Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "12729A Bissonnet St, Houston, TX 77099",
+      "phone": "(281) 215-3233",
+      "phone_intl": "+1 281-215-3233",
+      "website": "http://www.aplusadvantagedrivingschool.com/",
+      "maps_url": "https://maps.google.com/?cid=13086202240972480105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 757,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@aplusadvantagedrivingschool.com",
+          "zaheersyed@yahoo.com"
+        ]
+      },
+      "emails": [
+        "info@aplusadvantagedrivingschool.com"
+      ],
+      "email_source": "own website (aplusadvantagedrivingschool.com, contact link)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 757 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Online class and driving-lesson booking with reminders and an admin calendar.",
+        "what_is_needed": "Registration is a call-back form or phone; no online class or lesson booking.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy school (757 reviews); booking build with likely follow-on work (payments, student portal)."
+        },
+        "client_payback": "Students sign up any time without waiting for a call back, fewer leads go cold, and the schedule fills itself.",
+        "demand_now": "757 reviews show high volume handled by phone and forms.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Lesson scheduling is the core of a driving school's day."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Remote team working on US mornings (our evenings)",
+          "Online payment of class fees at booking (proposal idea)"
+        ]
+      },
+      "insight": "757 Google reviews at 4.8★; 'Register for Teen/Adult Classes Now' leads to a call-back form or phone, no online class booking or payment.",
+      "draft": {
+        "subject": "Online class sign-up for A+ Advantage",
+        "body": "Hi A+ Advantage Driving School team,\n\n757 Google reviews at 4.8 stars is a great track record in Houston. On your site, 'Register for Teen/Adult Classes' leads to a call-back form or your phone line, with no way to pick a class or lesson time online.\n\nWe're NEXUS by DIL, a small software team. We build booking systems for schools like yours: students choose a class or drive slot, get reminders, and you see every booking on one calendar. You can see what we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-5382612252939414815",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2eb8efb98f"
+    },
+    "ChIJUVjni__HQIYRiHbDKULbTtg": {
+      "id": "ChIJUVjni__HQIYRiHbDKULbTtg",
+      "name": "Family Driving School LLC | Escuela de Manejo en Houston",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "150 W Parker Rd #202, Houston, TX 77076",
+      "phone": "(713) 485-6906",
+      "phone_intl": "+1 713-485-6906",
+      "website": "http://familydrivingschooldps.com/",
+      "maps_url": "https://maps.google.com/?cid=15586636437590865544&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 604,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "fdstexas@gmail.com"
+        ]
+      },
+      "emails": [
+        "fdstexas@gmail.com"
+      ],
+      "email_source": "own website (familydrivingschooldps.com, 'Email Us')",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 604 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Bilingual (English/Spanish) online class and lesson booking across two offices, with reminders and an admin calendar.",
+        "what_is_needed": "'Schedule Appointment' buttons lead to a contact page; booking is by phone or email.",
+        "profit": {
+          "rating": "High",
+          "why": "Two locations and 604 reviews; a multi-office booking build with likely follow-on work."
+        },
+        "client_payback": "Students book in their own language at any time, staff field fewer calls, and both offices share one schedule.",
+        "demand_now": "Two busy offices with a 5★ rating mean a steady flow of bookings handled by hand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Scheduling across two offices by phone is a daily load."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text and services themselves",
+          "Bilingual booking screens (proposal idea)"
+        ]
+      },
+      "insight": "604 Google reviews at 5★, two offices, bilingual; 'Schedule Appointment' and 'Get Started' just go to the contact page.",
+      "draft": {
+        "subject": "Online scheduling for Family Driving School",
+        "body": "Hi Family Driving School team,\n\n604 reviews at 5 stars across your Houston and Channelview offices is impressive. I noticed the 'Schedule Appointment' and 'Get Started' buttons on your site go to the contact page, so students still have to call or write in to book.\n\nWe're NEXUS by DIL, a small software team. We build booking systems that let students pick a class or lesson slot themselves, in English or Spanish, with reminders and one calendar for both offices. You can see what we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r2477328235207522227",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2ed840926f"
+    },
+    "ChIJQWgrLAW4QIYRPkfMkS9Dm-0": {
+      "id": "ChIJQWgrLAW4QIYRPkfMkS9Dm-0",
+      "name": "Driving School of Houston",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "6135 Airline Dr Ste B, Houston, TX 77076",
+      "phone": "(713) 692-7433",
+      "phone_intl": "+1 713-692-7433",
+      "website": "http://www.drivingschoolofhouston.com/",
+      "maps_url": "https://maps.google.com/?cid=17121352279967680318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 297,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "drivingschoolofhouston@outlook.com"
+        ]
+      },
+      "emails": [
+        "drivingschoolofhouston@outlook.com"
+      ],
+      "email_source": "own website (drivingschoolofhouston.com, email link)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 297 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Online class and driving-lesson booking with reminders and an admin calendar.",
+        "what_is_needed": "The homepage relies on a phone number; no online scheduling is shown.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Busy single-location school (297 reviews); a focused booking build."
+        },
+        "client_payback": "Students book when it suits them, fewer missed calls turn into lost students, and fewer no-shows with reminders.",
+        "demand_now": "297 reviews at 4.8★ show steady demand through the phone line.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Lesson scheduling is their daily operation."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Remote team working on US mornings (our evenings)",
+          "Text reminders before each lesson (proposal idea)"
+        ]
+      },
+      "insight": "297 Google reviews at 4.8★; phone is the only contact method listed on the homepage, no online lesson scheduling shown.",
+      "draft": {
+        "subject": "Online lesson booking for Driving School of Houston",
+        "body": "Hi Driving School of Houston team,\n\nYou have 297 Google reviews at 4.8 stars on Airline Dr. On your homepage, the phone number is the main way to get started, and I couldn't see a way to book a lesson or class time online.\n\nWe're NEXUS by DIL, a small software team. We build booking systems for schools like yours: students pick a class or drive slot from their phone, get reminders, and you see everything on one calendar. You can see what we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r2226628101691424628",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2ec9f1970c"
+    },
+    "ChIJA_eUDQLRQIYR8yJYKP1k_nw": {
+      "id": "ChIJA_eUDQLRQIYR8yJYKP1k_nw",
+      "name": "Cooper Plumbing | Houston Plumber",
+      "segment": "services",
+      "demo": "website",
+      "category": "Plumber",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "10825 Barely Ln, Houston, TX 77070",
+      "phone": "(832) 441-9683",
+      "phone_intl": "+1 832-441-9683",
+      "website": "https://www.cooperplumbinghouston.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing",
+      "maps_url": "https://maps.google.com/?cid=9006747343253938931&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 603,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@marketingillumination.com",
+          "cooperplumbinghouston@gmail.com"
+        ]
+      },
+      "emails": [
+        "cooperplumbinghouston@gmail.com"
+      ],
+      "email_source": "own website (cooperplumbinghouston.com page source)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 603 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "plumber in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "brief": {
+        "what_we_build": "Online job booking with time slots, a job/ticket dashboard, and an AI assistant for after-hours questions.",
+        "what_is_needed": "Scheduling is a request form or phone; no slot booking or instant answers.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy plumber (603 reviews); booking plus dispatch-style tracking, likely follow-on work."
+        },
+        "client_payback": "After-hours customers book instead of calling a competitor, and the office sees every job in one place.",
+        "demand_now": "603 reviews show high call volume; plumbing customers want quick answers.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Missed calls in plumbing are lost jobs."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Remote team working on US mornings (our evenings)",
+          "Job status texts to customers (proposal idea)"
+        ]
+      },
+      "insight": "603 Google reviews at 4.8★; 'Schedule Now' leads to a form to request a visit, no online time-slot booking or chat.",
+      "draft": {
+        "subject": "Online job booking for Cooper Plumbing",
+        "body": "Hi Cooper Plumbing team,\n\n603 Google reviews at 4.8 stars is a strong reputation in northwest Houston. On your site, 'Schedule Now' leads to a form or your phone line, so customers can't pick a visit time or get an answer right away.\n\nWe're NEXUS by DIL, a small software team. We build job booking and tracking for service businesses: customers choose a time slot, every request lands in one dashboard, and an AI assistant can answer common questions after hours. You can see what we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-5096685132993639229",
+        "created": "2026-12-10T08:30+05:30"
+      },
+      "thread_id": "1a25dd2ef7bd1d17"
+    },
+    "ChIJ1VFPMuDbQIYRhEv7-UXK_no": {
+      "id": "ChIJ1VFPMuDbQIYRhEv7-UXK_no",
+      "name": "Houston Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3201 Hillcroft St Suite 2F, Houston, TX 77057",
+      "phone": "(713) 782-3100",
+      "phone_intl": "+1 713-782-3100",
+      "website": "http://www.houstondrivingschool.net/",
+      "maps_url": "https://maps.google.com/?cid=8862743518607264644&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 189,
+      "site_check": {
+        "kind": "site",
+        "https": false,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": false,
+        "copyright_year": null,
+        "emails": []
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: no HTTPS, not mobile-friendly",
+        "Busy: 189 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Houston, TX",
+      "status": "no_email",
+      "added_on": "2026-12-10",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-10T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-10T08:10+05:30",
+          "event": "No published email; opener/call script saved"
+        }
+      ],
+      "brief": {
+        "what_we_build": "A new mobile-friendly, secure website with online class and lesson booking.",
+        "what_is_needed": "The current site has no HTTPS and is not mobile-friendly.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Busy school (189 reviews); website plus booking build, but no email so harder to reach."
+        },
+        "client_payback": "Phone visitors see a working, secure site and can book without calling.",
+        "demand_now": "189 reviews show steady demand landing on an outdated site.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Most students search on phones; a non-mobile site loses them."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit text themselves",
+          "Remote team working on US mornings (our evenings)"
+        ]
+      },
+      "insight": "189 Google reviews at 4.5★; website has no HTTPS and is not mobile-friendly; no email published.",
+      "draft": {
+        "whatsapp": "Call script (no published email): Hi, this is the NEXUS by DIL team calling about Houston Driving School's website. We noticed it isn't mobile-friendly and has no secure (https) connection, so phones may show it as 'not secure'. We build mobile-friendly sites with online class and lesson booking; could we email you a demo link and set up a 15-minute call?",
+        "created": "2026-12-10T08:30+05:30"
+      }
     }
   },
   "searched": {
@@ -7708,7 +8577,12 @@
     "nail salon in Houston, TX": "2026-12-09",
     "cafe in Houston, TX": "2026-12-09",
     "yoga studio in Houston, TX": "2026-12-09",
-    "furniture store in Houston, TX": "2026-12-09"
+    "furniture store in Houston, TX": "2026-12-09",
+    "real estate agent in Delhi": "2026-12-10",
+    "coaching centre in Delhi": "2026-12-10",
+    "travel agency in Delhi": "2026-12-10",
+    "skin clinic in Delhi": "2026-12-10",
+    "spa in Delhi": "2026-12-10"
   },
   "runs": [
     {
@@ -7740,6 +8614,9 @@
     },
     {
       "at": "2026-12-09T08:06+05:30"
+    },
+    {
+      "at": "2026-12-10T08:06+05:30"
     }
   ]
 }
