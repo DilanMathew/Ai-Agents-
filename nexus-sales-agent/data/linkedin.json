@@ -89,6 +89,27 @@
         "callout": "But who checks what it changed?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-11",
+      "status": "draft",
+      "topic": "Discussion: OpenAI retires custom GPTs on 11 Dec 2026. Should a small business build its key workflows on a platform it doesn't control?",
+      "source_title": "OpenAI Help Center: Custom GPT retirement and migration FAQ",
+      "source_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+      "text": "If your business runs on an AI tool, who decides when it stops working?\n\nToday, 11 December 2026, is OpenAI's scheduled retirement date for custom GPTs. Creators are being moved to plugins instead. OpenAI's own FAQ says custom actions do not transfer in the migration, sharing settings don't carry over, and a migrated plugin \"may respond differently\", so it should be tested again.\n\nThe upside: many small businesses built a GPT in an afternoon to answer customer questions or draft quotes, with no developer. That was real value, and plugins may well do more.\n\nThe catch: when the platform changes, your workflow changes with it, on their timeline, not yours. If a GPT was quietly answering customers, someone now has to rebuild, retest and check its answers.\n\nOur view: renting AI is fine for experiments. Anything your customers rely on every day should run on something you own and can move.\n\nThat's the kind of thing we build here at NEXUS by DIL: booking systems, AI assistants and simple business tools for small businesses in India and the USA, where the business owns the code and data once paid. See working demos: nexusbydil.com/demos\n\nHave you had a tool you depended on change or disappear? How did you handle it?\n\n#AI #SmallBusiness #AgenticAI #SmallBusinessIndia #NEXUSbyDIL",
+      "first_comment": "Source: OpenAI Help Center, Custom GPT retirement and migration FAQ https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+      "image_idea": "Clean card: a GPT icon fading out on one side, a 'plugin' block on the other, with the question 'Who owns your AI workflow?'",
+      "image": {
+        "headline": "Custom GPTs retire today. Who owns your AI workflow?",
+        "points": [
+          "Custom GPTs retire 11 Dec 2026",
+          "Creators migrate to plugins",
+          "Custom actions don't transfer",
+          "Retest: answers may differ"
+        ],
+        "callout": "Rent for experiments, own what customers use",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
