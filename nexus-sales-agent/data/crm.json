@@ -8677,7 +8677,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "plumber in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-11",
       "followups": 0,
       "history": [
@@ -8688,6 +8688,10 @@
         {
           "at": "2026-12-11T08:14+05:30",
           "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-12T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-11 (found in Gmail Sent)"
         }
       ],
       "insight": "Website advertises 24-hour plumbing service 7 days a week; after-hours customers can only call or use a form.",
@@ -8717,7 +8721,8 @@
           "They own the code and data once paid",
           "Remote team that works on US mornings"
         ]
-      }
+      },
+      "contacted_on": "2026-12-11"
     },
     "ChIJiVmuMdvDQIYRAacNmH1y8P8": {
       "id": "ChIJiVmuMdvDQIYRAacNmH1y8P8",
@@ -8762,7 +8767,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-11",
       "followups": 0,
       "history": [
@@ -8773,6 +8778,10 @@
         {
           "at": "2026-12-11T08:14+05:30",
           "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-12T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-11 (found in Gmail Sent)"
         }
       ],
       "insight": "Website lists about 20 lesson packages and courses (one-hour lesson up to Road Ready Supreme); already has online sign-up.",
@@ -8802,7 +8811,8 @@
           "Remote team on US hours",
           "Free \"3 AI ideas\" tool on our home page as a starting point"
         ]
-      }
+      },
+      "contacted_on": "2026-12-11"
     },
     "ChIJE6tQyOhVwkYRkYYInIqEjSQ": {
       "id": "ChIJE6tQyOhVwkYRkYYInIqEjSQ",
@@ -8847,7 +8857,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physical therapy clinic in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-11",
       "followups": 0,
       "history": [
@@ -8858,6 +8868,10 @@
         {
           "at": "2026-12-11T08:14+05:30",
           "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-12T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-11 (found in Gmail Sent)"
         }
       ],
       "insight": "Uptown Houston PT clinic; site offers insurance or private pay for 60-minute sessions and has a Book an Appointment page.",
@@ -8887,7 +8901,8 @@
           "They own the code and data once paid",
           "Remote team on US hours"
         ]
-      }
+      },
+      "contacted_on": "2026-12-11"
     },
     "ChIJT42_7D3DQIYRht_xY9hzwrs": {
       "id": "ChIJT42_7D3DQIYRht_xY9hzwrs",
@@ -8930,7 +8945,7 @@
         "Location: USA (East/Central)"
       ],
       "found_by": "home builder in Houston, TX",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-11",
       "followups": 0,
       "history": [
@@ -8941,6 +8956,10 @@
         {
           "at": "2026-12-11T08:14+05:30",
           "event": "US first email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-12T08:07+05:30",
+          "event": "Owner sent the first email on 2026-12-11 (found in Gmail Sent)"
         }
       ],
       "insight": "Site shows lots for sale and asks buyers to schedule an exploratory call.",
@@ -8970,7 +8989,8 @@
           "They own the code and data once paid",
           "Remote team on US hours"
         ]
-      }
+      },
+      "contacted_on": "2026-12-11"
     },
     "ChIJo4YOc6zdQIYRXBNovE5bBvo": {
       "id": "ChIJo4YOc6zdQIYRXBNovE5bBvo",
@@ -9405,6 +9425,808 @@
           "They own the code and data once paid"
         ]
       }
+    },
+    "ChIJP6rbSxUDDTkRy1uhWqXSCvs": {
+      "id": "ChIJP6rbSxUDDTkRy1uhWqXSCvs",
+      "name": "All Solution Classes & Home Tuition Sector 3 Rohini Delhi",
+      "segment": "education",
+      "demo": "website",
+      "category": "coaching centre",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "B9/257 Rohini Sector 3 Delhi Near B9, Ground Floor, Sector 3 Park, Pocket B9, Pocket 9, Sector 3B, Rohini, New Delhi, Delhi, 110085",
+      "phone": null,
+      "phone_intl": null,
+      "website": "https://allsolutionclasses.netlify.app/",
+      "maps_url": "https://maps.google.com/?cid=18089502460918979531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 53,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "allsolutionclasses@gmail.com"
+        ]
+      },
+      "emails": [
+        "allsolutionclasses@gmail.com"
+      ],
+      "email_source": "their own website (allsolutionclasses.netlify.app)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 53 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tuition centre in Delhi",
+      "status": "drafted",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Website offers free trial classes, but every booking and enrolment goes through a phone call or WhatsApp.",
+      "thread_id": "1a2681fe63e9f10b",
+      "draft": {
+        "subject": "Free trial bookings for All Solution Classes",
+        "body": "Hello All Solution Classes team,\n\nYour website offers free trial classes, but every booking and enrolment goes through a phone call or WhatsApp.\n\nWe could build you a simple system where parents book a free trial slot online, pick the class and subject, and you see every enquiry in one list with follow-up reminders. An AI assistant can also answer common questions about batches and timings at any hour. Here is how we build tools like this: https://nexusbydil.com/services/saas-custom-software/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r304062427463868771",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Trial-class booking and enquiry tracker for a coaching centre, with an AI assistant answering questions about batches and timings.",
+        "what_is_needed": "Free trial classes and enrolments are handled only by phone and WhatsApp; the website is a single page.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small, focused build; likely follow-on work (fee reminders, attendance, test results) if it works."
+        },
+        "client_payback": "Parents can book a trial at any hour, and no enquiry is lost in a WhatsApp chat.",
+        "demand_now": "53 Google reviews at 5.0, two addresses in Rohini Sector 3 and an active 'limited seats, new batch' offer.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Admissions are their growth, and every admission starts with an enquiry."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Their name, classes and branding on it in weeks",
+          "They own the code and data once paid",
+          "Free '3 AI ideas for your website' tool to start the conversation"
+        ]
+      }
+    },
+    "ChIJX1IgjXwBDTkRaX5lRHlq-Js": {
+      "id": "ChIJX1IgjXwBDTkRaX5lRHlq-Js",
+      "name": "Simran study circle",
+      "segment": "education",
+      "demo": "website",
+      "category": "coaching centre",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "QU 144C, QU Block, Uttari Pitampura, Pitampura, New Delhi, Delhi, 110034",
+      "phone": "098911 42182",
+      "phone_intl": "+91 98911 42182",
+      "website": "http://www.simranstudycircle.in/",
+      "maps_url": "https://maps.google.com/?cid=11238849939174162025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 370,
+      "site_check": {
+        "kind": "site",
+        "https": false,
+        "builder": false,
+        "checked": true,
+        "reachable": false,
+        "notes": "Site not loading (timed out)"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: site not loading",
+        "Busy: 370 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tuition centre in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "No email found; WhatsApp opener written for the owner"
+        }
+      ],
+      "insight": "370 Google reviews at 4.9, but the website simranstudycircle.in does not load.",
+      "draft": {
+        "whatsapp": "Hello Simran Study Circle, we noticed your website simranstudycircle.in is not loading, even though you have 370 Google reviews. We are NEXUS by DIL, an AI and software team; we build fast, mobile-friendly websites for coaching centres with online enquiries and trial-class booking (sample: https://nexusbydil.com/demos/business-website/). Would a 15-minute call this week work?",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "A new mobile-friendly coaching centre website with course pages, an enquiry inbox and trial-class booking.",
+        "what_is_needed": "Their website does not load, so students who search for them land on a dead link.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy centre (370 reviews) needing a full site; likely follow-on work like enquiry tracking and batch reminders."
+        },
+        "client_payback": "Students who find them on Google can read about courses and enquire instead of hitting an error.",
+        "demand_now": "Dead website with a strong Google listing (370 reviews, 4.9).",
+        "essential": {
+          "rating": "Must-have",
+          "why": "A broken website on a busy listing loses enquiries every day."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Owner can edit the site text",
+          "They own the code and data once paid",
+          "Free '3 AI ideas for your website' tool"
+        ]
+      }
+    },
+    "ChIJIbI8NjEFDTkRl44ZTK3ipJ0": {
+      "id": "ChIJIbI8NjEFDTkRl44ZTK3ipJ0",
+      "name": "Trainer Fitness Studio",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Fitness center",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "405, opposite Radisson Blu, Bhera Enclave, Paschim Vihar, Delhi, 110087",
+      "phone": "095408 30471",
+      "phone_intl": "+91 95408 30471",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=11359453394069196439&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 131,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 131 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "fitness studio in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "No email found; WhatsApp opener written for the owner"
+        }
+      ],
+      "insight": "131 Google reviews at 4.9 and no website at all.",
+      "draft": {
+        "whatsapp": "Hello Trainer Fitness Studio, you have 131 Google reviews at 4.9 but no website for new members to find you. We are NEXUS by DIL, an AI and software team; we build gym sites with class booking, phone-number check-in and renewal reminders, and you can try it like a member: https://nexusbydil.com/demos/gym/ Would a 15-minute call this week work?",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Gym website with class booking, phone-number check-in and membership renewal reminders.",
+        "what_is_needed": "No website; members likely book and renew by phone or WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small studio; site plus booking is a contained build with ongoing reminder features."
+        },
+        "client_payback": "Fewer missed renewals and new members can find and join without a call.",
+        "demand_now": "131 Google reviews at 4.9 with no website.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Renewals and trials are the business, and they run without any online tool today."
+        },
+        "premium": [
+          "Try the gym demo before paying anything",
+          "Their name and branding on it in weeks",
+          "They own the code and data once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJa1dLYGEFDTkRo1Pk_JLz08I": {
+      "id": "ChIJa1dLYGEFDTkRo1Pk_JLz08I",
+      "name": "Akaay Buildtech LLP - Property Developer Delhi NCR",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Services",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Plot No-90 F/F, opp. Pillar No-782, Block A, Sewak Park, Uttam Nagar, New Delhi, Delhi, 110059",
+      "phone": "095403 55557",
+      "phone_intl": "+91 95403 55557",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=14038832276077564835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 140,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 140 Google reviews, 4.6★"
+      ],
+      "found_by": "builders and developers in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "No email found; WhatsApp opener written for the owner"
+        }
+      ],
+      "insight": "Property developer with 140 Google reviews at 4.6 and no website to show projects.",
+      "draft": {
+        "whatsapp": "Hello Akaay Buildtech, you have 140 Google reviews but no website where buyers can see your projects. We are NEXUS by DIL, an AI and software team; we build real estate sites with listings, an EMI calculator, site-visit booking and a leads pipeline: https://nexusbydil.com/demos/real-estate/ Would a 15-minute call this week work?",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Real estate website with project listings, EMI calculator, site-visit booking and a leads pipeline.",
+        "what_is_needed": "No website, so buyers cannot see projects or book a site visit online.",
+        "profit": {
+          "rating": "High",
+          "why": "Real estate sites are larger builds and leads tracking brings ongoing work."
+        },
+        "client_payback": "Buyers can browse projects and book visits themselves, and every lead is tracked.",
+        "demand_now": "140 Google reviews at 4.6 in Uttam Nagar with no website.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Property buyers expect to see listings online before calling."
+        },
+        "premium": [
+          "Try the real estate demo before paying anything",
+          "Owner can edit listings and text",
+          "They own the code and data once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJBW8vbJjkDDkRft7kx7_FGu4": {
+      "id": "ChIJBW8vbJjkDDkRft7kx7_FGu4",
+      "name": "THE HANDLOOM SHOP",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Home improvement store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Delhi",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "34, Pocket 5, Pratap Nagar, Mayur Vihar, New Delhi, Delhi, 110091",
+      "phone": "011 4367 8301",
+      "phone_intl": "+91 11 4367 8301",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=17157243157904416382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.1,
+      "reviews": 62,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 62 Google reviews, 4.1★"
+      ],
+      "found_by": "handloom store in Delhi",
+      "status": "no_email",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "No email found; WhatsApp opener written for the owner"
+        }
+      ],
+      "insight": "Handloom store with 62 Google reviews and no website or online catalogue.",
+      "draft": {
+        "whatsapp": "Hello The Handloom Shop, we noticed you have 62 Google reviews but no website or online catalogue. We are NEXUS by DIL, an AI and software team; we build online catalogues with cart, orders and stock alerts for shops, and you can try it like a customer: https://nexusbydil.com/demos/retail-store/ Would a 15-minute call this week work?",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Online catalogue with cart, orders, stock tracking and low-stock alerts.",
+        "what_is_needed": "No website or online catalogue; customers must visit or call.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue store is a medium build; likely ongoing work adding products."
+        },
+        "client_payback": "Customers outside the area can browse and order, and stock is easier to track.",
+        "demand_now": "62 Google reviews with no online presence beyond the listing.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Store works offline today; online sales are an extra channel."
+        },
+        "premium": [
+          "Try the retail demo before paying anything",
+          "Owner can edit products and text",
+          "They own the code and data once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJ_R-aD00iR4YR5Z_4-an9SSQ": {
+      "id": "ChIJ_R-aD00iR4YR5Z_4-an9SSQ",
+      "name": "Maids and Moore House Cleaning Houston",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "14515 Briarhills Pkwy #114, Houston, TX 77077",
+      "phone": "(281) 377-9881",
+      "phone_intl": "+1 281-377-9881",
+      "website": "https://maidsandmoore.com/house-cleaning-houston/",
+      "maps_url": "https://maps.google.com/?cid=2614899965150404581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 371,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2018,
+        "emails": [
+          "maidsandmoore@gmail.com"
+        ]
+      },
+      "emails": [
+        "maidsandmoore@gmail.com"
+      ],
+      "email_source": "their own website (maidsandmoore.com)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2018",
+        "Busy: 371 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cleaning service in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "Houston page footer still shows 'Copyright © 2018' though they now serve Houston, Austin and many nearby areas; quotes come through a form.",
+      "thread_id": "1a2681fe802f561f",
+      "draft": {
+        "subject": "Website refresh for Maids and Moore",
+        "body": "Hi Maids and Moore team,\n\nYour Houston page still shows \"Copyright © 2018\" in the footer, even though you now serve Houston, Austin and a long list of nearby areas.\n\nWe'd build you a fresh, fast, mobile-friendly site that you can edit yourself, with your quote form and service areas kept, and an AI assistant that answers common cleaning questions and collects job details at any hour. You can try a demo like a customer would: https://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r7849379038374695973",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Refreshed business website with quote form and service-area pages, plus an AI assistant that answers cleaning questions and collects job details.",
+        "what_is_needed": "The site footer still says 2018 and enquiries rely on a quote form and phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Multi-area cleaning company (371 reviews), so a bigger site with room for follow-on work like booking and reminders."
+        },
+        "client_payback": "Visitors get answers and a quote request in at any hour, so fewer enquiries go to competitors.",
+        "demand_now": "371 Google reviews at 4.8 and service areas across Houston and Austin.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already have a working site and quote form; this is an upgrade, not a rescue."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Owner can edit the site text",
+          "They own the code and data once paid",
+          "Remote team that works on US mornings"
+        ]
+      }
+    },
+    "ChIJ44tSkXjbQIYR9PAj5Zp-ZC4": {
+      "id": "ChIJ44tSkXjbQIYR9PAj5Zp-ZC4",
+      "name": "SOREAL DANCE STUDIO",
+      "segment": "education",
+      "demo": "website",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "14520 Memorial Dr Apt 59, Houston, TX 77079",
+      "phone": "(281) 741-8613",
+      "phone_intl": "+1 281-741-8613",
+      "website": "http://www.sorealdancestudio.com/",
+      "maps_url": "https://maps.google.com/?cid=3342936027150151924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 82,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@sorealdancestudio.com"
+        ]
+      },
+      "emails": [
+        "info@sorealdancestudio.com"
+      ],
+      "email_source": "their own website (sorealdancestudio.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 82 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dance studio in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "Homepage still shows a Black Friday sale that ended December 1st and the placeholder text 'Your Custom Text Here' in the header.",
+      "thread_id": "1a2681fea1072a16",
+      "draft": {
+        "subject": "Your SOREAL homepage still shows old offers",
+        "body": "Hi SOREAL Dance Studio team,\n\nYour homepage still shows the Black Friday sale that ended December 1st, and the header has the placeholder text \"Your Custom Text Here.\"\n\nWe build simple class booking systems for studios: students pick a class and instructor, check in with their phone number, and get renewal reminders, all on a site you can update yourself. You can try it like a student would: https://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-7294483953771772239",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Class booking with instructor schedule, phone-number check-in and renewal reminders, on an updated studio site.",
+        "what_is_needed": "Homepage shows an expired sale, placeholder header text and an old COVID fundraising banner.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small studio; booking plus site is a contained build, with follow-on work like rentals and dance team pages likely."
+        },
+        "client_payback": "Students book and renew on their own, and the site stops showing stale offers.",
+        "demand_now": "82 Google reviews at 4.8; they sell classes and space rentals now.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Class sales depend on a site that looks current and makes booking easy."
+        },
+        "premium": [
+          "Try the gym/studio demo before paying anything",
+          "Owner can edit the site text",
+          "They own the code and data once paid",
+          "Remote team that works on US mornings"
+        ]
+      }
+    },
+    "ChIJbx4pf9S5QIYRloe2A07r_jo": {
+      "id": "ChIJbx4pf9S5QIYRloe2A07r_jo",
+      "name": "Houston Soirée",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "717 Texas Ave Ste 1200, Houston, TX 77002",
+      "phone": "(512) 755-0179",
+      "phone_intl": "+1 512-755-0179",
+      "website": "https://houstonsoiree.com/",
+      "maps_url": "https://maps.google.com/?cid=4251093818586597270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 58,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2021,
+        "emails": [
+          "christine@houstonsoiree.com"
+        ]
+      },
+      "emails": [
+        "christine@houstonsoiree.com"
+      ],
+      "email_source": "their own website (houstonsoiree.com)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2021",
+        "Busy: 58 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event planner in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "Website footer still reads '© 2021'; new couples reach them only through a contact page and phone.",
+      "thread_id": "1a2681fec9028e5d",
+      "draft": {
+        "subject": "Enquiry tracking for Houston Soirée",
+        "body": "Hi Houston Soirée team,\n\nYour website footer still reads \"© 2021,\" and new couples reach you through a contact page and a phone number.\n\nWe build simple enquiry tools for planners: couples share their date, venue and guest count in a short form, every lead lands in one pipeline with reminders, and an AI assistant answers common questions about your packages and process in your own words. Here's how we build custom tools like this: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r1191306701654133485",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Wedding enquiry form and leads pipeline with reminders, plus an AI assistant that answers package and process questions.",
+        "what_is_needed": "Enquiries come by contact page and phone only; footer is dated 2021.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small planner (58 reviews); contained build, likely add-ons like client checklists and timelines."
+        },
+        "client_payback": "Couples get quick answers and no enquiry is missed during busy wedding weekends.",
+        "demand_now": "58 Google reviews at 5.0, serving Houston and Austin.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They book through referrals and a working site today; this saves time rather than fixing a broken channel."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Assistant written in their own words, and they can edit the text",
+          "They own the code and data once paid",
+          "Remote team that works on US mornings"
+        ]
+      }
+    },
+    "ChIJL1G4LMXdQIYR4gwlbaADqIs": {
+      "id": "ChIJL1G4LMXdQIYR4gwlbaADqIs",
+      "name": "Houston Event Planning",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "6968 Howell Sugarland Rd, Houston, TX 77083",
+      "phone": "(713) 541-1000",
+      "phone_intl": "+1 713-541-1000",
+      "website": "https://www.houstoneventplanning.com/",
+      "maps_url": "https://maps.google.com/?cid=10063297354920168674&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 33,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@houstoneventplanning.com"
+        ]
+      },
+      "emails": [
+        "info@houstoneventplanning.com"
+      ],
+      "email_source": "their own website (houstoneventplanning.com)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event planner in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "Top of the homepage still says 'Limited Office Hours due to COVID-19'; quotes come through a request-a-quote form.",
+      "thread_id": "1a2681fef2f73259",
+      "draft": {
+        "subject": "Quote requests for Houston Event Planning",
+        "body": "Hi Houston Event Planning team,\n\nThe top of your homepage still says \"Limited Office Hours due to COVID-19,\" which may make new clients think you're hard to reach.\n\nWe build simple quote and enquiry tools for event companies: clients pick the event type, date and guest count, every request lands in one list with follow-up reminders, and an AI assistant answers common questions about catering, rentals and casino parties at any hour. Here's how we build custom tools like this: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r6183045567269826549",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Quote request tool with event type, date and guest count, a leads list with reminders, and an AI assistant for catering, rentals and casino party questions.",
+        "what_is_needed": "An old COVID office-hours notice tops the homepage; quotes depend on a form and phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Several service lines (catering, rentals, casino parties), so room for follow-on work."
+        },
+        "client_payback": "Faster replies to quote requests and fewer leads lost outside office hours.",
+        "demand_now": "Broad service list across Houston, Sugar Land, Katy and Galveston; site likely not updated since COVID.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Event clients usually pick whoever answers first."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "Assistant written in their own words, and they can edit the text",
+          "They own the code and data once paid",
+          "Remote team that works on US mornings"
+        ]
+      }
+    },
+    "ChIJwablrB7HQIYRYgjRFXzM0rI": {
+      "id": "ChIJwablrB7HQIYRYgjRFXzM0rI",
+      "name": "Hopeful Events and Design",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Houston, TX",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "8520 Sweetwater Ln D35, Houston, TX 77037",
+      "phone": "(832) 701-0808",
+      "phone_intl": "+1 832-701-0808",
+      "website": "http://www.hopefuleventsanddesign.com/",
+      "maps_url": "https://maps.google.com/?cid=12885586317174442082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 50,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "hello@hopefuleventsanddesign.com"
+        ]
+      },
+      "emails": [
+        "hello@hopefuleventsanddesign.com"
+      ],
+      "email_source": "their own website (hopefuleventsanddesign.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 50 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event planner in Houston, TX",
+      "status": "drafted",
+      "added_on": "2026-12-12",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-12T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-12T08:11+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "Site covers weddings, quinceañeras, corporate events and rentals, but every package is 'inquire to learn more'.",
+      "thread_id": "1a2681fefc3c77c3",
+      "draft": {
+        "subject": "Package enquiries for Hopeful Events + Design",
+        "body": "Hi Hopeful Events + Design team,\n\nYour site covers weddings, quinceañeras, corporate events and rentals, but every package is \"inquire to learn more,\" so each new client starts with an email or a call.\n\nWe'd build a simple enquiry tool for you: clients pick the event type, date and guest count, every lead lands in one pipeline with reminders, and an AI assistant answers common questions about your services in your own words. Here's how we build custom tools like this: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-4912127249833704015",
+        "created": "2026-12-12T08:45+05:30"
+      },
+      "brief": {
+        "what_we_build": "Event enquiry form and leads pipeline with reminders, plus an AI assistant that answers service questions; rentals catalogue as a likely add-on.",
+        "what_is_needed": "All packages are by inquiry only, so each client starts with a manual email or call.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Wide service range (planning, design, rentals); a rentals catalogue would be a natural second build."
+        },
+        "client_payback": "Less back-and-forth on first enquiries and every lead tracked in one place.",
+        "demand_now": "50 Google reviews at 5.0 and a fresh 2026 site, so they invest in their online presence.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Site is current; the tool saves time rather than fixing a gap."
+        },
+        "premium": [
+          "Try a working demo before paying anything",
+          "They own the code and data once paid",
+          "Remote team that works on US mornings",
+          "Online rentals catalogue (proposal idea)"
+        ]
+      }
     }
   },
   "searched": {
@@ -9492,7 +10314,25 @@
     "driving school in Houston, TX": "2026-12-11",
     "plumber in Houston, TX": "2026-12-11",
     "physical therapy clinic in Houston, TX": "2026-12-11",
-    "barber shop in Houston, TX": "2026-12-11"
+    "barber shop in Houston, TX": "2026-12-11",
+    "bakery in Houston, TX": "2026-12-12",
+    "pilates studio in Houston, TX": "2026-12-12",
+    "florist in Houston, TX": "2026-12-12",
+    "music school in Houston, TX": "2026-12-12",
+    "landscaping company in Houston, TX": "2026-12-12",
+    "med spa in Houston, TX": "2026-12-12",
+    "day spa in Houston, TX": "2026-12-12",
+    "martial arts school in Houston, TX": "2026-12-12",
+    "cafe in Delhi": "2026-12-12",
+    "fitness studio in Delhi": "2026-12-12",
+    "handloom store in Delhi": "2026-12-12",
+    "builders and developers in Delhi": "2026-12-12",
+    "tuition centre in Delhi": "2026-12-12",
+    "gift shop in Houston, TX": "2026-12-12",
+    "dance studio in Houston, TX": "2026-12-12",
+    "cleaning service in Houston, TX": "2026-12-12",
+    "event planner in Houston, TX": "2026-12-12",
+    "dental office in Dallas, TX": "2026-12-12"
   },
   "runs": [
     {
@@ -9530,6 +10370,9 @@
     },
     {
       "at": "2026-12-11T08:06+05:30"
+    },
+    {
+      "at": "2026-12-12T08:06+05:30"
     }
   ]
 }
