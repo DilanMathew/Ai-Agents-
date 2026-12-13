@@ -110,6 +110,27 @@
         "callout": "Rent for experiments, own what customers use",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-13",
+      "status": "draft",
+      "topic": "Discussion: Meta's Muse for Small Business now connects to HubSpot, Xero, Zendesk and more. Would you let one AI assistant see all your business data?",
+      "source_title": "Small Business Trends: Meta Expands Muse for Small Business With Seven New Integrations (10 Dec 2026)",
+      "source_url": "https://smallbiztrends.com/meta-expands-muse-for-small-business-with-seven-new-integrations/",
+      "text": "Would you let one AI assistant see your accounts, your customer chats and your ad results all at once?\n\nThis week Meta expanded Muse for Small Business, its AI assistant for owners. It now connects to seven more tools, including HubSpot, Xero, Zendesk, Gusto and Airtable. Muse drafts replies to comments in your brand's voice, plans Facebook content, breaks down ad results and keeps working after you close the app. It's free to start and now reaches the UK, the EU, Australia and more.\n\nThe upside: one place that links what customers say to which ads work, analysis most owners never have time for.\n\nThe catch: the more you connect, the more sensitive data sits with one platform. Meta says Muse won't publish, message or spend without your approval, but someone still has to check every suggestion. And India isn't on the list yet.\n\nOur view: assistants like this are great for marketing. The core of your business, bookings, orders and customer records, should live in tools you own.\n\nThat's the kind of thing we build here at NEXUS by DIL: booking systems, AI assistants and simple business tools for small businesses in India and the USA, where you own the code and data. See demos: nexusbydil.com/demos\n\nHow much of your business data would you connect to an AI assistant? Where do you draw the line?\n\n#AI #AgenticAI #SmallBusiness #SmallBusinessIndia #NEXUSbyDIL",
+      "first_comment": "Source: Small Business Trends, Meta Expands Muse for Small Business With Seven New Integrations (10 Dec 2026) https://smallbiztrends.com/meta-expands-muse-for-small-business-with-seven-new-integrations/",
+      "image_idea": "Clean card: a central AI assistant node with lines to app icons (CRM, accounting, helpdesk), and the question 'How much data would you connect?'",
+      "image": {
+        "headline": "One AI assistant, all your business data?",
+        "points": [
+          "Muse adds seven new connectors",
+          "HubSpot, Xero, Zendesk and more",
+          "Drafts replies, plans content",
+          "Owner approves before publishing"
+        ],
+        "callout": "Who checks the AI's suggestions?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
