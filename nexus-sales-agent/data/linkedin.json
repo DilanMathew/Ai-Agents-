@@ -131,6 +131,27 @@
         "callout": "Who checks the AI's suggestions?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "status": "draft",
+      "topic": "Discussion: patients can now book doctors inside ChatGPT through Zocdoc. If AI assistants become the new front desk, can they find your clinic?",
+      "source_title": "HIT Consultant: Zocdoc Integrates Real-Time Appointment Booking into ChatGPT for Patients (10 Dec 2026)",
+      "source_url": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/",
+      "text": "If patients start booking their doctor inside an AI chat, what happens to the clinic that still only takes bookings by phone?\n\nThis week Zocdoc and OpenAI launched real-time appointment booking in ChatGPT for US users. A patient can go from a health question to filtering doctors by specialty and insurance, see live open slots and book in a few clicks, without calling a front desk. Clinics already on Zocdoc become bookable automatically.\n\nThe upside: fewer missed calls and fewer patients lost after hours. The AI assistant becomes a new front door to your clinic.\n\nThe catch: you only show up if your availability lives in a system the AI can read. And when a booking goes through a big platform, who owns that patient relationship, and who checks the AI matched the patient to the right care?\n\nOur view: every clinic, salon or studio needs its own online booking with live slots now, whatever platforms it also joins.\n\nThat's the kind of thing we build here at NEXUS by DIL: online token booking, live queue screens and AI assistants that answer patient questions, for small businesses in India and the USA. Try the clinic demo: nexusbydil.com/demos/clinic\n\nWould you let an AI assistant book your appointments for you, or do you still prefer to call? Tell us in the comments.\n\n#AI #AgenticAI #SmallBusiness #HealthTech #NEXUSbyDIL",
+      "first_comment": "Source: HIT Consultant, Zocdoc Integrates Real-Time Appointment Booking into ChatGPT for Patients (10 Dec 2026) https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/",
+      "image_idea": "Clean card: a chat bubble asking for a doctor this week turning into a calendar slot with a check mark, and the question 'Can AI assistants find your clinic?'",
+      "image": {
+        "headline": "Patients now book doctors inside ChatGPT. Can they find you?",
+        "points": [
+          "Patient asks a health question",
+          "Filters by specialty and insurance",
+          "Sees live open slots",
+          "Books without calling"
+        ],
+        "callout": "Phone-only clinics stay invisible",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
