@@ -152,6 +152,27 @@
         "callout": "Phone-only clinics stay invisible",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-17",
+      "status": "draft",
+      "topic": "Discussion: QuickBooks now works inside Claude, so an AI can categorize, reconcile and chase invoices. Would you let AI touch your books if you approve every change?",
+      "source_title": "Claude blog: Bringing QuickBooks Financial Platform into Claude (8 Dec 2026)",
+      "source_url": "https://claude.com/blog/intuit-quickbooks-in-claude",
+      "text": "Would you let an AI do your bookkeeping, if it had to ask before saving anything?\n\nOn 8 December, Intuit and Anthropic launched QuickBooks in Claude for US small businesses. It can work through a backlog of bank transactions, categorize them, match them to invoices and bills, reconcile accounts, spot overdue customers and draft payment reminders. Claude proposes each change, the owner approves it before it is saved, and every action is recorded in QuickBooks.\n\nThe upside is clear: the hours spent on month-end clean-up are exactly the kind of work small business owners put off.\n\nThe catch: approving 200 suggested categories at 11 pm is not the same as checking them. If the owner clicks \"approve all\", who really reviewed the books? And what happens when a rule is saved wrong and quietly repeats every month?\n\nOur view: \"AI proposes, a human approves, everything is logged\" is the right pattern. It only works if the review step is small enough that people actually read it.\n\nThat's the kind of thing we build here at NEXUS by DIL: simple admin tools and AI assistants for small businesses in India and the USA, where the AI does the routine work and your team stays in control. https://nexusbydil.com/services/saas-custom-software/\n\nWould you trust AI with your books if you had to approve every change? Tell us in the comments.\n\n#AI #AgenticAI #SmallBusiness #Bookkeeping #NEXUSbyDIL",
+      "first_comment": "Source: Claude blog, Bringing QuickBooks Financial Platform into Claude (8 Dec 2026) https://claude.com/blog/intuit-quickbooks-in-claude",
+      "image_idea": "Clean card: a stack of bank transactions flowing into an AI suggestion box, then a human 'approve' check, then a logged ledger, with the question 'Would you let AI touch your books?'",
+      "image": {
+        "headline": "Would you let AI touch your books?",
+        "points": [
+          "AI categorizes bank transactions",
+          "Matches invoices and bills",
+          "Owner approves each change",
+          "Every action logged"
+        ],
+        "callout": "Who really checks 'approve all'?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }

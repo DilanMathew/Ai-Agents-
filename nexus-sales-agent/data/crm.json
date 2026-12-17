@@ -13078,7 +13078,7 @@
         "Busy: 454 Google reviews, 4.8★"
       ],
       "found_by": "real estate agent in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13089,6 +13089,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13119,7 +13123,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc77ca1b979"
+      "thread_id": "1a27cbc77ca1b979",
+      "contacted_on": "2026-12-16"
     },
     "ChIJQ7Af76LlDDkRdv5LnTyMMLc": {
       "id": "ChIJQ7Af76LlDDkRdv5LnTyMMLc",
@@ -13164,7 +13169,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13175,6 +13180,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13205,7 +13214,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc79c26e2c6"
+      "thread_id": "1a27cbc79c26e2c6",
+      "contacted_on": "2026-12-16"
     },
     "ChIJ3xBhC0PvDDkRz8laGIRlwU0": {
       "id": "ChIJ3xBhC0PvDDkRz8laGIRlwU0",
@@ -13250,7 +13260,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "gym in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13261,6 +13271,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13291,7 +13305,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc7a1af2cd2"
+      "thread_id": "1a27cbc7a1af2cd2",
+      "contacted_on": "2026-12-16"
     },
     "ChIJI5Z-7f0F9YgRiCIc46bpLkI": {
       "id": "ChIJI5Z-7f0F9YgRiCIc46bpLkI",
@@ -13337,7 +13352,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13348,6 +13363,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13378,7 +13397,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc7f7651a48"
+      "thread_id": "1a27cbc7f7651a48",
+      "contacted_on": "2026-12-16"
     },
     "ChIJ2f6YiD8a9YgRh4pFi8O5jQU": {
       "id": "ChIJ2f6YiD8a9YgRh4pFi8O5jQU",
@@ -13424,7 +13444,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physical therapy clinic in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13435,6 +13455,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13465,7 +13489,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc823993f0f"
+      "thread_id": "1a27cbc823993f0f",
+      "contacted_on": "2026-12-16"
     },
     "ChIJNQI7pvED9YgRElt2Lg7xRa4": {
       "id": "ChIJNQI7pvED9YgRElt2Lg7xRa4",
@@ -13510,7 +13535,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13521,6 +13546,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13551,7 +13580,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc7d0400aeb"
+      "thread_id": "1a27cbc7d0400aeb",
+      "contacted_on": "2026-12-16"
     },
     "ChIJM5MX_1Om9YgRm5oR8Wognd4": {
       "id": "ChIJM5MX_1Om9YgRm5oR8Wognd4",
@@ -13595,7 +13625,7 @@
         "Weak website: last updated ~2022"
       ],
       "found_by": "home builder in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-16",
       "followups": 0,
       "history": [
@@ -13606,6 +13636,10 @@
         {
           "at": "2026-12-16T08:14+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-17T08:06+05:30",
+          "event": "Owner sent the first email on 2026-12-16 (seen in Gmail Sent)"
         }
       ],
       "brief": {
@@ -13636,7 +13670,8 @@
         "created": "2026-12-16T08:45+05:30",
         "kind": "first"
       },
-      "thread_id": "1a27cbc809b63291"
+      "thread_id": "1a27cbc809b63291",
+      "contacted_on": "2026-12-16"
     },
     "ChIJZ28uCZwF9YgRZIvNLyMvRVA": {
       "id": "ChIJZ28uCZwF9YgRZIvNLyMvRVA",
@@ -13708,6 +13743,869 @@
       "draft": {
         "whatsapp": "Phone call script (US, call 10am-4pm Eastern = 8:30pm-2:30am IST): Hi, this is NEXUS by DIL, a small software team. I saw Kelby's Mobile Servicing has 373 Google reviews but no website, so every job starts with a phone call. We build simple sites where customers pick a service, share their car and location, and book a slot, and you see jobs on one calendar. Could I email you a demo link and set up a 15-minute Google Meet? (Demo: https://nexusbydil.com/demos/business-website/)",
         "created": "2026-12-16T08:45+05:30"
+      }
+    },
+    "ChIJHaWWDl7lDDkRTb1WDVkTSJ0": {
+      "id": "ChIJHaWWDl7lDDkRTb1WDVkTSJ0",
+      "name": "Yashika Tour & Travels",
+      "segment": "services",
+      "demo": "website",
+      "category": "Taxi service",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "B7/153A, near Income Tax Office, Block B, Sector 22, Noida, Uttar Pradesh 201301",
+      "phone": "093122 44228",
+      "phone_intl": "+91 93122 44228",
+      "website": "https://yashikatourandtravel.com/",
+      "maps_url": "https://maps.google.com/?cid=11333329735474658637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 723,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "dixit.sakshamdixit@gmail.com",
+          "contact@yashikatourandtravel.com"
+        ]
+      },
+      "emails": [
+        "contact@yashikatourandtravel.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 723 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Running since 1995 with 723 Google reviews (4.8); site lists many services (taxi, tempo traveller, buses, school/college transport, corporate cabs); booking via call, WhatsApp and a Book Now button.",
+      "thread_id": "1a281e105246eaaa",
+      "draft": {
+        "subject": "Booking requests for Yashika Tour & Travels",
+        "body": "Hello Yashika Tour & Travels team,\n\nYour website lists a wide range of services since 1995, from local and outstation taxis and tempo travellers to buses, school transport and corporate cabs.\n\nWe build simple booking and enquiry tools for travel businesses: customers pick the vehicle, date and route online, and every request lands in one dashboard with its status, so nothing gets lost between calls and WhatsApp chats. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-8247250584094465637",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "An online booking and enquiry tracker: customers choose vehicle, date and route; every request goes into one dashboard with status and follow-up.",
+        "what_is_needed": "Many services and vehicle types, with requests coming in by phone, WhatsApp and the website; likely hard to track every enquiry by hand.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy, long-running business with many service lines; room for follow-on work (fleet calendar, driver assignment, school transport admin)."
+        },
+        "client_payback": "Fewer missed or forgotten enquiries, quicker quotes, and one place to see which vehicles are booked.",
+        "demand_now": "723 Google reviews show steady demand; wedding and holiday travel season is busy.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Every lost enquiry is a lost trip; tracking matters at their volume."
+        },
+        "premium": [
+          "Working demo for their business type before paying anything",
+          "Their name, vehicles and services on it in weeks",
+          "Code and data ownership once paid",
+          "WhatsApp alert to the owner for each new booking request (proposal idea)"
+        ]
+      }
+    },
+    "ChIJRwHco0PlDDkRx6irOabKsrM": {
+      "id": "ChIJRwHco0PlDDkRx6irOabKsrM",
+      "name": "EYA Lifestyle",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Wellness center",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "F-43, F Block, Sector 40, Noida, Uttar Pradesh 201301",
+      "phone": "098103 70905",
+      "phone_intl": "+91 98103 70905",
+      "website": "https://eyalifestyle.com/",
+      "maps_url": "https://maps.google.com/?cid=12948634693924530375&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 629,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@eyalifestyle.com"
+        ]
+      },
+      "emails": [
+        "info@eyalifestyle.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 629 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "fitness studio in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "629 Google reviews at 5.0; offers yoga, Zumba, Pilates, rehab, calisthenics, strength; site's main call to action is 'Talk to Us' plus a WhatsApp chat button.",
+      "thread_id": "1a281e107f610082",
+      "draft": {
+        "subject": "Class booking for EYA Lifestyle",
+        "body": "Hello EYA Lifestyle team,\n\nYour website offers yoga, Zumba, Pilates, rehabilitation, calisthenics and strength training, and the main way to get started is the 'Talk to Us' button or WhatsApp chat.\n\nWe build class booking for fitness studios: members pick a class and slot online, check in with their phone number, and get renewal reminders automatically. You can try it like a member would here: https://nexusbydil.com/demos/gym/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-8340263106816033291",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "Class booking with slots per class type, phone-number check-in and membership renewal reminders.",
+        "what_is_needed": "Several class types, with sign-ups starting through 'Talk to Us' and WhatsApp; likely managed by hand.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear booking build; likely follow-on for memberships and plans page."
+        },
+        "client_payback": "Less time spent answering 'which class, what time' messages, fewer missed renewals.",
+        "demand_now": "629 reviews at a perfect 5.0 rating show a busy, loved studio.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Class businesses run on schedules and renewals; doing it on WhatsApp gets harder as they grow."
+        },
+        "premium": [
+          "Working gym demo to try before paying",
+          "Owner can edit class names and timings",
+          "Code and data ownership once paid",
+          "Free '3 AI ideas for your website' tool"
+        ]
+      }
+    },
+    "ChIJz4FsXB3lDDkRpjtv2ZbosfQ": {
+      "id": "ChIJz4FsXB3lDDkRpjtv2ZbosfQ",
+      "name": "Ojas",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Skin care clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "E 326 A, E Block, Pocket E, Sector 27, Noida, Uttar Pradesh 201301",
+      "phone": "098104 61201",
+      "phone_intl": "+91 98104 61201",
+      "website": "https://ojasskincare.com/",
+      "maps_url": "https://maps.google.com/?cid=17632129750722886566&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 439,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "drsoni@ojasskincare.com",
+          "ojasnoida27@gmail.com"
+        ]
+      },
+      "emails": [
+        "ojasnoida27@gmail.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 439 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "skin clinic in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "439 Google reviews (4.9); two locations (Noida, Mayur Vihar); many treatments with dedicated FAQ pages; 'Book Appointment' buttons link to the contact page.",
+      "thread_id": "1a281e109d41b144",
+      "draft": {
+        "subject": "Answering treatment questions for Ojas",
+        "body": "Hello Ojas Skin Care team,\n\nYour website covers a long list of treatments, from BioRePeel and QR678 to laser hair reduction and medifacials, with separate FAQ pages for several of them, across your Noida and Mayur Vihar clinics.\n\nWe build AI assistants for clinics that answer patients' treatment questions on your site at any hour, in your own words, and pass the patient to your team for an appointment. You can see the kind of clinic tools we build here: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-5801160110337410084",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "An AI assistant on the website trained on their treatments and FAQs, which hands enquiries to the front desk; optional online token booking.",
+        "what_is_needed": "Lots of treatments means lots of repeat questions; they already wrote FAQ pages, which an assistant can use.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Focused AI build with follow-on chance for booking across two clinics."
+        },
+        "client_payback": "Patients get answers right away, staff repeat themselves less, and more enquiries turn into appointments.",
+        "demand_now": "Two clinics and 439 reviews; growing treatment menu.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They have a working site and FAQs; the assistant saves time and catches after-hours enquiries."
+        },
+        "premium": [
+          "Clinic demo to try first",
+          "Their wording and treatment list in the assistant",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJZcIcGjfvDDkRmeCuVdVa7QY": {
+      "id": "ChIJZcIcGjfvDDkRmeCuVdVa7QY",
+      "name": "iYaatra Holidays",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "E-1807, GALAXY VEGA, GH-08C, Greater Noida W Rd, Tech Zone IV, Amrapali Dream Valley, Noida, Ithaira, Uttar Pradesh 201318",
+      "phone": "099710 66492",
+      "phone_intl": "+91 99710 66492",
+      "website": "http://www.iyaatra.com/",
+      "maps_url": "https://maps.google.com/?cid=499155006020051097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 226,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@iyaatra.com"
+        ]
+      },
+      "emails": [
+        "info@iyaatra.com"
+      ],
+      "email_source": "website (contact page)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 226 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "226 Google reviews (4.9); homepage 'What's New!' and 'Explore Popular Destinations' sections show 'Lorem ipsum' placeholder text.",
+      "thread_id": "1a281e10abcb2a7e",
+      "draft": {
+        "subject": "Placeholder text on iYaatra's homepage",
+        "body": "Hello iYaatra Holidays team,\n\nWhile looking at your website, I noticed the 'What's New!' and 'Explore Popular Destinations' sections on the homepage still show placeholder 'Lorem ipsum' text.\n\nWe build fast, mobile-friendly websites for travel businesses that you can edit yourself, with an enquiry inbox so every package request is tracked. You can try one like a customer would here: https://nexusbydil.com/demos/business-website/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-6016196247753664080",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "A refreshed travel website with editable packages and an enquiry inbox/tracker.",
+        "what_is_needed": "Placeholder 'Lorem ipsum' text on the homepage makes the site look unfinished to visitors.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website rebuild plus likely enquiry tracking; good reviews show an active business."
+        },
+        "client_payback": "A site that looks finished and trustworthy, and package enquiries that don't get lost.",
+        "demand_now": "Placeholder text is live on the homepage today.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Visitors judge a travel agency by its site before trusting it with a booking."
+        },
+        "premium": [
+          "Owner can edit text and packages",
+          "Working website demo to try first",
+          "Code and data ownership once paid",
+          "Free '3 AI ideas for your website' tool"
+        ]
+      }
+    },
+    "ChIJz2KmvO3lDDkRAke6tla8750": {
+      "id": "ChIJz2KmvO3lDDkRAke6tla8750",
+      "name": "Dr. Reena Sharma",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Doctor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Shop No.25, Derma Essence, market, above Evergreen Sweets, Block C, Sector 41, Noida, Uttar Pradesh 201303",
+      "phone": "099998 67722",
+      "phone_intl": "+91 99998 67722",
+      "website": "https://dermaessence.in/",
+      "maps_url": "https://maps.google.com/?cid=11380521864007403266&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 1460,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@dermaessence.in"
+        ]
+      },
+      "emails": [
+        "info@dermaessence.in"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 1460 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "skin clinic in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "1,460 Google reviews (4.7) for the clinic listed under Dr. Reena Sharma; Wix site with many condition pages and an online booking link.",
+      "thread_id": "1a281e10dc166200",
+      "draft": {
+        "subject": "Patient questions at Derma Essence",
+        "body": "Hello Dr. Sharma,\n\nWith 1,460 Google reviews, Derma Essence clearly sees a lot of patients, and your website covers a long list of skin, hair and nail conditions and treatments.\n\nWe build AI assistants for clinics that answer common patient questions on your site at any hour, in your own words, and hand anything medical to your team, plus online token booking with a live queue screen. You can see it here: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-5260095646859364040",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "An AI assistant for patient questions, and online tokens with a live queue screen for reception.",
+        "what_is_needed": "A very busy clinic (1,460 reviews) likely gets many repeat questions and walk-in waits.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy single-doctor clinic; assistant plus queue system is a meaningful build."
+        },
+        "client_payback": "Less phone time for reception, shorter waits in the clinic, better patient experience.",
+        "demand_now": "High review count shows strong patient flow.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already have booking; this improves flow and answers questions."
+        },
+        "premium": [
+          "Clinic demo to try first",
+          "Their wording in the assistant, medical questions passed to the doctor",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJY1-HIl8P9YgRk3mejCN94G0": {
+      "id": "ChIJY1-HIl8P9YgRk3mejCN94G0",
+      "name": "Buckhead Grand Spa",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Spa",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3338 Peachtree Rd NE, Atlanta, GA 30326",
+      "phone": "(404) 816-4511",
+      "phone_intl": "+1 404-816-4511",
+      "website": "http://www.buckheadgrandspa.com/",
+      "maps_url": "https://maps.google.com/?cid=7917465736553855379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 663,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@buckheadgrandspa.com"
+        ]
+      },
+      "emails": [
+        "info@buckheadgrandspa.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 663 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "day spa in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "In Buckhead since 2008, 663 Google reviews (4.8); reservations page: 'To make a reservation, please call 404-816-4511.'",
+      "thread_id": "1a281e10fd46b39e",
+      "draft": {
+        "subject": "Online booking for Buckhead Grand Spa",
+        "body": "Hi Buckhead Grand Spa team,\n\nYour reservations page says that to make a reservation, guests need to call 404-816-4511, so anyone browsing your spa menu late at night has to wait until you're open.\n\nWe build online booking for spas: guests pick the treatment, therapist and time slot themselves, and your team sees everything on one staff calendar. Your card-on-file and cancellation policy can stay just as it is. You can try it like a guest would here: https://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-2757518735409414830",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "Online booking by treatment, therapist and slot, with a staff calendar and their card/cancellation policy built in.",
+        "what_is_needed": "Reservations are phone only, so after-hours visitors can't book.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy established spa; booking plus likely gift certificate and package follow-on work."
+        },
+        "client_payback": "Bookings made while the spa is closed, fewer calls for the front desk.",
+        "demand_now": "663 reviews and a holiday season with gift and spa-package demand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Online booking is expected for spas; phone-only loses after-hours guests."
+        },
+        "premium": [
+          "Salon/spa booking demo to try first",
+          "Their name, menu and branding in weeks",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet"
+        ]
+      }
+    },
+    "ChIJOzdU1MYF9YgRTYL2kMgGATE": {
+      "id": "ChIJOzdU1MYF9YgRTYL2kMgGATE",
+      "name": "Serene Green Landscape Co.",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "2528 Lewfield Cir SE, Atlanta, GA 30316",
+      "phone": "(404) 916-3637",
+      "phone_intl": "+1 404-916-3637",
+      "website": "http://serenegreenlandscapes.com/",
+      "maps_url": "https://maps.google.com/?cid=3531111041330479693&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 122,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info.serenegreen@gmail.com",
+          "hello@serenegreenlandscapes.com"
+        ]
+      },
+      "emails": [
+        "hello@serenegreenlandscapes.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 122 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "landscaping company in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "122 Google reviews (4.9); site process starts with 'Fill Out a Form / Call'; serves Grant Park, EAV, Reynoldstown, Virginia Highlands, Decatur.",
+      "thread_id": "1a281e10ffbdb1ca",
+      "draft": {
+        "subject": "Estimate requests at Serene Green",
+        "body": "Hi Serene Green team,\n\nI saw on your website that every project starts with homeowners in Grant Park, EAV, Reynoldstown and nearby filling out a form or calling to request an estimate.\n\nWe build simple estimate trackers: each request gets a status (new, visited, quoted, won), so nothing slips through, plus an optional AI assistant that answers common questions at any hour. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-2671446889585836121",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "An estimate-request tracker with statuses and reminders, plus an optional AI assistant for common questions.",
+        "what_is_needed": "Leads arrive by form and phone; likely tracked by hand.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small focused build; follow-on maintenance-scheduling tool possible."
+        },
+        "client_payback": "Fewer forgotten estimate requests and faster quotes.",
+        "demand_now": "Planning for spring projects usually starts in winter (likely).",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Their process works; this makes it tidier and faster."
+        },
+        "premium": [
+          "Working demo before paying anything",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet",
+          "Free '3 AI ideas for your website' tool"
+        ]
+      }
+    },
+    "ChIJjcfS4gsH9YgRmj0kVn-rj8M": {
+      "id": "ChIJjcfS4gsH9YgRmj0kVn-rj8M",
+      "name": "Atlanta Landscape Co.LLC",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1450 Druid Valley Dr NE, Atlanta, GA 30329",
+      "phone": "(678) 200-4251",
+      "phone_intl": "+1 678-200-4251",
+      "website": "https://atlantalandscape.com/",
+      "maps_url": "https://maps.google.com/?cid=14091670322459983258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 81,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2025,
+        "emails": [
+          "info@atlantalandscape.com"
+        ]
+      },
+      "emails": [
+        "info@atlantalandscape.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 81 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "landscaping company in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "81 Google reviews (4.9); 20+ years in business per site; footer 'Copyright © 2025'; 'Get Estimate' buttons open an external form; serves Norcross, Alpharetta, Peachtree Corners, Johns Creek, Sandy Springs.",
+      "thread_id": "1a281e110146b15f",
+      "draft": {
+        "subject": "Your Atlanta Landscape Co. website",
+        "body": "Hi Atlanta Landscape Co. team,\n\nI was looking at your website and noticed the footer still says Copyright © 2025, and the 'Get Estimate' buttons open a separate form.\n\nWe build fast, mobile-friendly websites for service businesses that you can edit yourself, with estimate requests going into one inbox with a status for each job, and an optional AI assistant that answers lawn care questions at any hour. You can try one here: https://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-1070301709761119129",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "A refreshed website with editable service-area pages and a built-in estimate tracker; optional AI assistant.",
+        "what_is_needed": "Dated footer and estimates handled through an external form.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website plus tracker; several service-area pages."
+        },
+        "client_payback": "A site that looks current and estimate requests in one place.",
+        "demand_now": "Footer is out of date; spring season ahead (likely).",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Current site works; this is an upgrade."
+        },
+        "premium": [
+          "Owner can edit text",
+          "Working website demo first",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet"
+        ]
+      }
+    },
+    "ChIJRduc6SIE9YgR-jTJZuiVAL0": {
+      "id": "ChIJRduc6SIE9YgR-jTJZuiVAL0",
+      "name": "Highland Music Studio",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1405 Dutch Valley Pl NE, Atlanta, GA 30324",
+      "phone": "(404) 223-6085",
+      "phone_intl": "+1 404-223-6085",
+      "website": "https://highland-music.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "maps_url": "https://maps.google.com/?cid=13619050098557793530&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 170,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "support@highland-music.com"
+        ]
+      },
+      "emails": [
+        "support@highland-music.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 170 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "music school in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "170 Google reviews (4.9); many programs by age and instrument; first lesson 50% off offer; enrollment and members area already online.",
+      "thread_id": "1a281e1122ba4c37",
+      "draft": {
+        "subject": "Helping families pick a program at Highland",
+        "body": "Hi Highland Music Studio team,\n\nYour website offers a lot, from early childhood music classes for ages 0 to 5 and preschool piano to youth and adult lessons in piano, guitar, bass, ukulele, violin, voice and drums.\n\nWe build AI assistants that answer parents' questions on your site at any hour, in your own words, help them pick the right program, and pass them to your team to enroll. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r2760614777223670104",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "An AI assistant that helps families choose a program by age and instrument, answers schedule and policy questions, and hands off to enrollment.",
+        "what_is_needed": "Many programs and age groups make choosing hard; likely many repeat questions to staff.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Focused AI build for a well-run studio; follow-on possible for camps and birthday-party bookings."
+        },
+        "client_payback": "More visitors enroll without waiting for a reply; staff spend less time on repeat questions.",
+        "demand_now": "Holiday camp registration offer running through December 31.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Enrollment already works online; the assistant improves conversion."
+        },
+        "premium": [
+          "Their wording and programs in the assistant",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet",
+          "Free '3 AI ideas for your website' tool"
+        ]
+      }
+    },
+    "ChIJx4gnikEE9YgRf86pSxdwOpk": {
+      "id": "ChIJx4gnikEE9YgRf86pSxdwOpk",
+      "name": "Boutique Day Spa",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Spa",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "884 Monroe Dr NE, Atlanta, GA 30308",
+      "phone": "(770) 886-0044",
+      "phone_intl": "+1 770-886-0044",
+      "website": "http://boutiquedayspa.com/",
+      "maps_url": "https://maps.google.com/?cid=11041260681808170623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 321,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@boutiquedayspa.com"
+        ]
+      },
+      "emails": [
+        "info@boutiquedayspa.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 321 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "day spa in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-17",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-17T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-17T08:12+05:30",
+          "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        }
+      ],
+      "insight": "321 Google reviews (4.9) on Monroe Dr NE; homepage title 'Home 2021'; site has Home, Gift Certificates, Contact, Policies pages; Acuity booking embedded; Square gift cards.",
+      "thread_id": "1a281e1151852fa6",
+      "draft": {
+        "subject": "A fuller website for Boutique Day Spa",
+        "body": "Hi Boutique Day Spa team,\n\nYour 321 Google reviews are wonderful, but your homepage's browser tab still reads 'Home 2021', and the site is mostly a booking box, a phone number and an email address.\n\nWe build mobile-friendly spa websites that you can edit yourself, showing your treatments, your story and your reviews, and keeping your current booking and gift certificates. You can try one like a guest would here: https://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r1602089848344920163",
+        "created": "2026-12-17T08:30+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "A fuller, editable spa website with treatments, about and reviews, keeping their Acuity booking and Square gift cards.",
+        "what_is_needed": "The site is very thin and the tab title still says 'Home 2021'.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website build; follow-on possible for an AI assistant or own booking."
+        },
+        "client_payback": "New visitors can see what they offer before booking, so more of them book.",
+        "demand_now": "Holiday gift-certificate season.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A spa's website is often the first impression for new guests."
+        },
+        "premium": [
+          "Owner can edit text",
+          "Website demo to try first",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet"
+        ]
       }
     }
   },
@@ -13884,7 +14782,17 @@
     "barber shop in Atlanta, GA": "2026-12-16",
     "bakery in Atlanta, GA": "2026-12-16",
     "pilates studio in Atlanta, GA": "2026-12-16",
-    "florist in Atlanta, GA": "2026-12-16"
+    "florist in Atlanta, GA": "2026-12-16",
+    "travel agency in Noida": "2026-12-17",
+    "skin clinic in Noida": "2026-12-17",
+    "spa in Noida": "2026-12-17",
+    "cafe in Noida": "2026-12-17",
+    "fitness studio in Noida": "2026-12-17",
+    "music school in Atlanta, GA": "2026-12-17",
+    "landscaping company in Atlanta, GA": "2026-12-17",
+    "med spa in Atlanta, GA": "2026-12-17",
+    "day spa in Atlanta, GA": "2026-12-17",
+    "martial arts school in Atlanta, GA": "2026-12-17"
   },
   "runs": [
     {
@@ -13937,6 +14845,9 @@
     },
     {
       "at": "2026-12-16T08:06+05:30"
+    },
+    {
+      "at": "2026-12-17T08:06+05:30"
     }
   ]
 }
