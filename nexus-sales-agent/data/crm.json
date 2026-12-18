@@ -13789,7 +13789,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -13800,6 +13800,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "Running since 1995 with 723 Google reviews (4.8); site lists many services (taxi, tempo traveller, buses, school/college transport, corporate cabs); booking via call, WhatsApp and a Book Now button.",
@@ -13830,7 +13834,8 @@
           "Code and data ownership once paid",
           "WhatsApp alert to the owner for each new booking request (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJRwHco0PlDDkRx6irOabKsrM": {
       "id": "ChIJRwHco0PlDDkRx6irOabKsrM",
@@ -13875,7 +13880,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "fitness studio in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -13886,6 +13891,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "629 Google reviews at 5.0; offers yoga, Zumba, Pilates, rehab, calisthenics, strength; site's main call to action is 'Talk to Us' plus a WhatsApp chat button.",
@@ -13916,7 +13925,8 @@
           "Code and data ownership once paid",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJz4FsXB3lDDkRpjtv2ZbosfQ": {
       "id": "ChIJz4FsXB3lDDkRpjtv2ZbosfQ",
@@ -13962,7 +13972,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "skin clinic in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -13973,6 +13983,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "439 Google reviews (4.9); two locations (Noida, Mayur Vihar); many treatments with dedicated FAQ pages; 'Book Appointment' buttons link to the contact page.",
@@ -14003,7 +14017,8 @@
           "Code and data ownership once paid",
           "Remote team over phone, WhatsApp and Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJZcIcGjfvDDkRmeCuVdVa7QY": {
       "id": "ChIJZcIcGjfvDDkRmeCuVdVa7QY",
@@ -14048,7 +14063,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14059,6 +14074,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "226 Google reviews (4.9); homepage 'What's New!' and 'Explore Popular Destinations' sections show 'Lorem ipsum' placeholder text.",
@@ -14089,7 +14108,8 @@
           "Code and data ownership once paid",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJz2KmvO3lDDkRAke6tla8750": {
       "id": "ChIJz2KmvO3lDDkRAke6tla8750",
@@ -14134,7 +14154,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "skin clinic in Noida",
-      "status": "drafted",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14145,6 +14165,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner discarded the draft"
         }
       ],
       "insight": "1,460 Google reviews (4.7) for the clinic listed under Dr. Reena Sharma; Wix site with many condition pages and an online booking link.",
@@ -14220,7 +14244,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14231,6 +14255,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "In Buckhead since 2008, 663 Google reviews (4.8); reservations page: 'To make a reservation, please call 404-816-4511.'",
@@ -14261,7 +14289,8 @@
           "Code and data ownership once paid",
           "Remote team on US hours over Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJOzdU1MYF9YgRTYL2kMgGATE": {
       "id": "ChIJOzdU1MYF9YgRTYL2kMgGATE",
@@ -14307,7 +14336,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14318,6 +14347,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "122 Google reviews (4.9); site process starts with 'Fill Out a Form / Call'; serves Grant Park, EAV, Reynoldstown, Virginia Highlands, Decatur.",
@@ -14348,7 +14381,8 @@
           "Remote team on US hours over Google Meet",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJjcfS4gsH9YgRmj0kVn-rj8M": {
       "id": "ChIJjcfS4gsH9YgRmj0kVn-rj8M",
@@ -14393,7 +14427,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14404,6 +14438,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "81 Google reviews (4.9); 20+ years in business per site; footer 'Copyright © 2025'; 'Get Estimate' buttons open an external form; serves Norcross, Alpharetta, Peachtree Corners, Johns Creek, Sandy Springs.",
@@ -14434,7 +14472,8 @@
           "Code and data ownership once paid",
           "Remote team on US hours over Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJRduc6SIE9YgR-jTJZuiVAL0": {
       "id": "ChIJRduc6SIE9YgR-jTJZuiVAL0",
@@ -14479,7 +14518,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14490,6 +14529,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "170 Google reviews (4.9); many programs by age and instrument; first lesson 50% off offer; enrollment and members area already online.",
@@ -14520,7 +14563,8 @@
           "Remote team on US hours over Google Meet",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-17"
     },
     "ChIJx4gnikEE9YgRf86pSxdwOpk": {
       "id": "ChIJx4gnikEE9YgRf86pSxdwOpk",
@@ -14565,7 +14609,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-17",
       "followups": 0,
       "history": [
@@ -14576,6 +14620,10 @@
         {
           "at": "2026-12-17T08:12+05:30",
           "event": "First email drafted in Gmail (CAN-SPAM footer)"
+        },
+        {
+          "at": "2026-12-18T08:07+05:30",
+          "event": "Owner sent first email 2026-12-17"
         }
       ],
       "insight": "321 Google reviews (4.9) on Monroe Dr NE; homepage title 'Home 2021'; site has Home, Gift Certificates, Contact, Policies pages; Acuity booking embedded; Square gift cards.",
@@ -14606,6 +14654,715 @@
           "Code and data ownership once paid",
           "Remote team on US hours over Google Meet"
         ]
+      },
+      "contacted_on": "2026-12-17"
+    },
+    "ChIJs5b8T6jrDDkR74Q0qd9y_28": {
+      "id": "ChIJs5b8T6jrDDkR74Q0qd9y_28",
+      "name": "Greater Noida Tuition Alpha 2",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "HOUSE H, 22, Pocket H, Block H, Sector Alpha II, Greater Noida, Brahmpur Rajraula Urf Nawada, Uttar Pradesh 201310",
+      "phone": "085953 93639",
+      "phone_intl": "+91 85953 93639",
+      "website": "http://noidatuition.com/?utm_source=gmb&utm_medium=referral",
+      "maps_url": "https://maps.google.com/?cid=8070295362213283055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 101,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "pathaksir@noidatuition.com"
+        ]
+      },
+      "emails": [
+        "pathaksir@noidatuition.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 101 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tuition centre in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Website noidatuition.com is a free Google Sites page; newest test papers posted are from April 2024; 101 Google reviews; 'Take Demo Class' heading.",
+      "brief": {
+        "what_we_build": "A mobile-friendly coaching-centre website with current batches, demo-class booking form and an enquiry tracker for follow-ups.",
+        "what_is_needed": "Current site is a basic Google Sites page with content last updated April 2024.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small build; likely follow-on for fee reminders or test-result sharing (proposal idea)."
+        },
+        "client_payback": "Parents find up-to-date batch details and book demo classes themselves, so fewer enquiries are lost.",
+        "demand_now": "Admissions season for the next academic year is coming; site content is out of date.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Parents check websites before choosing tuition; an outdated page loses trust."
+        },
+        "premium": [
+          "Owner can edit batches and text themselves",
+          "Free '3 AI ideas' tool on our home page",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online demo-class booking for Udaan Tuition Center",
+        "gmail_draft_id": "r7636454573527320012",
+        "body": "Hello Greater Noida Tuition Alpha 2 team,\n\nYour website is a basic Google Sites page, and the newest test papers on it are from April 2024, so parents looking you up now don't see your current batches.\n\nWe build simple, mobile-friendly websites for coaching centres: current batches and subjects, a form for parents to book a demo class, and an enquiry list your team can follow up on. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-18T08:15+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a28705c5b1330fe"
+    },
+    "ChIJbfV3WvLvDDkRcP51G6WlCXY": {
+      "id": "ChIJbfV3WvLvDDkRcP51G6WlCXY",
+      "name": "World of Service",
+      "segment": "services",
+      "demo": "website",
+      "category": "Car repair and maintenance service",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "A17, Block A, Sector 67, Noida, Uttar Pradesh 201309",
+      "phone": "093100 52424",
+      "phone_intl": "+91 93100 52424",
+      "website": "http://www.worldofservice.in/",
+      "maps_url": "https://maps.google.com/?cid=8505511499814796912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 973,
+      "site_check": {
+        "kind": "site",
+        "https": false,
+        "builder": false,
+        "checked": true,
+        "reachable": false,
+        "notes": "Site not loading (<urlopen error [Errno -5] No address associated with hostname>)"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: site not loading",
+        "Busy: 973 Google reviews, 4.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "car service centre in Noida",
+      "status": "no_email",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "No published email; opener saved for owner"
+        }
+      ],
+      "insight": "973 Google reviews, but the website on the listing (worldofservice.in) does not load (domain not found).",
+      "brief": {
+        "what_we_build": "A new mobile-friendly website with service list, online service booking and enquiry inbox.",
+        "what_is_needed": "The website on their Google listing does not load.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy multi-brand service centre; booking plus likely service-reminder follow-on (proposal idea)."
+        },
+        "client_payback": "Customers who click the website from Google land on a working page and can book, instead of a dead link.",
+        "demand_now": "973 reviews; dead link is losing visitors every day.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "A broken website on a busy listing looks closed to new customers."
+        },
+        "premium": [
+          "Business website demo to try first",
+          "Owner can edit text",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello World of Service team, your car service centre has 973 Google reviews, but the website on your Google listing (worldofservice.in) does not open. We build fast, mobile-friendly websites for service centres with a service booking form and an enquiry inbox, and you can see one here: https://nexusbydil.com/demos/business-website/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-18T08:15+05:30"
+      }
+    },
+    "ChIJickv1c_vDDkRA7ygwgD19Ak": {
+      "id": "ChIJickv1c_vDDkRA7ygwgD19Ak",
+      "name": "A2Z Car Service Noida",
+      "segment": "services",
+      "demo": "website",
+      "category": "Car repair and maintenance service",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Sorkha Village Rd, near Goshala, Sector 117, Noida, Uttar Pradesh 201316",
+      "phone": "074285 35562",
+      "phone_intl": "+91 74285 35562",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=717467624272870403&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 337,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 337 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "car service centre in Noida",
+      "status": "no_email",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "No published email; opener saved for owner"
+        }
+      ],
+      "insight": "337 Google reviews but no website on the Google listing; bookings by phone.",
+      "brief": {
+        "what_we_build": "A business website with services, online service booking and an enquiry inbox.",
+        "what_is_needed": "No website on a busy Google listing; bookings likely by phone only.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Straightforward website build with booking; follow-on for service reminders (proposal idea)."
+        },
+        "client_payback": "New customers can see services and book without calling, so fewer enquiries are missed.",
+        "demand_now": "337 reviews show steady demand with no web presence.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Customers compare service centres online before calling."
+        },
+        "premium": [
+          "Business website demo to try first",
+          "Owner can edit text",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello A2Z Car Service team, you have 337 Google reviews, but your Google listing has no website for new customers to see your services or book. We build simple, mobile-friendly websites for car service centres with an online service booking form, and you can see one here: https://nexusbydil.com/demos/business-website/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-18T08:15+05:30"
+      }
+    },
+    "ChIJ80bkgPDvDDkRgexprEBv9t4": {
+      "id": "ChIJ80bkgPDvDDkRgexprEBv9t4",
+      "name": "Shri Radha Handloom, Noida",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Furniture store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Gate No 1, Shop No 2, opposite Cleo County, Sector 121, Noida, Uttar Pradesh 201316",
+      "phone": "093557 30308",
+      "phone_intl": "+91 93557 30308",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16066151044252036225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 435,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 435 Google reviews, 5★"
+      ],
+      "found_by": "handloom store in Noida",
+      "status": "no_email",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "No published email; opener saved for owner"
+        }
+      ],
+      "insight": "435 Google reviews but no website on the Google listing.",
+      "brief": {
+        "what_we_build": "An online catalogue with cart, orders, stock and low-stock alerts.",
+        "what_is_needed": "No website on a well-reviewed listing; customers can't browse products before visiting.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue plus ordering is a meaty build; follow-on for stock management likely."
+        },
+        "client_payback": "Customers browse and order online, and the shop sees what sells and what is running low.",
+        "demand_now": "435 reviews; wedding and winter season for home textiles.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Shoppers increasingly check products online before visiting."
+        },
+        "premium": [
+          "Retail store demo to try first",
+          "Owner can edit products and text",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello Shri Radha Handloom team, your shop has 435 Google reviews, but your Google listing has no website where customers can browse your products. We build online catalogues for handloom shops with a cart, orders and stock alerts, and you can try one like a customer would: https://nexusbydil.com/demos/retail-store/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-18T08:15+05:30"
+      }
+    },
+    "ChIJwbVazrflDDkR2awKIalYlQ4": {
+      "id": "ChIJwbVazrflDDkR2awKIalYlQ4",
+      "name": "THE GURU CLASSES, & HOME TUITION",
+      "segment": "education",
+      "demo": "website",
+      "category": "coaching centre",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Gali no 3, som bazar, Gali Number 3, near Chaman juice, near chaman juice corner, Village Chhalera & Sadarpur, Chhalera Bangar, Sector-45, Noida, Uttar Pradesh 201303",
+      "phone": "090807 32320",
+      "phone_intl": "+91 90807 32320",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=1050843571487943897&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 150,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 150 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tuition centre in Noida",
+      "status": "no_email",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "No published email; opener saved for owner"
+        }
+      ],
+      "insight": "150 Google reviews but no website on the Google listing; enquiries by phone.",
+      "brief": {
+        "what_we_build": "A coaching website with subjects, batches, demo-class booking and an enquiry tracker.",
+        "what_is_needed": "No website; parents can only call.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small website build; follow-on for fee reminders (proposal idea)."
+        },
+        "client_payback": "Parents can check batches and book a demo themselves, and no enquiry gets forgotten.",
+        "demand_now": "Admissions for the next session start soon; 150 reviews show steady demand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Parents look up tuition centres online before calling."
+        },
+        "premium": [
+          "Owner can edit batches and text",
+          "Free '3 AI ideas' tool on our home page",
+          "Code and data ownership once paid",
+          "Remote team over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello The Guru Classes team, you have 150 Google reviews, but your Google listing has no website where parents can see your subjects and batches. We build simple coaching websites with demo-class booking and an enquiry tracker, and you can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/ Can we have a 15-minute call this week? - Team NEXUS by DIL",
+        "created": "2026-12-18T08:15+05:30"
+      }
+    },
+    "ChIJH-gKKj4G9YgRO1IR7-RfS2Q": {
+      "id": "ChIJH-gKKj4G9YgRO1IR7-RfS2Q",
+      "name": "Dance 101",
+      "segment": "education",
+      "demo": "website",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "855 Emory Point Dr C-105, Atlanta, GA 30329",
+      "phone": "(404) 545-8048",
+      "phone_intl": "+1 404-545-8048",
+      "website": "http://www.dance101.org/",
+      "maps_url": "https://maps.google.com/?cid=7226975463914164795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 89,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2023,
+        "emails": [
+          "customerservice@dance101.org"
+        ]
+      },
+      "emails": [
+        "customerservice@dance101.org"
+      ],
+      "email_source": "website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2023",
+        "Busy: 89 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dance studio in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Adult dance and Pilates/reformer studio at Emory Point; website footer says © 2023; 89 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "Refreshed studio website with class booking, phone-number check-in and class-pack renewal reminders.",
+        "what_is_needed": "Website footer shows © 2023; sign-up runs through a schedule page.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Established studio with dance and reformer Pilates; booking plus reminders is a solid build if they want to move off their current tool."
+        },
+        "client_payback": "Students book and renew on their own, staff spend less time at the desk chasing renewals.",
+        "demand_now": "New Year is the busiest sign-up season for fitness and dance classes.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They likely already take sign-ups online; the gain is a fresher site and reminders."
+        },
+        "premium": [
+          "Gym/studio demo to try first",
+          "Their name and branding in weeks",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "A website refresh for Dance 101",
+        "gmail_draft_id": "r-7854948827906011862",
+        "body": "Hi Dance 101 team,\n\nI was looking at your adult dance and Pilates classes at Emory Point, and noticed your website footer still says © 2023.\n\nWe're NEXUS by DIL, a small software team. We build studio websites with class booking, quick phone-number check-in at the front desk and automatic renewal reminders for class packs, all with your name and branding. You can try it like a student would here: https://nexusbydil.com/demos/gym/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-18T08:15+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a28705c6bf1af46"
+    },
+    "ChIJVVawOMIF9YgRPCp_hiYyaec": {
+      "id": "ChIJVVawOMIF9YgRPCp_hiYyaec",
+      "name": "Atlanta Maids",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "730 Peachtree St NE #570, Atlanta, GA 30308",
+      "phone": "(404) 905-5141",
+      "phone_intl": "+1 404-905-5141",
+      "website": "https://atlantamaids.com/",
+      "maps_url": "https://maps.google.com/?cid=16674914236362598972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 223,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@atlantamaids.com"
+        ]
+      },
+      "emails": [
+        "info@atlantamaids.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 223 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cleaning service in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Site lists hours 'Mon - Sat: 8:00 - 6:00 / Closed on Sundays' and pushes calls to (404) 905-5141; 223 Google reviews (4.8); online booking exists.",
+      "brief": {
+        "what_we_build": "An AI assistant on the website that answers customer questions in their words and sends people to their booking page.",
+        "what_is_needed": "Closed Sundays and phone-led; questions outside hours wait.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Focused AI build; possible follow-on for quote follow-up or customer reminders (proposal idea)."
+        },
+        "client_payback": "Fewer repeat phone questions and more visitors reaching booking while the office is closed.",
+        "demand_now": "223 reviews and many service-area pages show steady enquiry volume.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already have online booking; the assistant catches after-hours questions."
+        },
+        "premium": [
+          "Their wording and service list in the assistant",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet",
+          "Free '3 AI ideas' tool on our home page"
+        ]
+      },
+      "draft": {
+        "subject": "Answering customer questions on Sundays",
+        "gmail_draft_id": "r-5027886715088718802",
+        "body": "Hi Atlanta Maids team,\n\nYour site says you're open Monday to Saturday and closed on Sundays, and a lot of it points people to call (404) 905-5141, so questions that come in on a Sunday wait until Monday.\n\nWe're NEXUS by DIL, a small software team. We build AI assistants that sit on your website and answer common customer questions (services, areas you cover, what a deep clean includes) at any hour, in your own words, then send people to your existing booking page. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-18T08:15+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a28705c82318a83"
+    },
+    "ChIJl--DgC8F9YgRbbABhWtpkdU": {
+      "id": "ChIJl--DgC8F9YgRbbABhWtpkdU",
+      "name": "TJ’s Affordable Cleaning Service",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "715 Peachtree St NE Ste 100, Atlanta, GA 30308",
+      "phone": "(470) 656-0728",
+      "phone_intl": "+1 470-656-0728",
+      "website": "http://www.tjaffordablecleaning.com/",
+      "maps_url": "https://maps.google.com/?cid=15389197312215593069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 176,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@tjaffordablecleaning.com"
+        ]
+      },
+      "emails": [
+        "info@tjaffordablecleaning.com"
+      ],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 176 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cleaning service in Atlanta, GA",
+      "status": "drafted",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "First email drafted in Gmail"
+        }
+      ],
+      "insight": "Wix site with online booking, but header says 'Text or Call for a Free Estimate! (470) 656-0728'; 176 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "An AI assistant on the website that answers common cleaning questions and collects estimate requests with details for the team.",
+        "what_is_needed": "Estimates are handled by text or call one at a time.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Focused AI build; owner-run business with 5.0 rating, follow-on possible."
+        },
+        "client_payback": "Less time on repeat texts and calls, and estimate requests arrive with the details already filled in.",
+        "demand_now": "176 five-star reviews and recurring-service discounts suggest steady new enquiries.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Booking already works; the assistant saves staff time."
+        },
+        "premium": [
+          "Their wording and discounts in the assistant",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet",
+          "Free '3 AI ideas' tool on our home page"
+        ]
+      },
+      "draft": {
+        "subject": "Faster answers for TJ's estimate requests",
+        "gmail_draft_id": "r-1022680139702464313",
+        "body": "Hi TJ's Affordable Cleaning team,\n\nYour site already lets people book online, but the top of every page asks them to text or call (470) 656-0728 for a free estimate, which means someone on your team answering each one by hand.\n\nWe're NEXUS by DIL, a small software team. We build AI assistants for websites that answer the usual questions (what's included in a deep clean, move-out cleaning, your recurring discounts) day and night, in your own words, and pass serious leads to you with their details. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe work remotely over email, phone or Google Meet, at a time that suits you.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "created": "2026-12-18T08:15+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a28705ca059a45c"
+    },
+    "ChIJ77zdmu4D9YgRsZkREJZi_T8": {
+      "id": "ChIJ77zdmu4D9YgRsZkREJZi_T8",
+      "name": "Best Of Atlanta Gift shop",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Store",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Atlanta, GA",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "109 Luckie St NW, Atlanta, GA 30303",
+      "phone": "(404) 838-6062",
+      "phone_intl": "+1 404-838-6062",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=4610949990151461297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 528,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "No website",
+        "Busy: 528 Google reviews, 4.9★"
+      ],
+      "found_by": "gift shop in Atlanta, GA",
+      "status": "no_email",
+      "added_on": "2026-12-18",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-18T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-18T08:11+05:30",
+          "event": "No published email; opener saved for owner"
+        }
+      ],
+      "insight": "Downtown Atlanta gift shop on Luckie St with 528 Google reviews (4.9) and no website on the Google listing.",
+      "brief": {
+        "what_we_build": "An online catalogue and shop with cart, orders and stock alerts.",
+        "what_is_needed": "No website on a busy, highly rated listing.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue/shop build; phone-only lead so harder to start."
+        },
+        "client_payback": "Tourists can find and order gifts online after they leave, and the shop tracks stock.",
+        "demand_now": "528 reviews and holiday gift season.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Visitors search online before and after trips; no site means no online sales."
+        },
+        "premium": [
+          "Retail store demo to try first",
+          "Their name and branding in weeks",
+          "Code and data ownership once paid",
+          "Remote team on US hours over Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Call script: Hi, this is Team NEXUS by DIL, a small software team. I saw Best Of Atlanta Gift Shop has 528 Google reviews but no website, so visitors can't browse your gifts online before or after their trip. We build online catalogues with a cart and orders, and you can try one at nexusbydil.com/demos/retail-store. Could we set up a 15-minute Google Meet this week at a time that suits you?",
+        "created": "2026-12-18T08:15+05:30"
       }
     }
   },
@@ -14792,7 +15549,17 @@
     "landscaping company in Atlanta, GA": "2026-12-17",
     "med spa in Atlanta, GA": "2026-12-17",
     "day spa in Atlanta, GA": "2026-12-17",
-    "martial arts school in Atlanta, GA": "2026-12-17"
+    "martial arts school in Atlanta, GA": "2026-12-17",
+    "handloom store in Noida": "2026-12-18",
+    "builders and developers in Noida": "2026-12-18",
+    "tuition centre in Noida": "2026-12-18",
+    "car service centre in Noida": "2026-12-18",
+    "physiotherapy clinic in Noida": "2026-12-18",
+    "gift shop in Atlanta, GA": "2026-12-18",
+    "dance studio in Atlanta, GA": "2026-12-18",
+    "cleaning service in Atlanta, GA": "2026-12-18",
+    "event planner in Atlanta, GA": "2026-12-18",
+    "dental office in Charlotte, NC": "2026-12-18"
   },
   "runs": [
     {
@@ -14848,6 +15615,9 @@
     },
     {
       "at": "2026-12-17T08:06+05:30"
+    },
+    {
+      "at": "2026-12-18T08:06+05:30"
     }
   ]
 }
