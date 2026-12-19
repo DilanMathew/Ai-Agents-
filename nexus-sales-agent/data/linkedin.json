@@ -173,6 +173,27 @@
         "callout": "Who really checks 'approve all'?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-19",
+      "status": "draft",
+      "topic": "Discussion: BigCommerce Companion lets store owners ask their own store questions in plain language. Is an assistant for the owner more useful than a chatbot for shoppers?",
+      "source_title": "BigCommerce: Companion product page (launched in Commerce press release, 16 Dec 2026)",
+      "source_url": "https://www.bigcommerce.com/product/companion/",
+      "text": "Most small businesses add AI for their customers first. Maybe the better first step is an AI assistant for the owner.\n\nOn 16 December, Commerce (the company behind BigCommerce) launched Companion, an assistant built into the store's control panel. Owners can ask things like \"How is my store performing this month?\" and get a chart, browse their catalogue in chat, jump to a settings page, or ask it to mark an order as fulfilled. It shows what will change and does nothing without the owner's approval, and it only sees what that user's account is allowed to see.\n\nThe upside: no more digging through menus and reports just to answer a simple question about your own business.\n\nThe catch: an answer in a chat window feels certain. If the chart is built on the wrong date range or a filter you didn't notice, who spots it? Plain-language answers still need someone who knows the numbers.\n\nOur view: an owner-facing assistant is often a safer start than a customer-facing bot, because mistakes stay inside the business.\n\nThat's the kind of thing we build here at NEXUS by DIL: simple admin dashboards and AI assistants for small businesses in India and the USA, so owners get answers without hunting for them. https://nexusbydil.com/services/saas-custom-software/\n\nWould you start with AI for your customers, or AI for yourself? Tell us in the comments.\n\n#AI #AgenticAI #SmallBusiness #Ecommerce #NEXUSbyDIL",
+      "first_comment": "Source: BigCommerce Companion (launched 16 Dec 2026) https://www.bigcommerce.com/product/companion/",
+      "image_idea": "Clean card: a store owner typing 'How is my store doing this month?' into a chat box inside a dashboard, with a chart answer and an 'approve' button, under the question 'AI for your customers, or for you?'",
+      "image": {
+        "headline": "AI for your customers, or AI for you?",
+        "points": [
+          "Ask your store in plain words",
+          "Get a chart back",
+          "Approve before anything changes",
+          "Sees only what you can"
+        ],
+        "callout": "Who checks the chart's filters?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
