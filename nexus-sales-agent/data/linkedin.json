@@ -194,6 +194,27 @@
         "callout": "Who checks the chart's filters?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "status": "draft",
+      "topic": "Discussion: Google's new Gemini Business plugin compares your prices and reviews with competitors. Would you trust an AI to size up your competition?",
+      "source_title": "Google Workspace Updates: Get more out of the Gemini app with new plugins (10 Dec 2026)",
+      "source_url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "text": "Would you let an AI tell you how your business stacks up against the shop down the road?\n\nOn 10 December, Google added plugins to the Gemini app, including one called Business. Google describes it as a toolkit for small business owners: it can compare your prices and reviews against competitors, review last month's results, help you prepare for customer meetings and create marketing posts. You add it yourself, connect the apps it suggests, and call it in a chat with an @ mention.\n\nThe upside: questions that used to take an evening of scrolling through competitors' listings now take one message.\n\nThe catch: a comparison is only as good as the data behind it. Is that competitor's price current? Are their reviews like-for-like? And once an AI has drafted your marketing post, someone still has to check it sounds like you and says nothing untrue.\n\nOur view: use these tools to spot questions worth asking, not to make the decision for you. The owner still knows things no listing shows.\n\nThat's the kind of thing we build here at NEXUS by DIL: simple dashboards and AI assistants for small businesses in India and the USA, built around your own data. https://nexusbydil.com/services/saas-custom-software/\n\nWhat would you ask an AI about your competitors first? Tell us in the comments.\n\n#AI #SmallBusiness #SmallBusinessIndia #Gemini #NEXUSbyDIL",
+      "first_comment": "Source: Google Workspace Updates, 'Get more out of the Gemini app with new plugins' (10 Dec 2026) https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "image_idea": "Clean card: a shop owner's chat asking '@Business how do my prices compare?' with a side-by-side comparison card and a question mark over the data, under 'Would you trust AI to size up your competition?'",
+      "image": {
+        "headline": "Would you trust AI to size up your competition?",
+        "points": [
+          "Add the Business plugin",
+          "Compare prices and reviews",
+          "Review last month's results",
+          "Draft marketing posts"
+        ],
+        "callout": "Is the competitor data current?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }

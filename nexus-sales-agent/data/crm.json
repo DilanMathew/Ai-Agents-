@@ -14239,6 +14239,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "629 Google reviews at 5.0; offers yoga, Zumba, Pilates, rehab, calisthenics, strength; site's main call to action is 'Talk to Us' plus a WhatsApp chat button.",
@@ -14247,8 +14251,9 @@
         "subject": "Class booking for EYA Lifestyle",
         "body": "Hello EYA Lifestyle team,\n\nYour website offers yoga, Zumba, Pilates, rehabilitation, calisthenics and strength training, and the main way to get started is the 'Talk to Us' button or WhatsApp chat.\n\nWe build class booking for fitness studios: members pick a class and slot online, check in with their phone number, and get renewal reminders automatically. You can try it like a member would here: https://nexusbydil.com/demos/gym/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r-8340263106816033291",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r-7652832180844181596"
       },
       "brief": {
         "what_we_build": "Class booking with slots per class type, phone-number check-in and membership renewal reminders.",
@@ -14270,7 +14275,8 @@
           "Free '3 AI ideas for your website' tool"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJz4FsXB3lDDkRpjtv2ZbosfQ": {
       "id": "ChIJz4FsXB3lDDkRpjtv2ZbosfQ",
@@ -14331,6 +14337,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "439 Google reviews (4.9); two locations (Noida, Mayur Vihar); many treatments with dedicated FAQ pages; 'Book Appointment' buttons link to the contact page.",
@@ -14339,8 +14349,9 @@
         "subject": "Answering treatment questions for Ojas",
         "body": "Hello Ojas Skin Care team,\n\nYour website covers a long list of treatments, from BioRePeel and QR678 to laser hair reduction and medifacials, with separate FAQ pages for several of them, across your Noida and Mayur Vihar clinics.\n\nWe build AI assistants for clinics that answer patients' treatment questions on your site at any hour, in your own words, and pass the patient to your team for an appointment. You can see the kind of clinic tools we build here: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r-5801160110337410084",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r527965506398071635"
       },
       "brief": {
         "what_we_build": "An AI assistant on the website trained on their treatments and FAQs, which hands enquiries to the front desk; optional online token booking.",
@@ -14362,7 +14373,8 @@
           "Remote team over phone, WhatsApp and Google Meet"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJZcIcGjfvDDkRmeCuVdVa7QY": {
       "id": "ChIJZcIcGjfvDDkRmeCuVdVa7QY",
@@ -14422,6 +14434,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "226 Google reviews (4.9); homepage 'What's New!' and 'Explore Popular Destinations' sections show 'Lorem ipsum' placeholder text.",
@@ -14430,8 +14446,9 @@
         "subject": "Placeholder text on iYaatra's homepage",
         "body": "Hello iYaatra Holidays team,\n\nWhile looking at your website, I noticed the 'What's New!' and 'Explore Popular Destinations' sections on the homepage still show placeholder 'Lorem ipsum' text.\n\nWe build fast, mobile-friendly websites for travel businesses that you can edit yourself, with an enquiry inbox so every package request is tracked. You can try one like a customer would here: https://nexusbydil.com/demos/business-website/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r-6016196247753664080",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r6037456111007294739"
       },
       "brief": {
         "what_we_build": "A refreshed travel website with editable packages and an enquiry inbox/tracker.",
@@ -14453,7 +14470,8 @@
           "Free '3 AI ideas for your website' tool"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJz2KmvO3lDDkRAke6tla8750": {
       "id": "ChIJz2KmvO3lDDkRAke6tla8750",
@@ -14603,6 +14621,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "In Buckhead since 2008, 663 Google reviews (4.8); reservations page: 'To make a reservation, please call 404-816-4511.'",
@@ -14611,8 +14633,9 @@
         "subject": "Online booking for Buckhead Grand Spa",
         "body": "Hi Buckhead Grand Spa team,\n\nYour reservations page says that to make a reservation, guests need to call 404-816-4511, so anyone browsing your spa menu late at night has to wait until you're open.\n\nWe build online booking for spas: guests pick the treatment, therapist and time slot themselves, and your team sees everything on one staff calendar. Your card-on-file and cancellation policy can stay just as it is. You can try it like a guest would here: https://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r-2757518735409414830",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r-1125448579799359085"
       },
       "brief": {
         "what_we_build": "Online booking by treatment, therapist and slot, with a staff calendar and their card/cancellation policy built in.",
@@ -14634,7 +14657,8 @@
           "Remote team on US hours over Google Meet"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJOzdU1MYF9YgRTYL2kMgGATE": {
       "id": "ChIJOzdU1MYF9YgRTYL2kMgGATE",
@@ -14695,6 +14719,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "122 Google reviews (4.9); site process starts with 'Fill Out a Form / Call'; serves Grant Park, EAV, Reynoldstown, Virginia Highlands, Decatur.",
@@ -14703,8 +14731,9 @@
         "subject": "Estimate requests at Serene Green",
         "body": "Hi Serene Green team,\n\nI saw on your website that every project starts with homeowners in Grant Park, EAV, Reynoldstown and nearby filling out a form or calling to request an estimate.\n\nWe build simple estimate trackers: each request gets a status (new, visited, quoted, won), so nothing slips through, plus an optional AI assistant that answers common questions at any hour. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r-2671446889585836121",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r5432754181137793465"
       },
       "brief": {
         "what_we_build": "An estimate-request tracker with statuses and reminders, plus an optional AI assistant for common questions.",
@@ -14726,7 +14755,8 @@
           "Free '3 AI ideas for your website' tool"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJjcfS4gsH9YgRmj0kVn-rj8M": {
       "id": "ChIJjcfS4gsH9YgRmj0kVn-rj8M",
@@ -14786,6 +14816,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "81 Google reviews (4.9); 20+ years in business per site; footer 'Copyright © 2025'; 'Get Estimate' buttons open an external form; serves Norcross, Alpharetta, Peachtree Corners, Johns Creek, Sandy Springs.",
@@ -14794,8 +14828,9 @@
         "subject": "Your Atlanta Landscape Co. website",
         "body": "Hi Atlanta Landscape Co. team,\n\nI was looking at your website and noticed the footer still says Copyright © 2025, and the 'Get Estimate' buttons open a separate form.\n\nWe build fast, mobile-friendly websites for service businesses that you can edit yourself, with estimate requests going into one inbox with a status for each job, and an optional AI assistant that answers lawn care questions at any hour. You can try one here: https://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r-1070301709761119129",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r3631004643869074435"
       },
       "brief": {
         "what_we_build": "A refreshed website with editable service-area pages and a built-in estimate tracker; optional AI assistant.",
@@ -14817,7 +14852,8 @@
           "Remote team on US hours over Google Meet"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJRduc6SIE9YgR-jTJZuiVAL0": {
       "id": "ChIJRduc6SIE9YgR-jTJZuiVAL0",
@@ -14877,6 +14913,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "170 Google reviews (4.9); many programs by age and instrument; first lesson 50% off offer; enrollment and members area already online.",
@@ -14885,8 +14925,9 @@
         "subject": "Helping families pick a program at Highland",
         "body": "Hi Highland Music Studio team,\n\nYour website offers a lot, from early childhood music classes for ages 0 to 5 and preschool piano to youth and adult lessons in piano, guitar, bass, ukulele, violin, voice and drums.\n\nWe build AI assistants that answer parents' questions on your site at any hour, in your own words, help them pick the right program, and pass them to your team to enroll. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r2760614777223670104",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r248448579253841475"
       },
       "brief": {
         "what_we_build": "An AI assistant that helps families choose a program by age and instrument, answers schedule and policy questions, and hands off to enrollment.",
@@ -14908,7 +14949,8 @@
           "Free '3 AI ideas for your website' tool"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJx4gnikEE9YgRf86pSxdwOpk": {
       "id": "ChIJx4gnikEE9YgRf86pSxdwOpk",
@@ -14968,6 +15010,10 @@
         {
           "at": "2026-12-18T08:07+05:30",
           "event": "Owner sent first email 2026-12-17"
+        },
+        {
+          "at": "2026-12-21T08:07+05:30",
+          "event": "Follow-up 1 drafted in thread (owner to send)"
         }
       ],
       "insight": "321 Google reviews (4.9) on Monroe Dr NE; homepage title 'Home 2021'; site has Home, Gift Certificates, Contact, Policies pages; Acuity booking embedded; Square gift cards.",
@@ -14976,8 +15022,9 @@
         "subject": "A fuller website for Boutique Day Spa",
         "body": "Hi Boutique Day Spa team,\n\nYour 321 Google reviews are wonderful, but your homepage's browser tab still reads 'Home 2021', and the site is mostly a booking box, a phone number and an email address.\n\nWe build mobile-friendly spa websites that you can edit yourself, showing your treatments, your story and your reviews, and keeping your current booking and gift certificates. You can try one like a guest would here: https://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
         "gmail_draft_id": "r1602089848344920163",
-        "created": "2026-12-17T08:30+05:30",
-        "kind": "first"
+        "created": "2026-12-21T08:10+05:30",
+        "kind": "first",
+        "followup_draft_id": "r-4452483037334172826"
       },
       "brief": {
         "what_we_build": "A fuller, editable spa website with treatments, about and reviews, keeping their Acuity booking and Square gift cards.",
@@ -14999,7 +15046,8 @@
           "Remote team on US hours over Google Meet"
         ]
       },
-      "contacted_on": "2026-12-17"
+      "contacted_on": "2026-12-17",
+      "followup_draft_pending": true
     },
     "ChIJs5b8T6jrDDkR74Q0qd9y_28": {
       "id": "ChIJs5b8T6jrDDkR74Q0qd9y_28",
@@ -17289,6 +17337,832 @@
         "whatsapp": "Call script: Hi, is this Nick's Auto Repair? This is NEXUS by DIL, a small software team. I noticed you have 272 Google reviews but no website on your listing, so people can only call. We build simple, mobile-friendly sites where customers see your services and request a repair slot online — you can see a demo at nexusbydil.com/demos/business-website. Could I email you the link, or set up a 15-minute call at a time that suits you?",
         "created": "2026-12-20T08:25+05:30"
       }
+    },
+    "ChIJi7tAUf_kDDkRcTQMqzygBLo": {
+      "id": "ChIJi7tAUf_kDDkRcTQMqzygBLo",
+      "name": "International Courier Services",
+      "segment": "services",
+      "demo": "website",
+      "category": "Courier service",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Noida",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Bank of India, F 43, near Bank of india, Phase 2, Sector 9, Noida, Uttar Pradesh 201301",
+      "phone": "095998 96411",
+      "phone_intl": "+91 95998 96411",
+      "website": "http://www.internationalcouriersservice.com/",
+      "maps_url": "https://maps.google.com/?cid=13404014573389624433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 79,
+      "site_check": {
+        "kind": "site",
+        "https": false,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "csd@internationalcouriersservice.com"
+        ]
+      },
+      "emails": [
+        "csd@internationalcouriersservice.com"
+      ],
+      "email_source": "Business website internationalcouriersservice.com (header and contact)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: no HTTPS",
+        "Busy: 79 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "courier service in Noida",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Homepage welcome section describes 'International Couriers Service Consulting Engineers Private Limited', a Ghaziabad company designing highways and bridges: leftover template text. 79 Google reviews; enquiries via contact form and WhatsApp.",
+      "thread_id": "1a29679506626acc",
+      "draft": {
+        "subject": "A small fix for your courier website",
+        "body": "Hello International Couriers Service team,\n\nWhile looking at your website, I noticed the welcome section describes a Ghaziabad consulting company that designs highways and bridges, which looks like text left over from a template.\n\nWe build fast, mobile-friendly websites for service businesses that you can edit yourself, with an enquiry inbox so every shipment or pickup request is tracked. You can try one like a customer would here: https://nexusbydil.com/demos/business-website/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-909502285508855205",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "A clean, mobile-friendly courier website they can edit themselves, with a pickup/shipment enquiry inbox and status tracking for each request.",
+        "what_is_needed": "The homepage welcome text describes a highway and bridge design consultancy, not a courier service, which can confuse visitors and hurt trust.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A website rebuild plus enquiry tracker is a modest build; follow-on work likely if they want a quote or tracking tool."
+        },
+        "client_payback": "Visitors immediately see what they do and can send a pickup request that is tracked, so fewer enquiries are lost.",
+        "demand_now": "The wrong template text is live on the homepage right now; 79 Google reviews show steady customers finding them online.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A website that describes the wrong business undermines every customer who checks it."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit text themselves",
+          "They own the code and data once paid",
+          "Remote team working on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJAQAAQB4ZDTkR4ABj20JrRWs": {
+      "id": "ChIJAQAAQB4ZDTkR4ABj20JrRWs",
+      "name": "RADIANCE Dental Clinic Gurgaon",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "#C 410 AA, Sushant Lok 1 Rd, opposite Sanskriti Government School, Block C, Sushant Lok Phase I, Sector 43, Gurugram, Haryana 122009",
+      "phone": "099100 54385",
+      "phone_intl": "+91 99100 54385",
+      "website": "https://radiancedental.co/",
+      "maps_url": "https://maps.google.com/?cid=7729702270344036576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 543,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2025,
+        "emails": [
+          "torkdc@gmail.com"
+        ]
+      },
+      "emails": [
+        "torkdc@gmail.com"
+      ],
+      "email_source": "Business website radiancedental.co",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 543 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Gurugram",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "543 Google reviews; every 'Book an Appointment' / 'Schedule Appointment' button on the site opens a WhatsApp link (wa.link); footer says Copyright 2025.",
+      "thread_id": "1a296795208f67f8",
+      "draft": {
+        "subject": "Online appointments for Radiance Dental Care",
+        "body": "Hello Radiance Dental Care team,\n\nOn your website, every 'Book an Appointment' button opens a WhatsApp chat, so each booking still needs someone at the clinic to reply and fix a time.\n\nWe build online appointment booking for clinics: patients pick a treatment and a free slot themselves, and your reception sees the day on one simple dashboard, with a live queue screen if you want one. You can try it like a patient would here: https://nexusbydil.com/demos/clinic/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-2238938041464579150",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "Online appointment booking by treatment and slot, a reception dashboard and an optional live queue screen.",
+        "what_is_needed": "All bookings arrive as WhatsApp chats that staff must answer and schedule by hand.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Clear, well-scoped clinic build; busy clinic (543 reviews) likely to want reminders or an AI assistant later."
+        },
+        "client_payback": "Less staff time spent on WhatsApp back-and-forth and fewer missed booking requests outside 8 AM–2 PM opening hours.",
+        "demand_now": "Busy listing with 543 reviews and short opening hours (Mon–Sat 8 AM–2 PM), so after-hours requests likely wait.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Bookings are the core of the clinic; manual WhatsApp scheduling likely loses some patients."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team working on their hours over phone, WhatsApp and Google Meet",
+          "Appointment reminders on WhatsApp (proposal idea)"
+        ]
+      }
+    },
+    "ChIJD_CLxH4jDTkRUuk53wu-5cs": {
+      "id": "ChIJD_CLxH4jDTkRUuk53wu-5cs",
+      "name": "The IVY Restaurant",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Italian restaurant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "BAANI SQUARE SECTOR 50 D - 89 - 90 GROUND FLOOR BAANI SQUARE, Pocket C, Mayfield Garden, Sector 50, Gurugram, Haryana 122018",
+      "phone": "098714 49222",
+      "phone_intl": "+91 98714 49222",
+      "website": "http://theivygurugram.com/",
+      "maps_url": "https://maps.google.com/?cid=14692358317565143378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 306,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "theivygurugram@gmail.com"
+        ]
+      },
+      "emails": [
+        "theivygurugram@gmail.com"
+      ],
+      "email_source": "Business website theivygurugram.com (contact page)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 306 Google reviews, 4.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Gurugram",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "306 Google reviews; contact page says 'Contact us for the reservation' (phone/email only); site blog archive's latest post is August 2022; online ordering on a separate shop site.",
+      "thread_id": "1a2967953ce7b35c",
+      "draft": {
+        "subject": "Table reservations for The Ivy Gurugram",
+        "body": "Hello The Ivy team,\n\nYour contact page asks guests to get in touch for a reservation, so table and event bookings at Baani Square still come in by phone or email.\n\nWe build tools for restaurants like yours: QR menu ordering, a live kitchen board, and an AI waiter that answers guests' menu questions, plus simple online table and event booking. You can try it like a guest would here: https://nexusbydil.com/demos/restaurant/\n\nWe are an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-6619084061175696718",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "Online table and event booking, QR menu ordering with a live kitchen board, and an AI waiter for menu questions.",
+        "what_is_needed": "Reservations are by phone or email only; the site promotes events but has no way to book one online.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Restaurant suite can grow from booking to QR ordering and kitchen board; they already run an online ordering shop, so they are open to digital tools."
+        },
+        "client_payback": "Guests book tables and events themselves at any hour, and staff spend less time on the phone during service.",
+        "demand_now": "306 reviews and a pitch as 'the perfect location for any event'; blog not updated since August 2022.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already take orders online; reservations and in-house tools are an upgrade rather than a gap."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit text themselves",
+          "They own the code and data once paid",
+          "Remote team working on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJe2zYV8UZDTkRlHWYmO-wHcM": {
+      "id": "ChIJe2zYV8UZDTkRlHWYmO-wHcM",
+      "name": "Curl Fitness",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Gym",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "P, 13, Circular Rd, near The Cake Bake, New Colony, Sector 7, Gurugram, Haryana 122001",
+      "phone": "098734 40644",
+      "phone_intl": "+91 98734 40644",
+      "website": "https://www.instagram.com/curl_fitness/",
+      "maps_url": "https://maps.google.com/?cid=14059588154824357268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 829,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Only a social/directory page, no website",
+        "Busy: 829 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "gym in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "No published email found; opener/call script saved for owner"
+        }
+      ],
+      "insight": "829 Google reviews (4.8) but the listing's website is just an Instagram page; no website.",
+      "draft": {
+        "whatsapp": "Hi Curl Fitness team, your gym has 829 Google reviews, but your listing links only to Instagram, so members can't book a class or renew online. We build class booking with phone-number check-in and renewal reminders; you can try it like a member would: https://nexusbydil.com/demos/gym/ We're NEXUS by DIL, an AI and software team from Tamil Nadu. Could we do a quick 15-minute call this week?",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "whatsapp"
+      },
+      "brief": {
+        "what_we_build": "A gym website with class booking, phone-number check-in and membership renewal reminders.",
+        "what_is_needed": "No website: the Google listing points to Instagram only.",
+        "profit": {
+          "rating": "High",
+          "why": "Website plus gym system is a full build; very busy gym (829 reviews)."
+        },
+        "client_payback": "Members book and renew without calls or DMs, and fewer renewals slip.",
+        "demand_now": "829 reviews at 4.8 show a busy gym with no site of its own.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy gym without a website or booking relies on DMs and calls."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit text themselves",
+          "They own the code and data once paid",
+          "Remote team working on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJJ_nsMoMZDTkRb8O1GNkldSc": {
+      "id": "ChIJJ_nsMoMZDTkRb8O1GNkldSc",
+      "name": "Feminaz Beauty Zone",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Sco 15, Ist floor, Sector 23A HUDA Market Palam Vihar Road, Cartarpuri Alias Daulatpur Nas, Sector 23A, Gurugram, Haryana 122017",
+      "phone": "099905 12338",
+      "phone_intl": "+91 99905 12338",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=2843220354107032431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 685,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 685 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "No published email found; opener/call script saved for owner"
+        }
+      ],
+      "insight": "685 Google reviews (4.7) and no website on the Google listing; bookings likely by phone/WhatsApp.",
+      "draft": {
+        "whatsapp": "Hi Feminaz Beauty Zone team, your salon has 685 Google reviews but no website, so clients can only book by calling or messaging. We build online booking by service, stylist and time slot with a staff calendar; you can try it like a client would: https://nexusbydil.com/demos/salon-booking/ We're NEXUS by DIL, an AI and software team from Tamil Nadu. Could we do a quick 15-minute call this week?",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "whatsapp"
+      },
+      "brief": {
+        "what_we_build": "A salon website with online booking by service, stylist and slot, plus a staff calendar.",
+        "what_is_needed": "No website; bookings likely by phone or WhatsApp.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Salon website plus booking is a clear build; busy salon (685 reviews)."
+        },
+        "client_payback": "Clients book themselves any time, and staff spend less time on calls during appointments.",
+        "demand_now": "685 reviews at 4.7 show strong demand with no online presence beyond Google.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Bookings are the business; no website means no self-service booking."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit text themselves",
+          "They own the code and data once paid",
+          "Remote team working on their hours over phone, WhatsApp and Google Meet"
+        ]
+      }
+    },
+    "ChIJ6Tzrk-ObVogRHcJfeHtA6sQ": {
+      "id": "ChIJ6Tzrk-ObVogRHcJfeHtA6sQ",
+      "name": "A Diamond Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "9635 Southern Pine Blvd #157, Charlotte, NC 28273",
+      "phone": "(704) 737-0713",
+      "phone_intl": "+1 704-737-0713",
+      "website": "http://www.adiamonddrivingschool.com/",
+      "maps_url": "https://maps.google.com/?cid=14189224475028865565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.4,
+      "reviews": 63,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": false,
+        "copyright_year": null,
+        "emails": [
+          "diamondelana@yahoo.com"
+        ]
+      },
+      "emails": [
+        "diamondelana@yahoo.com"
+      ],
+      "email_source": "Business website adiamonddrivingschool.com",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: not mobile-friendly",
+        "Busy: 63 Google reviews, 4.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Teen course sign-up is by emailing 12 items of student info (name, address, height, eye colour...) to a Yahoo address; site has no mobile viewport (not mobile-friendly); 63 Google reviews.",
+      "thread_id": "1a2967955846a38b",
+      "draft": {
+        "subject": "Online sign-up for A Diamond Driving School",
+        "body": "Hi A Diamond Driving School team,\n\nI saw on your website that families sign up for the teen driver course by emailing 12 pieces of student information, and the site isn't set up for phones, where most parents will read it.\n\nWe build simple online enrollment and booking for schools: students fill in one form, pick a class date or a behind-the-wheel slot, and you see everything in one place. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8880341562799028759",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "A mobile-friendly website with online enrollment form, class-date and lesson-slot booking and a simple admin view.",
+        "what_is_needed": "Sign-up means emailing 12 personal details by hand; the site is not mobile-friendly.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Small school, but website plus enrollment and booking is a full package; possible follow-on for reminders and payments."
+        },
+        "client_payback": "Less time copying details from emails, fewer incomplete sign-ups, and parents can enroll from their phone.",
+        "demand_now": "Course dates listed for February to November; families planning next year's course are likely looking now.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Enrollment is how the school earns; the current process is manual and not phone-friendly."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Spanish and Portuguese versions of the form, since instructors teach in both (proposal idea)"
+        ]
+      }
+    },
+    "ChIJg6nH0wIhVIgRWZXQlmdDPO8": {
+      "id": "ChIJg6nH0wIhVIgRWZXQlmdDPO8",
+      "name": "Expert Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3127 Eastway Dr #201, Charlotte, NC 28205",
+      "phone": "(704) 369-1333",
+      "phone_intl": "+1 704-369-1333",
+      "website": "http://expertdrivingschoolclt.com/",
+      "maps_url": "https://maps.google.com/?cid=17238727585858360665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 339,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "logo@3x.svg",
+          "info@expertdrivingschoolclt.com"
+        ]
+      },
+      "emails": [
+        "info@expertdrivingschoolclt.com"
+      ],
+      "email_source": "Business website expertdrivingschoolclt.com",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 339 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "339 Google reviews; site lists lesson packages and '7 days a week' but booking is only via a contact form or phone; footer reads '2018 © Expert Driving School Inc.'",
+      "thread_id": "1a2967957322e684",
+      "draft": {
+        "subject": "Lesson booking for Expert Driving School",
+        "body": "Hi Expert Driving School team,\n\nYour website lists clear lesson packages and says you teach 7 days a week, but students can only send a message or call to book, and the footer still reads 2018.\n\nWe build online booking for driving schools: students choose a package and pick an open lesson or road-test slot, and your instructors see their schedule on one calendar. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-1602220028005362163",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "Online lesson and road-test booking by package, with an instructor calendar and an admin view.",
+        "what_is_needed": "Packages are published but booking needs a message or call; footer dated 2018.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Busy school (339 reviews) with several instructors; booking system could grow to reminders and payments."
+        },
+        "client_payback": "Students book open slots themselves day or night, and instructors spend less time arranging lessons by phone.",
+        "demand_now": "Busy listing, teaching 7 days a week including evenings, so scheduling load is likely high.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Lesson scheduling is their daily operation and is currently manual."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Automatic lesson reminders by text (proposal idea)"
+        ]
+      }
+    },
+    "ChIJuVXBvjQgVIgR_IksfTSSUGM": {
+      "id": "ChIJuVXBvjQgVIgR_IksfTSSUGM",
+      "name": "K & D's Discount Store",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Furniture store",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4420 E Independence Blvd, Charlotte, NC 28205",
+      "phone": "(704) 910-4171",
+      "phone_intl": "+1 704-910-4171",
+      "website": "http://charlotte.furniture/",
+      "maps_url": "https://maps.google.com/?cid=7156380562027743740&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 505,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2020,
+        "emails": [
+          "kanddsdiscountstore@gmail.com",
+          "%20kanddsdiscountstore@gmail.com"
+        ]
+      },
+      "emails": [
+        "kanddsdiscountstore@gmail.com"
+      ],
+      "email_source": "Business website charlotte.furniture",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2020",
+        "Busy: 505 Google reviews, 4.9★"
+      ],
+      "found_by": "furniture store in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "505 Google reviews; website footer reads '© Copyright 2020'; large category menu of furniture but 'How to order' page is nearly empty.",
+      "thread_id": "1a29679593c09b6b",
+      "draft": {
+        "subject": "Your K & D's website and online orders",
+        "body": "Hi K & D's Discount Store team,\n\nYour 505 Google reviews are great, but the footer of your website still says Copyright 2020.\n\nWe build online stores for furniture shops: a catalog customers can browse on their phone, a cart and order requests, plus stock tracking with low-stock alerts for your team. You can try it like a shopper would here: https://nexusbydil.com/demos/retail-store/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-8046131251626885984",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "A refreshed online catalog with cart and order requests, plus stock tracking and low-stock alerts.",
+        "what_is_needed": "Website looks dated (copyright 2020) and ordering steps are unclear online.",
+        "profit": {
+          "rating": "High",
+          "why": "Retail catalog plus stock system is a bigger build with ongoing updates; busy store with 505 reviews."
+        },
+        "client_payback": "Shoppers can see what is in stock and request orders online, so fewer enquiries are lost to phone tag.",
+        "demand_now": "Busy store with 505 reviews and a dated site; no-credit purchase options already promoted online.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Customers likely check the site before visiting; an up-to-date catalog brings them in."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit text themselves",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      }
+    },
+    "ChIJtaInpusvVIgRmvgnWyk1Ocg": {
+      "id": "ChIJtaInpusvVIgRmvgnWyk1Ocg",
+      "name": "Winn's Plumbing",
+      "segment": "services",
+      "demo": "website",
+      "category": "Plumber",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3540 Toringdon Way, Charlotte, NC 28277",
+      "phone": "(980) 217-1113",
+      "phone_intl": "+1 980-217-1113",
+      "website": "https://www.winnsplumbing.com/",
+      "maps_url": "https://maps.google.com/?cid=14427621332997372058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 431,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "team@winnsplumbing.info"
+        ]
+      },
+      "emails": [
+        "team@winnsplumbing.info"
+      ],
+      "email_source": "Business website winnsplumbing.com",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 431 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "plumber in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "431 Google reviews (5.0); site has many water-issue pages (bad tasting, cloudy, hard water, iron stains, sulfur odor, well water) and a 'Schedule Now' button; emergency plumbing promoted.",
+      "thread_id": "1a296795a202acb0",
+      "draft": {
+        "subject": "Answering water questions for Winn's Plumbing",
+        "body": "Hi Winn's Plumbing team,\n\nYour website covers a long list of water problems, from bad-tasting and cloudy water to hard water, iron stains and well water filtration.\n\nWe build AI assistants that answer homeowners' questions on your site at any hour, in your own words, and pass them to your team to schedule a visit, so late-night visitors don't leave without booking. You can see the kind of tools we build here: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-6413993256443711667",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "first"
+      },
+      "brief": {
+        "what_we_build": "An AI assistant on their website that answers water and plumbing questions in their words and hands leads to the team to schedule.",
+        "what_is_needed": "Lots of educational content but visitors with questions still need to call or fill a form.",
+        "profit": {
+          "rating": "Medium",
+          "why": "AI assistant is a focused build; could extend to an estimate/job tracker. They already invest in their site."
+        },
+        "client_payback": "More website visitors turn into booked visits, especially after hours, without extra staff time.",
+        "demand_now": "Busy (431 reviews, 5.0) and promoting emergency service, so after-hours questions are likely common.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already have scheduling; the assistant adds conversions rather than fixing a gap."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool on our home page as a conversation starter"
+        ]
+      }
+    },
+    "ChIJZQZmHj8PVIgRqh4sOylZ0c4": {
+      "id": "ChIJZQZmHj8PVIgRqh4sOylZ0c4",
+      "name": "Furniture Market Warehouse",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Furniture store",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "8101 University City Blvd, Charlotte, NC 28213",
+      "phone": "(980) 207-2584",
+      "phone_intl": "+1 980-207-2584",
+      "website": "https://www.facebook.com/profile.php?id=61566181795068",
+      "maps_url": "https://maps.google.com/?cid=14902790675566960298&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 69,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.facebook.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Only a social/directory page, no website",
+        "Busy: 69 Google reviews, 4.9★"
+      ],
+      "found_by": "furniture store in Charlotte, NC",
+      "status": "no_email",
+      "added_on": "2026-12-21",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-21T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-21T08:12+05:30",
+          "event": "No published email found; opener/call script saved for owner"
+        }
+      ],
+      "insight": "69 Google reviews (4.9); Google listing links to a Facebook page only, no website.",
+      "draft": {
+        "whatsapp": "CALL SCRIPT (phone-only US lead, call 7–11 PM IST): 'Hi, this is Team NEXUS by DIL, a small software team. I noticed Furniture Market Warehouse has great Google reviews but your listing only links to Facebook. We build online furniture catalogs with stock tracking; you can try one at nexusbydil.com/demos/retail-store. Would a 15-minute call later this week work? If not, no problem at all.'",
+        "created": "2026-12-21T08:15+05:30",
+        "kind": "whatsapp"
+      },
+      "brief": {
+        "what_we_build": "A furniture store website with an online catalog, cart and order requests, plus stock tracking.",
+        "what_is_needed": "No website; the listing points to a Facebook page.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalog plus stock system is a decent build, but phone-only lead lowers the chance of reaching them."
+        },
+        "client_payback": "Shoppers can browse stock online before visiting, so fewer customers are lost.",
+        "demand_now": "Newer Facebook page and 69 reviews at 4.9 suggest a growing store.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Furniture buyers usually browse online first."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit text themselves",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      }
     }
   },
   "searched": {
@@ -17504,7 +18378,17 @@
     "auto repair shop in Charlotte, NC": "2026-12-20",
     "chiropractor in Charlotte, NC": "2026-12-20",
     "nail salon in Charlotte, NC": "2026-12-20",
-    "cafe in Charlotte, NC": "2026-12-20"
+    "cafe in Charlotte, NC": "2026-12-20",
+    "courier service in Noida": "2026-12-21",
+    "dental clinic in Gurugram": "2026-12-21",
+    "beauty salon in Gurugram": "2026-12-21",
+    "restaurant in Gurugram": "2026-12-21",
+    "gym in Gurugram": "2026-12-21",
+    "yoga studio in Charlotte, NC": "2026-12-21",
+    "furniture store in Charlotte, NC": "2026-12-21",
+    "home builder in Charlotte, NC": "2026-12-21",
+    "driving school in Charlotte, NC": "2026-12-21",
+    "plumber in Charlotte, NC": "2026-12-21"
   },
   "runs": [
     {
@@ -17569,6 +18453,9 @@
     },
     {
       "at": "2026-12-20T08:06+05:30"
+    },
+    {
+      "at": "2026-12-21T08:06+05:30"
     }
   ]
 }
