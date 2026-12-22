@@ -18163,6 +18163,839 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
       }
+    },
+    "ChIJl5jo-QwjDTkRFcfo5Tu3O8c": {
+      "id": "ChIJl5jo-QwjDTkRFcfo5Tu3O8c",
+      "name": "The Trip Organiser - Travel Agency in Gurgaon",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "2nd Floor, Vipul Trade Centre, Unit No - 233, Sector 48, Gurugram, Haryana 122018",
+      "phone": "093117 89315",
+      "phone_intl": "+91 93117 89315",
+      "website": "http://www.thetriporganiser.in/",
+      "maps_url": "https://maps.google.com/?cid=14356269705061779221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 729,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "thetriporganiser.in@gmail.com"
+        ]
+      },
+      "emails": [
+        "thetriporganiser.in@gmail.com"
+      ],
+      "email_source": "Business website thetriporganiser.in/contact",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 729 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Gurugram",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "729 Google reviews (5.0); site covers Manali, Jaipur, Nainital, Tirthan Valley and Char Dham trips, with enquiries going through a contact form, phone, WhatsApp and a Gmail address.",
+      "brief": {
+        "what_we_build": "A trip enquiry tracker with follow-up reminders, and an AI assistant on the website that answers common trip questions.",
+        "what_is_needed": "Enquiries arrive by form, phone and WhatsApp, so they are likely tracked by hand.",
+        "profit": {
+          "rating": "High",
+          "why": "Enquiry tracker plus AI assistant is a good-sized build, with likely follow-on work such as bookings and trip pages."
+        },
+        "client_payback": "Fewer enquiries forgotten, and quicker answers to travellers comparing agencies.",
+        "demand_now": "729 reviews at 5.0 suggest steady demand, and the site promotes several trips including Char Dham.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Travel sales depend on answering and following up quickly."
+        },
+        "premium": [
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet",
+          "They own the code and data once paid",
+          "Free '3 AI ideas for your website' tool as a conversation starter",
+          "Ready-made Char Dham question-and-answer set for the assistant (proposal idea)"
+        ]
+      },
+      "thread_id": "1a29b9f7ae521bad",
+      "draft": {
+        "subject": "Trip enquiries at The Trip Organiser",
+        "body": "Hi The Trip Organiser team,\n\n729 Google reviews at 5 stars is a wonderful record. I noticed that enquiries for your Manali, Jaipur and Char Dham trips come in through a contact form, phone and WhatsApp.\n\nWe could build you one simple list of every enquiry, with follow-up reminders, plus an AI assistant that answers common trip questions at any hour. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r608892195626035524",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJv5KwWDMYDTkR_HJGtNhGtn8": {
+      "id": "ChIJv5KwWDMYDTkR_HJGtNhGtn8",
+      "name": "Pace Academy",
+      "segment": "education",
+      "demo": "website",
+      "category": "coaching centre",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "2nd Floor, 483/7, New Railway Rd, opposite krishna Bajaj Showroom, near Modern Diagnostic Centre, Jawahar Nagar, Sector 12, Gurugram, Haryana 122001",
+      "phone": "099538 47758",
+      "phone_intl": "+91 99538 47758",
+      "website": "http://paceiasjudiciary.com/",
+      "maps_url": "https://maps.google.com/?cid=9202620785129583356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 412,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "paceacademy.info@gmail.com"
+        ]
+      },
+      "emails": [
+        "paceacademy.info@gmail.com"
+      ],
+      "email_source": "Business website paceiasjudiciary.com",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 412 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "coaching centre in Gurugram",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Homepage banner still announces the UPSC Prelims 2024 notification as NEW (seen 22 Dec 2026); 412 Google reviews (4.5).",
+      "brief": {
+        "what_we_build": "An admin panel for notices and current affairs, an admission enquiry tracker, and an AI assistant for course questions.",
+        "what_is_needed": "The homepage banner still shows a 2024 exam notification as new, so updates are likely hard or easily missed.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Useful build with follow-on potential, but they already have a recent site and an app from another developer."
+        },
+        "client_payback": "Staff spend less time on updates and fewer admission enquiries slip through.",
+        "demand_now": "A busy institute (412 reviews) whose site carries an outdated notice today.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Aspirants rely on current exam information when choosing an institute."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Owner can edit website text themselves",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet",
+          "Reminder to staff when a notice passes its date (proposal idea)"
+        ]
+      },
+      "thread_id": "1a29b9f7c53eb923",
+      "draft": {
+        "subject": "The 2024 notice on PACE Academy's homepage",
+        "body": "Hi PACE Academy team,\n\nThe banner at the top of your website still announces the UPSC Prelims 2024 notification as new, which aspirants visiting today will notice first.\n\nWe could build you a simple admin panel where your staff update notices in a minute, with admission enquiries tracked in one list and an AI assistant that answers questions about UPSC, HCS and Judiciary courses. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r5522403797801645072",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ76Uz1DQZDTkRGPHtjzf4ay0": {
+      "id": "ChIJ76Uz1DQZDTkRGPHtjzf4ay0",
+      "name": "Global Zone Travel",
+      "segment": "services",
+      "demo": "website",
+      "category": "Travel agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "4/75, Shivaji Nagar, Sector 11, Gurugram, Haryana 122001",
+      "phone": "090172 71066",
+      "phone_intl": "+91 90172 71066",
+      "website": "https://globalzonetravel.com/",
+      "maps_url": "https://maps.google.com/?cid=3272982471736422680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 402,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2025,
+        "emails": [
+          "globalzonetravel@gmail.com"
+        ]
+      },
+      "emails": [
+        "globalzonetravel@gmail.com",
+        "info@globalzonetravel.com"
+      ],
+      "email_source": "Business website globalzonetravel.com",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 402 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Gurugram",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Site lists around 20 India and international tour categories, each leading to an 'Enquire Now' form; 402 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "An enquiry desk for tour requests with follow-up reminders, plus an AI assistant that helps visitors pick a tour.",
+        "what_is_needed": "Many tours all lead to general enquiry forms, so sorting and following up is likely manual.",
+        "profit": {
+          "rating": "High",
+          "why": "Several parts to build (enquiry desk, assistant, tour pages) and likely follow-on work."
+        },
+        "client_payback": "Staff save time sorting requests, and fewer enquiries go cold.",
+        "demand_now": "402 reviews at 4.8 and a wide tour range suggest a steady flow of enquiries.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Enquiries are the main way the website brings in business."
+        },
+        "premium": [
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet",
+          "They own the code and data once paid",
+          "Owner can edit website text themselves",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "thread_id": "1a29b9f7dd5ac76f",
+      "draft": {
+        "subject": "Tour enquiries at Global Zone Travel",
+        "body": "Hi Global Zone Travel team,\n\nYour website covers a wide range of tours, from Rajasthan and Kashmir to Dubai and Bali, and each one leads to an 'Enquire Now' form.\n\nWe could build you an enquiry desk that collects every request in one place with the tour, dates and next follow-up, and an AI assistant that helps visitors choose a tour before they enquire. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software team from Tamil Nadu, working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r6948855166473186484",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ4bHwOhQZDTkR1oWAAa3LQ1k": {
+      "id": "ChIJ4bHwOhQZDTkR1oWAAa3LQ1k",
+      "name": "Sequence The Fashion Boutique",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "H. No. 1130, Basement, Housing Board Colony, Wazirabad, Sector 52, Gurugram, Haryana 122003",
+      "phone": "097170 97850",
+      "phone_intl": "+91 97170 97850",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=6432208636730181078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 508,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 508 Google reviews, 4.9★"
+      ],
+      "found_by": "boutique in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "No published email found; WhatsApp opener saved for owner"
+        }
+      ],
+      "insight": "508 Google reviews (4.9) and no website on the Google listing.",
+      "brief": {
+        "what_we_build": "A boutique website with an online catalogue, orders and stock tracking.",
+        "what_is_needed": "No website on the Google listing, so new customers cannot browse designs before visiting.",
+        "profit": {
+          "rating": "High",
+          "why": "A full first website with catalogue and orders, and a very well-reviewed shop."
+        },
+        "client_payback": "New customers can see designs and enquire without a visit, and staff answer fewer repeat questions.",
+        "demand_now": "508 reviews at 4.9 is a very busy listing for a boutique in a residential colony.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Shoppers likely want to see designs before travelling to the shop."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit website text themselves",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Sequence team, this is NEXUS by DIL, an AI and software team. Your boutique has 508 Google reviews at 4.9 stars, but the Google listing has no website where customers can see your designs. We build online catalogues with orders and stock for boutiques, and you can try one here: https://nexusbydil.com/demos/retail-store/ Would a 15-minute call this week suit you?",
+        "created": "2026-12-22T08:10+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJe8GCNK0ZDTkRkSAPAik9WCY": {
+      "id": "ChIJe8GCNK0ZDTkRkSAPAik9WCY",
+      "name": "Poshak Boutique",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "SHOP NO 58 HUDA MARKET, Sector 40, Gurugram, Haryana 122003",
+      "phone": "082876 96834",
+      "phone_intl": "+91 82876 96834",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=2763025617729298577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 433,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 433 Google reviews, 4.9★"
+      ],
+      "found_by": "boutique in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "No published email found; WhatsApp opener saved for owner"
+        }
+      ],
+      "insight": "433 Google reviews (4.9) and no website on the Google listing; shop in HUDA Market, Sector 40.",
+      "brief": {
+        "what_we_build": "A boutique website with an online catalogue, cart, orders and low-stock alerts.",
+        "what_is_needed": "No website on the Google listing, so the collection is not visible to people searching online.",
+        "profit": {
+          "rating": "High",
+          "why": "A full first website plus stock and orders, with room for later additions."
+        },
+        "client_payback": "More people can see the collection before visiting, and orders are kept in one place.",
+        "demand_now": "433 reviews at 4.9 show a popular market shop.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Nearby shoppers searching online currently find reviews but no collection."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit website text themselves",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Poshak Boutique, this is NEXUS by DIL, an AI and software team. You have 433 Google reviews at 4.9 stars, but your Google listing has no website for customers to look through your collection. We build online catalogues with orders and low-stock alerts, and you can try one here: https://nexusbydil.com/demos/retail-store/ Would a 15-minute call this week suit you?",
+        "created": "2026-12-22T08:10+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJG5x53dahVogRBn1Yikf2IZw": {
+      "id": "ChIJG5x53dahVogRBn1Yikf2IZw",
+      "name": "The Batch House",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "901 Berryhill Rd, Charlotte, NC 28208",
+      "phone": "(704) 574-3627",
+      "phone_intl": "+1 704-574-3627",
+      "website": "https://thebatchmaker.com/",
+      "maps_url": "https://maps.google.com/?cid=11250544131272375558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 504,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2021,
+        "emails": []
+      },
+      "emails": [
+        "order@thebatchmaker.com"
+      ],
+      "email_source": "Business website thebatchmaker.com/order (address given for custom orders or inquiries)",
+      "score": 85,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2021",
+        "Busy: 504 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Whole cakes and dozens are ordered by typing the order into a website form, with replies promised within 24-48 hours; 504 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "A pre-order page with items, open pickup dates and notice rules, plus a daily order list for the bakery team.",
+        "what_is_needed": "Whole-cake and dozen orders are typed into a form and answered by email one at a time.",
+        "profit": {
+          "rating": "High",
+          "why": "A custom ordering tool with clear scope and likely follow-on work for bulk and event orders."
+        },
+        "client_payback": "Less time spent on email back-and-forth, and fewer orders missed after a busy baking day.",
+        "demand_now": "Christmas pre-orders are already closed, and the order page says they don't want to miss any orders after a busy day.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Pre-orders are a core part of the bakery and are handled by hand."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Closed dates such as holidays switched off by the owner in one tap (proposal idea)"
+        ]
+      },
+      "thread_id": "1a29b9f7f4e28835",
+      "draft": {
+        "subject": "Cake pre-orders at The Batch House",
+        "body": "Hi Cris and the Batch House team,\n\nYour order page asks customers to type out what they'd like in a form, and you reply to each one by email within 24 to 48 hours.\n\nWe could build a pre-order page where they pick the cake or dozen, choose an open pickup date and see your notice rules up front, while your team gets one daily list. Try our store demo like a customer would: https://nexusbydil.com/demos/retail-store/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r2128245297939956612",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJH_Um7HCfVogRX6sETA2AS_k": {
+      "id": "ChIJH_Um7HCfVogRX6sETA2AS_k",
+      "name": "Iron Butterfly Pilates",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Health",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "2108 South Blvd Ste 202, Charlotte, NC 28203",
+      "phone": "(704) 287-3930",
+      "phone_intl": "+1 704-287-3930",
+      "website": "http://ironbutterflypilates.com/",
+      "maps_url": "https://maps.google.com/?cid=17963592333295659871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 55,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@ironbutterflypilates.com"
+        ]
+      },
+      "emails": [
+        "info@ironbutterflypilates.com"
+      ],
+      "email_source": "Business website ironbutterflypilates.com/contact",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 55 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "pilates studio in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Group sessions book online through Mindbody, but private sessions and the required Newbie Package are arranged by email; 55 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "A first-visit booking page for newbie and private sessions, with instructor choice and reminders.",
+        "what_is_needed": "New clients must get in touch to arrange the private sessions required before group classes.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused build; they already use Mindbody for groups, so scope is smaller and must fit alongside it."
+        },
+        "client_payback": "Newcomers can book while they are keen, and staff spend less time arranging times by email.",
+        "demand_now": "The site actively promotes newbie sessions to first timers.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Group booking already works; this smooths the first step for new clients."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "thread_id": "1a29b9f81a5efdbf",
+      "draft": {
+        "subject": "Newbie sessions at Iron Butterfly Pilates",
+        "body": "Hi Iron Butterfly Pilates team,\n\nGroup sessions on your site book online, but new clients have to contact you to arrange the Newbie Package they need before joining a group class.\n\nWe could build a simple first-visit page where newcomers pick an instructor and an open time for those private sessions, with reminders sent for you. Our studio demo shows the idea, and you can try it like a client would: https://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r847596920783492212",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJTfOZt2IdVIgRTsgtPHWAryE": {
+      "id": "ChIJTfOZt2IdVIgRTsgtPHWAryE",
+      "name": "Charlotte Physical Therapy & Injury",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Medical clinic",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3210 Prosperity Church Rd STE 201, Charlotte, NC 28269",
+      "phone": "(980) 392-3758",
+      "phone_intl": "+1 980-392-3758",
+      "website": "https://www.charlottepti.com/",
+      "maps_url": "https://maps.google.com/?cid=2427299965185149006&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 195,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "staff@charlottepti.com"
+        ]
+      },
+      "emails": [
+        "staff@charlottepti.com"
+      ],
+      "email_source": "Business website charlottepti.com",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 195 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "physical therapy clinic in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Appointments are requested through a contact form with a preferred date, with no live time slots; privacy policy text on the contact page still contains '[insert contact information]'. 195 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online appointment booking with real open times and a front-desk dashboard.",
+        "what_is_needed": "Visits are requested by form with a preferred date, so staff must reply to confirm each one.",
+        "profit": {
+          "rating": "High",
+          "why": "A clear clinic booking build, with likely follow-on work such as reminders and intake forms."
+        },
+        "client_payback": "Less phone and email time at the front desk, and injured patients get a time straight away.",
+        "demand_now": "195 reviews at 5.0, and the site stresses getting care promptly after an injury.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Booking is the first step for every patient and is still manual."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Accident intake form filled in before the first visit (proposal idea)"
+        ]
+      },
+      "thread_id": "1a29b9f83527083f",
+      "draft": {
+        "subject": "Appointment requests at Charlotte PTI",
+        "body": "Hi Charlotte Physical Therapy and Injury team,\n\nPatients on your website request a visit by sending a form with a preferred date, then wait to hear back. I also noticed the privacy policy on that page still says \"[insert contact information]\", which is a quick fix.\n\nWe could build online booking that shows your real open times, with a simple dashboard for the front desk. You can try our clinic demo like a patient would: https://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-6840260029762356979",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ67ZYhy-gVogR1aqnkerQ3Z4": {
+      "id": "ChIJ67ZYhy-gVogR1aqnkerQ3Z4",
+      "name": "the CUT Barbershop",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Barber shop",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "121 W Trade St, Charlotte, NC 28202",
+      "phone": "(704) 405-0800",
+      "phone_intl": "+1 704-405-0800",
+      "website": "http://www.cutbarbershop.com/",
+      "maps_url": "https://maps.google.com/?cid=11447535533730278101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 510,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2017,
+        "emails": [
+          "theteam@cutbarbershop.com"
+        ]
+      },
+      "emails": [
+        "theteam@cutbarbershop.com"
+      ],
+      "email_source": "Business website cutbarbershop.com",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2017",
+        "Busy: 510 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "barber shop in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Haircuts book online through Booker, but the site asks clients to call for beard or neck trims; footer copyright is 2017. 510 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "A refreshed website with all services bookable by barber and time, plus a staff calendar.",
+        "what_is_needed": "Beard and neck trims are phone-only, and the site footer dates from 2017.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website plus booking is a decent build, but they already use Booker and may not want to switch."
+        },
+        "client_payback": "Fewer calls during busy hours, and clients can add a trim when they book.",
+        "demand_now": "510 reviews and a busy uptown spot; the site mentions a high volume of clients.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Haircut booking already works, so this improves an existing setup."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit website text themselves",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "thread_id": "1a29b9f84350a61c",
+      "draft": {
+        "subject": "Beard trim bookings at The CUT",
+        "body": "Hi CUT Barbershop team,\n\nYour site lets clients book haircuts online but asks them to call for a beard or neck trim, and the footer still says 2017.\n\nWe could build you a refreshed website where every service, including quick trims, books in one place by barber and time, with a staff calendar behind it. You can try our salon booking demo like a client would: https://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r7930917033559824187",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJRTn4DiidVogRYQtktkUXQ7o": {
+      "id": "ChIJRTn4DiidVogRYQtktkUXQ7o",
+      "name": "Renaissance Pâtisserie",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "6401 Carnegie Blvd #4a, Charlotte, NC 28211",
+      "phone": "(980) 819-8771",
+      "phone_intl": "+1 980-819-8771",
+      "website": "http://www.renaissancepatisserie.com/",
+      "maps_url": "https://maps.google.com/?cid=13421596902674402145&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 643,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "renaissancepatisserie@gmail.com"
+        ]
+      },
+      "emails": [
+        "renaissancepatisserie@gmail.com"
+      ],
+      "email_source": "Business website renaissancepatisserie.com",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 643 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-22",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-22T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-22T08:11+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Site has a gallery of custom cakes by occasion and a separate Cake Inquiry page for personalized cakes; 643 Google reviews (4.5).",
+      "brief": {
+        "what_we_build": "A custom cake inquiry tracker with dates, designs and status, plus an AI assistant answering common cake questions.",
+        "what_is_needed": "Personalized cakes start with an inquiry page, so details and follow-ups are likely handled by hand.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A useful custom tool, though they already have a restaurant website provider and online ordering."
+        },
+        "client_payback": "Fewer inquiries lost in the inbox, and less time answering the same questions.",
+        "demand_now": "643 reviews, plus wedding services and a large custom cake gallery.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Ordering works already; this organizes the custom side of the business."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter",
+          "Customers can attach a gallery photo to their inquiry (proposal idea)"
+        ]
+      },
+      "thread_id": "1a29b9f87ba471f8",
+      "draft": {
+        "subject": "Custom cake inquiries at Renaissance Pâtisserie",
+        "body": "Hi Renaissance Pâtisserie team,\n\nYour cake gallery, from weddings to children's birthdays, is lovely, and personalized cakes start with an inquiry page on your site.\n\nWe could build a cake inquiry tracker that keeps each request with its date, design and status in one place, plus an AI assistant that answers common questions about sizes and lead times using your own answers. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r9149138017512440136",
+        "created": "2026-12-22T08:11+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -18388,7 +19221,17 @@
     "furniture store in Charlotte, NC": "2026-12-21",
     "home builder in Charlotte, NC": "2026-12-21",
     "driving school in Charlotte, NC": "2026-12-21",
-    "plumber in Charlotte, NC": "2026-12-21"
+    "plumber in Charlotte, NC": "2026-12-21",
+    "boutique in Gurugram": "2026-12-22",
+    "real estate agent in Gurugram": "2026-12-22",
+    "coaching centre in Gurugram": "2026-12-22",
+    "travel agency in Gurugram": "2026-12-22",
+    "skin clinic in Gurugram": "2026-12-22",
+    "physical therapy clinic in Charlotte, NC": "2026-12-22",
+    "barber shop in Charlotte, NC": "2026-12-22",
+    "bakery in Charlotte, NC": "2026-12-22",
+    "pilates studio in Charlotte, NC": "2026-12-22",
+    "florist in Charlotte, NC": "2026-12-22"
   },
   "runs": [
     {
@@ -18456,6 +19299,9 @@
     },
     {
       "at": "2026-12-21T08:06+05:30"
+    },
+    {
+      "at": "2026-12-22T08:06+05:30"
     }
   ]
 }
