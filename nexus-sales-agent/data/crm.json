@@ -13378,9 +13378,9 @@
         "Busy: 454 Google reviews, 4.8★"
       ],
       "found_by": "real estate agent in Noida",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -13401,6 +13401,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -13434,7 +13438,8 @@
       },
       "thread_id": "1a27cbc77ca1b979",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJQ7Af76LlDDkRdv5LnTyMMLc": {
       "id": "ChIJQ7Af76LlDDkRdv5LnTyMMLc",
@@ -13479,9 +13484,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Noida",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -13502,6 +13507,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -13535,7 +13544,8 @@
       },
       "thread_id": "1a27cbc79c26e2c6",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJ3xBhC0PvDDkRz8laGIRlwU0": {
       "id": "ChIJ3xBhC0PvDDkRz8laGIRlwU0",
@@ -13580,9 +13590,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "gym in Noida",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -13603,6 +13613,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -13636,7 +13650,8 @@
       },
       "thread_id": "1a27cbc7a1af2cd2",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJI5Z-7f0F9YgRiCIc46bpLkI": {
       "id": "ChIJI5Z-7f0F9YgRiCIc46bpLkI",
@@ -13682,9 +13697,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -13705,6 +13720,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -13738,7 +13757,8 @@
       },
       "thread_id": "1a27cbc7f7651a48",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJ2f6YiD8a9YgRh4pFi8O5jQU": {
       "id": "ChIJ2f6YiD8a9YgRh4pFi8O5jQU",
@@ -13784,9 +13804,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physical therapy clinic in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -13807,6 +13827,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -13840,7 +13864,8 @@
       },
       "thread_id": "1a27cbc823993f0f",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJNQI7pvED9YgRElt2Lg7xRa4": {
       "id": "ChIJNQI7pvED9YgRElt2Lg7xRa4",
@@ -13885,9 +13910,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -13908,6 +13933,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -13941,7 +13970,8 @@
       },
       "thread_id": "1a27cbc7d0400aeb",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJM5MX_1Om9YgRm5oR8Wognd4": {
       "id": "ChIJM5MX_1Om9YgRm5oR8Wognd4",
@@ -13985,9 +14015,9 @@
         "Weak website: last updated ~2022"
       ],
       "found_by": "home builder in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-16",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-16T08:12+05:30",
@@ -14008,6 +14038,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "brief": {
@@ -14041,7 +14075,8 @@
       },
       "thread_id": "1a27cbc809b63291",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJZ28uCZwF9YgRZIvNLyMvRVA": {
       "id": "ChIJZ28uCZwF9YgRZIvNLyMvRVA",
@@ -14252,9 +14287,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "fitness studio in Noida",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14275,6 +14310,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "629 Google reviews at 5.0; offers yoga, Zumba, Pilates, rehab, calisthenics, strength; site's main call to action is 'Talk to Us' plus a WhatsApp chat button.",
@@ -14308,7 +14347,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJz4FsXB3lDDkRpjtv2ZbosfQ": {
       "id": "ChIJz4FsXB3lDDkRpjtv2ZbosfQ",
@@ -14354,9 +14394,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "skin clinic in Noida",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14377,6 +14417,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "439 Google reviews (4.9); two locations (Noida, Mayur Vihar); many treatments with dedicated FAQ pages; 'Book Appointment' buttons link to the contact page.",
@@ -14410,7 +14454,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJZcIcGjfvDDkRmeCuVdVa7QY": {
       "id": "ChIJZcIcGjfvDDkRmeCuVdVa7QY",
@@ -14455,9 +14500,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Noida",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14478,6 +14523,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "226 Google reviews (4.9); homepage 'What's New!' and 'Explore Popular Destinations' sections show 'Lorem ipsum' placeholder text.",
@@ -14511,7 +14560,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJz2KmvO3lDDkRAke6tla8750": {
       "id": "ChIJz2KmvO3lDDkRAke6tla8750",
@@ -14646,9 +14696,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14669,6 +14719,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "In Buckhead since 2008, 663 Google reviews (4.8); reservations page: 'To make a reservation, please call 404-816-4511.'",
@@ -14702,7 +14756,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJOzdU1MYF9YgRTYL2kMgGATE": {
       "id": "ChIJOzdU1MYF9YgRTYL2kMgGATE",
@@ -14748,9 +14803,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14771,6 +14826,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "122 Google reviews (4.9); site process starts with 'Fill Out a Form / Call'; serves Grant Park, EAV, Reynoldstown, Virginia Highlands, Decatur.",
@@ -14804,7 +14863,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJjcfS4gsH9YgRmj0kVn-rj8M": {
       "id": "ChIJjcfS4gsH9YgRmj0kVn-rj8M",
@@ -14849,9 +14909,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14872,6 +14932,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "81 Google reviews (4.9); 20+ years in business per site; footer 'Copyright © 2025'; 'Get Estimate' buttons open an external form; serves Norcross, Alpharetta, Peachtree Corners, Johns Creek, Sandy Springs.",
@@ -14905,7 +14969,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJRduc6SIE9YgR-jTJZuiVAL0": {
       "id": "ChIJRduc6SIE9YgR-jTJZuiVAL0",
@@ -14950,9 +15015,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -14973,6 +15038,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "170 Google reviews (4.9); many programs by age and instrument; first lesson 50% off offer; enrollment and members area already online.",
@@ -15006,7 +15075,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJx4gnikEE9YgRf86pSxdwOpk": {
       "id": "ChIJx4gnikEE9YgRf86pSxdwOpk",
@@ -15051,9 +15121,9 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Atlanta, GA",
-      "status": "contacted",
+      "status": "followup_1",
       "added_on": "2026-12-17",
-      "followups": 0,
+      "followups": 1,
       "history": [
         {
           "at": "2026-12-17T08:10+05:30",
@@ -15074,6 +15144,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Follow-up draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Follow-up 1 sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "321 Google reviews (4.9) on Monroe Dr NE; homepage title 'Home 2021'; site has Home, Gift Certificates, Contact, Policies pages; Acuity booking embedded; Square gift cards.",
@@ -15107,7 +15181,8 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true
+      "followup_draft_pending": false,
+      "last_followup_on": "2026-12-23"
     },
     "ChIJs5b8T6jrDDkR74Q0qd9y_28": {
       "id": "ChIJs5b8T6jrDDkR74Q0qd9y_28",
@@ -15152,7 +15227,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tuition centre in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15167,6 +15242,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Website noidatuition.com is a free Google Sites page; newest test papers posted are from April 2024; 101 Google reviews; 'Take Demo Class' heading.",
@@ -15197,7 +15276,8 @@
         "created": "2026-12-18T08:15+05:30",
         "kind": "first"
       },
-      "thread_id": "1a28705c5b1330fe"
+      "thread_id": "1a28705c5b1330fe",
+      "contacted_on": "2026-12-23"
     },
     "ChIJbfV3WvLvDDkRcP51G6WlCXY": {
       "id": "ChIJbfV3WvLvDDkRcP51G6WlCXY",
@@ -15535,7 +15615,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dance studio in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15550,6 +15630,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Adult dance and Pilates/reformer studio at Emory Point; website footer says © 2023; 89 Google reviews (4.6).",
@@ -15580,7 +15664,8 @@
         "created": "2026-12-18T08:15+05:30",
         "kind": "first"
       },
-      "thread_id": "1a28705c6bf1af46"
+      "thread_id": "1a28705c6bf1af46",
+      "contacted_on": "2026-12-23"
     },
     "ChIJVVawOMIF9YgRPCp_hiYyaec": {
       "id": "ChIJVVawOMIF9YgRPCp_hiYyaec",
@@ -15625,7 +15710,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15640,6 +15725,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Site lists hours 'Mon - Sat: 8:00 - 6:00 / Closed on Sundays' and pushes calls to (404) 905-5141; 223 Google reviews (4.8); online booking exists.",
@@ -15670,7 +15759,8 @@
         "created": "2026-12-18T08:15+05:30",
         "kind": "first"
       },
-      "thread_id": "1a28705c82318a83"
+      "thread_id": "1a28705c82318a83",
+      "contacted_on": "2026-12-23"
     },
     "ChIJl--DgC8F9YgRbbABhWtpkdU": {
       "id": "ChIJl--DgC8F9YgRbbABhWtpkdU",
@@ -15715,7 +15805,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Atlanta, GA",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15730,6 +15820,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Wix site with online booking, but header says 'Text or Call for a Free Estimate! (470) 656-0728'; 176 Google reviews (5.0).",
@@ -15760,7 +15854,8 @@
         "created": "2026-12-18T08:15+05:30",
         "kind": "first"
       },
-      "thread_id": "1a28705ca059a45c"
+      "thread_id": "1a28705ca059a45c",
+      "contacted_on": "2026-12-23"
     },
     "ChIJ77zdmu4D9YgRsZkREJZi_T8": {
       "id": "ChIJ77zdmu4D9YgRsZkREJZi_T8",
@@ -15953,9 +16048,7 @@
           "chaahatbridalstudio@gmail.com"
         ]
       },
-      "emails": [
-        "chaahatbridalstudio@gmail.com"
-      ],
+      "emails": [],
       "email_source": "website",
       "score": 75,
       "priority": "High",
@@ -15965,7 +16058,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bridal makeup studio in Noida",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -15980,6 +16073,14 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "Bounce: chaahatbridalstudio@gmail.com address not found (mailer-daemon, 23 Dec). Email removed."
         }
       ],
       "draft": {
@@ -16009,7 +16110,8 @@
           "They own the code and data once paid",
           "Remote team on their hours over phone, WhatsApp and Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJu_fnXp_oDDkRu0-ZKh40poE": {
       "id": "ChIJu_fnXp_oDDkRu0-ZKh40poE",
@@ -16143,7 +16245,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "yoga studio in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16158,6 +16260,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "draft": {
@@ -16187,7 +16293,8 @@
           "They own the code and data once paid",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJHUqXJVflDDkRCdnukYed4gQ": {
       "id": "ChIJHUqXJVflDDkRCdnukYed4gQ",
@@ -16232,7 +16339,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bridal makeup studio in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16247,6 +16354,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "draft": {
@@ -16276,7 +16387,8 @@
           "They own the code and data once paid",
           "Remote team on their hours"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJVa8ZNcaeVogRplQFtj7RdeY": {
       "id": "ChIJVa8ZNcaeVogRplQFtj7RdeY",
@@ -16322,7 +16434,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16337,6 +16449,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "draft": {
@@ -16366,7 +16482,8 @@
           "Remote team over email, phone and Google Meet on US mornings",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJOcKB_OieVogR6AWs7NAfF18": {
       "id": "ChIJOcKB_OieVogR6AWs7NAfF18",
@@ -16413,7 +16530,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16428,6 +16545,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "draft": {
@@ -16456,7 +16577,8 @@
           "They own the code and data once paid",
           "Remote team on US mornings"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJhTZEEUefVogROA3PFfrkkjk": {
       "id": "ChIJhTZEEUefVogROA3PFfrkkjk",
@@ -16501,7 +16623,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "hair salon in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16516,6 +16638,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "draft": {
@@ -16545,7 +16671,8 @@
           "They own the code and data once paid",
           "Remote team on US mornings"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJ56HBb3YhVIgR7bwKfha6G4s": {
       "id": "ChIJ56HBb3YhVIgR7bwKfha6G4s",
@@ -16590,7 +16717,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16605,6 +16732,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "draft": {
@@ -16634,7 +16765,8 @@
           "Remote team on US mornings",
           "Free '3 AI ideas for your website' tool"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJnaBjvXuhVogR3gD77nj6k64": {
       "id": "ChIJnaBjvXuhVogR3gD77nj6k64",
@@ -16758,7 +16890,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -16773,6 +16905,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "253 Google reviews, but the website footer says Copyright © 2023 and there is no online trial/class booking, only phone numbers and a contact page.",
@@ -16802,7 +16938,8 @@
         "gmail_draft_id": "r3821100820655983286",
         "created": "2026-12-20T08:25+05:30"
       },
-      "thread_id": "1a29153d73e8f8c0"
+      "thread_id": "1a29153d73e8f8c0",
+      "contacted_on": "2026-12-23"
     },
     "ChIJSSda3KrlDDkRKYuaN8rIFLs": {
       "id": "ChIJSSda3KrlDDkRKYuaN8rIFLs",
@@ -16848,7 +16985,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -16863,6 +17000,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Website page title (shown in Google results) reads 'Best Event Management Comapny in Noida' — 'Company' misspelt; enquiries go by phone/WhatsApp.",
@@ -16892,7 +17033,8 @@
         "gmail_draft_id": "r5046889386424233680",
         "created": "2026-12-20T08:25+05:30"
       },
-      "thread_id": "1a29153d9c45c574"
+      "thread_id": "1a29153d9c45c574",
+      "contacted_on": "2026-12-23"
     },
     "ChIJaeXZszHvDDkRPpb36m8VPoE": {
       "id": "ChIJaeXZszHvDDkRPpb36m8VPoE",
@@ -16937,7 +17079,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -16952,6 +17094,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Site lists decor themes (Haldi, Butterfly, Jungle Safari birthdays...) but each ends in 'Contact Us' — every booking starts with a call or WhatsApp.",
@@ -16981,7 +17127,8 @@
         "gmail_draft_id": "r602713734269508547",
         "created": "2026-12-20T08:25+05:30"
       },
-      "thread_id": "1a29153dab0dfab7"
+      "thread_id": "1a29153dab0dfab7",
+      "contacted_on": "2026-12-23"
     },
     "ChIJ_fCkW4jlDDkRZIxxR6lQSso": {
       "id": "ChIJ_fCkW4jlDDkRZIxxR6lQSso",
@@ -17171,7 +17318,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "chiropractor in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17186,6 +17333,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "634 Google reviews; site says 'No Appointment Necessary' (walk-ins) but footer reads Copyright © 2016.",
@@ -17215,7 +17366,8 @@
         "gmail_draft_id": "r-1002687600210854063",
         "created": "2026-12-20T08:25+05:30"
       },
-      "thread_id": "1a29153dc5ea07e9"
+      "thread_id": "1a29153dc5ea07e9",
+      "contacted_on": "2026-12-23"
     },
     "ChIJmaPz5ZOfVogR9q_0UwR5yJM": {
       "id": "ChIJmaPz5ZOfVogR9q_0UwR5yJM",
@@ -17260,7 +17412,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17275,6 +17427,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Website's ordering links go to DoorDash and Uber Eats; no ordering from their own menu at the table or on the site.",
@@ -17304,7 +17460,8 @@
         "gmail_draft_id": "r7187308110847212115",
         "created": "2026-12-20T08:25+05:30"
       },
-      "thread_id": "1a29153de09a11d1"
+      "thread_id": "1a29153de09a11d1",
+      "contacted_on": "2026-12-23"
     },
     "ChIJ2ZZuTFcfVIgRemkb0yqYg_8": {
       "id": "ChIJ2ZZuTFcfVIgRemkb0yqYg_8",
@@ -17349,7 +17506,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17364,6 +17521,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "910 Google reviews but the Google listing links to a Vagaro page (mysite.vagaro.com), not their own website.",
@@ -17393,7 +17554,8 @@
         "gmail_draft_id": "r-6353086258140790964",
         "created": "2026-12-20T08:25+05:30"
       },
-      "thread_id": "1a29153e1a71b31e"
+      "thread_id": "1a29153e1a71b31e",
+      "contacted_on": "2026-12-23"
     },
     "ChIJ83E2wPkfVIgRAhuxIdm2BJc": {
       "id": "ChIJ83E2wPkfVIgRAhuxIdm2BJc",
@@ -17510,7 +17672,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "courier service in Noida",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -17525,6 +17687,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Homepage welcome section describes 'International Couriers Service Consulting Engineers Private Limited', a Ghaziabad company designing highways and bridges: leftover template text. 79 Google reviews; enquiries via contact form and WhatsApp.",
@@ -17555,7 +17721,8 @@
           "They own the code and data once paid",
           "Remote team working on their hours over phone, WhatsApp and Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJAQAAQB4ZDTkR4ABj20JrRWs": {
       "id": "ChIJAQAAQB4ZDTkR4ABj20JrRWs",
@@ -17600,7 +17767,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dental clinic in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -17615,6 +17782,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "543 Google reviews; every 'Book an Appointment' / 'Schedule Appointment' button on the site opens a WhatsApp link (wa.link); footer says Copyright 2025.",
@@ -17645,7 +17816,8 @@
           "Remote team working on their hours over phone, WhatsApp and Google Meet",
           "Appointment reminders on WhatsApp (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJD_CLxH4jDTkRUuk53wu-5cs": {
       "id": "ChIJD_CLxH4jDTkRUuk53wu-5cs",
@@ -17690,7 +17862,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "restaurant in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -17705,6 +17877,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "306 Google reviews; contact page says 'Contact us for the reservation' (phone/email only); site blog archive's latest post is August 2022; online ordering on a separate shop site.",
@@ -17735,7 +17911,8 @@
           "They own the code and data once paid",
           "Remote team working on their hours over phone, WhatsApp and Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJe2zYV8UZDTkRlHWYmO-wHcM": {
       "id": "ChIJe2zYV8UZDTkRlHWYmO-wHcM",
@@ -17928,7 +18105,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -17943,6 +18120,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Teen course sign-up is by emailing 12 items of student info (name, address, height, eye colour...) to a Yahoo address; site has no mobile viewport (not mobile-friendly); 63 Google reviews.",
@@ -17973,7 +18154,8 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
           "Spanish and Portuguese versions of the form, since instructors teach in both (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJg6nH0wIhVIgRWZXQlmdDPO8": {
       "id": "ChIJg6nH0wIhVIgRWZXQlmdDPO8",
@@ -18019,7 +18201,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18034,6 +18216,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "339 Google reviews; site lists lesson packages and '7 days a week' but booking is only via a contact form or phone; footer reads '2018 © Expert Driving School Inc.'",
@@ -18064,7 +18250,8 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
           "Automatic lesson reminders by text (proposal idea)"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJuVXBvjQgVIgR_IksfTSSUGM": {
       "id": "ChIJuVXBvjQgVIgR_IksfTSSUGM",
@@ -18110,7 +18297,7 @@
         "Busy: 505 Google reviews, 4.9★"
       ],
       "found_by": "furniture store in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18125,6 +18312,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "505 Google reviews; website footer reads '© Copyright 2020'; large category menu of furniture but 'How to order' page is nearly empty.",
@@ -18155,7 +18346,8 @@
           "They own the code and data once paid",
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJtaInpusvVIgRmvgnWyk1Ocg": {
       "id": "ChIJtaInpusvVIgRmvgnWyk1Ocg",
@@ -18200,7 +18392,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "plumber in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18215,6 +18407,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "431 Google reviews (5.0); site has many water-issue pages (bad tasting, cloudy, hard water, iron stains, sulfur odor, well water) and a 'Schedule Now' button; emergency plumbing promoted.",
@@ -18245,7 +18441,8 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
           "Free '3 AI ideas for your website' tool on our home page as a conversation starter"
         ]
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJZQZmHj8PVIgRqh4sOylZ0c4": {
       "id": "ChIJZQZmHj8PVIgRqh4sOylZ0c4",
@@ -18363,7 +18560,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18378,6 +18575,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "729 Google reviews (5.0); site covers Manali, Jaipur, Nainital, Tirthan Valley and Char Dham trips, with enquiries going through a contact form, phone, WhatsApp and a Gmail address.",
@@ -18408,7 +18609,8 @@
         "gmail_draft_id": "r608892195626035524",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJv5KwWDMYDTkR_HJGtNhGtn8": {
       "id": "ChIJv5KwWDMYDTkR_HJGtNhGtn8",
@@ -18453,7 +18655,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18468,6 +18670,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Homepage banner still announces the UPSC Prelims 2024 notification as NEW (seen 22 Dec 2026); 412 Google reviews (4.5).",
@@ -18498,7 +18704,8 @@
         "gmail_draft_id": "r5522403797801645072",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJ76Uz1DQZDTkRGPHtjzf4ay0": {
       "id": "ChIJ76Uz1DQZDTkRGPHtjzf4ay0",
@@ -18544,7 +18751,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18559,6 +18766,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Site lists around 20 India and international tour categories, each leading to an 'Enquire Now' form; 402 Google reviews (4.8).",
@@ -18589,7 +18800,8 @@
         "gmail_draft_id": "r6948855166473186484",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJ4bHwOhQZDTkR1oWAAa3LQ1k": {
       "id": "ChIJ4bHwOhQZDTkR1oWAAa3LQ1k",
@@ -18777,7 +18989,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bakery in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18792,6 +19004,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Whole cakes and dozens are ordered by typing the order into a website form, with replies promised within 24-48 hours; 504 Google reviews (4.8).",
@@ -18822,7 +19038,8 @@
         "gmail_draft_id": "r2128245297939956612",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJH_Um7HCfVogRX6sETA2AS_k": {
       "id": "ChIJH_Um7HCfVogRX6sETA2AS_k",
@@ -18867,7 +19084,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "pilates studio in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18882,6 +19099,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Group sessions book online through Mindbody, but private sessions and the required Newbie Package are arranged by email; 55 Google reviews (5.0).",
@@ -18912,7 +19133,8 @@
         "gmail_draft_id": "r847596920783492212",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJTfOZt2IdVIgRTsgtPHWAryE": {
       "id": "ChIJTfOZt2IdVIgRTsgtPHWAryE",
@@ -18957,7 +19179,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physical therapy clinic in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18972,6 +19194,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Appointments are requested through a contact form with a preferred date, with no live time slots; privacy policy text on the contact page still contains '[insert contact information]'. 195 Google reviews (5.0).",
@@ -19002,7 +19228,8 @@
         "gmail_draft_id": "r-6840260029762356979",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJ67ZYhy-gVogR1aqnkerQ3Z4": {
       "id": "ChIJ67ZYhy-gVogR1aqnkerQ3Z4",
@@ -19048,7 +19275,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "barber shop in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19063,6 +19290,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Haircuts book online through Booker, but the site asks clients to call for beard or neck trims; footer copyright is 2017. 510 Google reviews (4.6).",
@@ -19093,7 +19324,8 @@
         "gmail_draft_id": "r7930917033559824187",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJRTn4DiidVogRYQtktkUXQ7o": {
       "id": "ChIJRTn4DiidVogRYQtktkUXQ7o",
@@ -19138,7 +19370,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bakery in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19153,6 +19385,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Site has a gallery of custom cakes by occasion and a separate Cake Inquiry page for personalized cakes; 643 Google reviews (4.5).",
@@ -19183,7 +19419,8 @@
         "gmail_draft_id": "r9149138017512440136",
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJkbUeMS8ZDTkRUc1wkoY8lnU": {
       "id": "ChIJkbUeMS8ZDTkRUc1wkoY8lnU",
@@ -19228,7 +19465,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -19243,6 +19480,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Site runs on a lovable.app address; the online menu ends with 'call' or 'Order on WhatsApp', and table bookings are a request form; 1,074 Google reviews (4.3).",
@@ -19273,7 +19514,8 @@
         "gmail_draft_id": "r5548958159374008255",
         "created": "2026-12-23T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJTauKHNIjDTkRdRSebNEdgbo": {
       "id": "ChIJTauKHNIjDTkRdRSebNEdgbo",
@@ -19610,7 +19852,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -19625,6 +19867,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Private, group and in-home lessons from Charlotte and Waxhaw; the 'Get started' step is an inquiry form, not a lesson time; 154 Google reviews (4.9).",
@@ -19655,7 +19901,8 @@
         "gmail_draft_id": "r-2689902967693256098",
         "created": "2026-12-23T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJPct4i2KfVogRl7k6NP9-Nss": {
       "id": "ChIJPct4i2KfVogRl7k6NP9-Nss",
@@ -19700,7 +19947,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -19715,6 +19962,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Wide service list (design, drainage, hardscape, turf, lighting) across NC and SC; quotes are requested by call, text, email or web form; 296 Google reviews (4.9).",
@@ -19745,7 +19996,8 @@
         "gmail_draft_id": "r9114529265939354821",
         "created": "2026-12-23T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJKbcJBoicVogRs2_4u6OEhiQ": {
       "id": "ChIJKbcJBoicVogRs2_4u6OEhiQ",
@@ -19790,7 +20042,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "martial arts school in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -19805,6 +20057,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Full weekly timetable on the site, but the free trial is a contact form, and class changes are posted on Facebook or Instagram; 69 Google reviews (5.0).",
@@ -19835,7 +20091,8 @@
         "gmail_draft_id": "r8145261130552788692",
         "created": "2026-12-23T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJ03dtc1SeVogR3wblgJCzSRs": {
       "id": "ChIJ03dtc1SeVogR3wblgJCzSRs",
@@ -19880,7 +20137,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -19895,6 +20152,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Two Uptown Charlotte booking locations, plus memberships, gift cards, monthly specials and corporate mobile services on the site; 925 Google reviews (4.8).",
@@ -19925,7 +20186,8 @@
         "gmail_draft_id": "r-4477078136091565030",
         "created": "2026-12-23T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     },
     "ChIJ351pB-InVIgRJAx2cSO_b_k": {
       "id": "ChIJ351pB-InVIgRJAx2cSO_b_k",
@@ -19970,7 +20232,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -19985,6 +20247,10 @@
         {
           "at": "2026-12-23T11:32+05:30",
           "event": "Email draft rewritten in the owner's bullet-list style"
+        },
+        {
+          "at": "2026-12-23T11:50+05:30",
+          "event": "First email sent by the agent (owner's instruction, 23 Dec)"
         }
       ],
       "insight": "Long FAQ page covering trials, rescheduling, billing and closures, and four locations listed on the site; 331 Google reviews (4.9).",
@@ -20015,7 +20281,8 @@
         "gmail_draft_id": "r757103989610044262",
         "created": "2026-12-23T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-23"
     }
   },
   "searched": {

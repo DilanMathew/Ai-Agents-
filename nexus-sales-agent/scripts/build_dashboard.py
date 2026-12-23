@@ -17,7 +17,7 @@ import post_image  # noqa: E402
 
 OUT = crm_mod.ROOT / "out" / "dashboard.html"
 STATUS_LABEL = {
-    "new": "New", "no_email": "Phone only", "drafted": "Draft waiting for you",
+    "new": "New", "no_email": "Phone only", "drafted": "Email not sent yet",
     "contacted": "Emailed", "followup_1": "Follow-up 1 sent", "followup_2": "Follow-up 2 sent",
     "replied": "Replied", "call_requested": "Wants a call", "call_scheduled": "Call booked",
     "won": "Won", "lost": "Closed", "do_not_contact": "Do not contact",
@@ -177,8 +177,7 @@ def build(alerts: list[str]) -> str:
             except ValueError:
                 calls.append((now, l))
     calls.sort(key=lambda x: x[0])
-    followups_today = [l for l in leads if l.get("followup_draft_pending")
-                       and ((l.get("draft") or {}).get("created") or "")[:10] == today and l.get("added_on") != today]
+    followups_today = [l for l in leads if (l.get("last_followup_on") or "")[:10] == today]
     active = [l for l in leads if l.get("status") not in ("lost", "do_not_contact", "won")]
 
     counts: dict[str, int] = {}
@@ -199,7 +198,7 @@ def build(alerts: list[str]) -> str:
         '<p class="empty">No replies waiting. Replies are checked every morning.</p>'
     today_html = "".join(lead_card(l) for l in todays) or \
         '<p class="empty">No new leads picked today yet. They appear here after the 8:30 AM run.</p>'
-    fu_html = "".join(lead_card(l, open_draft=True) for l in followups_today)
+    fu_html = "".join(lead_card(l) for l in followups_today)
 
     recent = sorted(leads, key=lambda l: (l.get("added_on") or ""), reverse=True)[:200]
     rows = "".join(
@@ -235,7 +234,7 @@ def build(alerts: list[str]) -> str:
         date=now.strftime("%A, %d %B %Y"), last_run=fmt_when(last_run), alerts=alert_html,
         n_wait=len(waiting), n_reply=len(needs_you), n_calls=len(calls), n_active=len(active),
         n_today=len(todays), batch_label=batch_label, calls=calls_html, linkedin=li_note + li_html, needs=needs_html, today=today_html,
-        followups=(f'<section><h2>Follow-ups drafted today <span class="count">{len(followups_today)}</span></h2>'
+        followups=(f'<section><h2>Follow-ups sent today <span class="count">{len(followups_today)}</span></h2>'
                    f'<div class="grid">{fu_html}</div></section>') if followups_today else "",
         pipeline=pipeline or '<p class="empty">Pipeline fills up as leads are added.</p>',
         rows=rows or '<tr><td colspan="5" class="empty">No leads yet.</td></tr>',
@@ -360,7 +359,7 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
   </div>
   {alerts}
   <div class="stats" role="list">
-    <div class="stat warn" role="listitem"><b>{n_wait}</b><span>Drafts waiting in Gmail</span></div>
+    <div class="stat warn" role="listitem"><b>{n_wait}</b><span>Emails not sent yet</span></div>
     <div class="stat hot" role="listitem"><b>{n_reply}</b><span>Replies need you</span></div>
     <div class="stat good" role="listitem"><b>{n_calls}</b><span>Calls this week</span></div>
     <div class="stat" role="listitem"><b>{n_active}</b><span>Active leads</span></div>
@@ -379,13 +378,13 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
 
   <section>
     <h2>Replies that need you <span class="count">{n_reply}</span></h2>
-    <p class="hint">A reply draft is already in Gmail for each one. Read it, edit if needed, press Send.</p>
+    <p class="hint">The agent answers routine replies itself. If one needs your decision, a draft is in Gmail for you to finish and send.</p>
     <div class="grid">{needs}</div>
   </section>
 
   <section>
     <h2>{batch_label} <span class="count">{n_today}</span></h2>
-    <p class="hint">Highest priority first. To approve an email, open Gmail ({sender}) → Drafts → Send. Delete a draft to reject it. US leads: send between 6:30 and 9:30 PM IST (morning in the US), or use Gmail's Schedule send.</p>
+    <p class="hint">Highest priority first. Emails are sent automatically from {sender}. Phone-only leads have a WhatsApp opener or call script for you to use.</p>
     <div class="grid">{today}</div>
   </section>
 
@@ -401,7 +400,7 @@ footer {{ font-size: 0.8rem; color: var(--muted); }}
       </table></div>
     </div>
   </section>
-  <footer>Updated every morning at 8:30 AM IST by the NEXUS sales agent. Nothing is emailed until you press Send in Gmail.</footer>
+  <footer>Updated every morning at 8:30 AM IST by the NEXUS sales agent. Emails are sent automatically; ones needing your decision stay in Gmail Drafts.</footer>
 </main>
 <script>
 document.addEventListener("click", function (ev) {{

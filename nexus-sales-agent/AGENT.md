@@ -15,8 +15,13 @@ Read `config/company.md` (what we sell, demo links) and `config/settings.json`
 relative to `nexus-sales-agent/`.
 
 ## Hard rules
-1. **Never send an email.** Only create Gmail **drafts** in nexusbydil@gmail.com.
-   The owner approves a draft by sending it from Gmail. Nothing reaches a lead without that.
+1. **Send emails yourself; no owner approval needed** (owner's instruction, 23 Dec 2026). This covers
+   first emails, follow-ups and replies to leads, and replaces the earlier "drafts only" rule.
+   Create the draft, read it back once (right recipient, right business name, true facts, opt-out
+   line, US postal address), then send it. Exceptions: leave a **draft** and flag it at the top of
+   the dashboard when a reply is a complaint, a legal question, a request for a price or contract,
+   or anything company.md can't answer. Send each email once: before sending, check `in:sent to:<address>`
+   so nobody gets the same email twice.
 2. **Never invent or guess an email address** (no `info@theirdomain` guesses). Use only an
    address you saw on the business's own website, Google listing, Facebook/Instagram page,
    or a directory page clearly about that business. Record where you found it in `email_source`.
@@ -42,12 +47,14 @@ relative to `nexus-sales-agent/`.
    Skip franchise locations and anything that looks like a chain.
 
 ## Connector tools to use (and not use)
-- Gmail drafts: `create_draft` (to, subject, plain-text `body`). For a reply or follow-up in
+- Gmail drafts: `create_draft` (to, subject, `htmlBody`; see the email format in step 5). For a reply or follow-up in
   an existing thread, pass `replyToMessageId` = the id of the last message in that thread.
   Save the returned draft `id` and `threadId` in the lead (`draft.gmail_draft_id`, `thread_id`).
 - Gmail reading: `search_threads`, then `get_thread` for full text. Search previews can show
   altered addresses: copy any address only from `get_thread` sender/recipient fields.
-- **Never call `send_message`, `reply`, `forward`, `trash_*`, `delete_draft` or spam tools.**
+- Sending: `send_message` with the `draftId` of the draft you just checked. Only to leads in the CRM,
+  only for the emails this playbook describes.
+- **Never call `forward`, `trash_*`, `delete_draft` or spam tools.**
 - Calendar: `list_events` / `suggest_time` to find free slots; `create_event` with
   `timeZone: "Asia/Kolkata"`, local `startTime`/`endTime`, no `attendees`, and
   `overrideReminders`: email 1440, email 60, popup 15.
@@ -63,12 +70,14 @@ python3 scripts/crm.py summary
 Check that the Gmail and Google Calendar connector tools are available (search your
 tools for "gmail" and "calendar"). If either is missing, note it and skip the steps that need it.
 
-### 1. Sync with Gmail (what did the owner send?)
+### 1. Sync with Gmail (anything left over?)
+Emails are normally sent in the same run. This step catches drafts left from a failed run or sent by the owner.
 For each lead with status `drafted`, or with `followup_draft_pending: true`:
 - Search Gmail Sent mail: `in:sent to:<lead email> newer_than:30d`.
 - If the first email was sent: `status=contacted contacted_on=<sent date>`.
 - If a follow-up was sent: increment `followups`, set `status=followup_<n>`,
   `last_followup_on=<sent date>`, `followup_draft_pending=false`.
+- If the draft still exists and is not one you left for the owner on purpose, check it and send it now.
 - If the draft no longer exists and nothing was sent, the owner rejected it:
   `status=lost` and log "Owner discarded the draft".
 
@@ -77,29 +86,31 @@ Use `python3 scripts/crm.py set <id> key=value ...` and `crm.py log <id> "..."` 
 ### 2. Read replies
 For each lead in `contacted`, `followup_1`, `followup_2`, `replied`, `call_requested`,
 search `from:<lead email> newer_than:30d` (also check for bounces:
-`from:mailer-daemon <lead email>`). For each new reply, record
+`from:mailer-daemon newer_than:7d` with `includeTrash: true`, because the owner bins bounce notices). For each new reply, record
 `reply` = `{"date": ..., "summary": "<one line>", "intent": ...}` with `crm.py set-json`, and act:
 
 | intent | what you do | new status |
 |---|---|---|
-| `wants_call` with a date/time | Create a Google Calendar event on the owner's calendar: title `Call: <business> (<city>)`, the time they gave, converted to Asia/Kolkata (US leads give their local time: check the city's time zone and daylight saving, and put both times in the description), `default_call_minutes` long, description with their phone, email, what they need, the lead's dashboard notes. Reminders: email 1 day before, email 60 min before, popup 15 min before. **Do not add the lead as a guest.** Then draft a reply in the same thread confirming the time and asking whether a phone call or Google Meet suits them. Save `call` = `{"when": ISO, "calendar_event_id": ..., "notes": ...}`. | `call_scheduled` |
-| `wants_call`, no time / `wants_demo` | Look at the owner's calendar for the next 3 working days, pick 3 free 30-min slots (Indian leads: 10:00–18:00 IST; US leads: inside `us_call_window_ist`, 19:00–23:00 IST, which is their morning), draft a reply offering them **in the lead's own time zone** plus the relevant demo link. | `call_requested` |
-| `question` | Draft a helpful, short answer from company.md. If it needs pricing or scope, offer a call. | `replied` |
-| `not_now` | Draft a polite one-line thanks. Set `revisit_on` to 90 days later. | `lost` |
-| `not_interested` / `unsubscribe` | No draft. | `do_not_contact` |
+| `wants_call` with a date/time | Create a Google Calendar event on the owner's calendar: title `Call: <business> (<city>)`, the time they gave, converted to Asia/Kolkata (US leads give their local time: check the city's time zone and daylight saving, and put both times in the description), `default_call_minutes` long, description with their phone, email, what they need, the lead's dashboard notes. Reminders: email 1 day before, email 60 min before, popup 15 min before. **Do not add the lead as a guest.** Then send a reply in the same thread confirming the time and asking whether a phone call or Google Meet suits them. Save `call` = `{"when": ISO, "calendar_event_id": ..., "notes": ...}`. | `call_scheduled` |
+| `wants_call`, no time / `wants_demo` | Look at the owner's calendar for the next 3 working days, pick 3 free 30-min slots (Indian leads: 10:00–18:00 IST; US leads: inside `us_call_window_ist`, 19:00–23:00 IST, which is their morning), send a reply offering them **in the lead's own time zone** plus the relevant demo link. | `call_requested` |
+| `question` | Send a helpful, short answer from company.md. If it needs pricing or scope, offer a call. | `replied` |
+| `not_now` | Send a polite one-line thanks. Set `revisit_on` to 90 days later. | `lost` |
+| `not_interested` / `unsubscribe` | Send nothing. | `do_not_contact` |
 | bounce | Remove the address from `emails`. If none left: | `no_email` |
 
-All reply drafts go in the same Gmail thread (reply draft), so the owner just presses Send.
+All replies go in the same Gmail thread (draft with `replyToMessageId`, then send).
 
 ### 3. Follow-ups
 ```bash
 python3 scripts/crm.py due-followups
 ```
 For each lead listed (no reply `followup_after_days` after the last email, fewer than
-`max_followups` sent): draft a follow-up as a reply in the original thread. Follow-up 1:
-2–3 lines, a different angle (e.g. the live demo for their business type, or the free
-"3 AI ideas" tool on the home page). Follow-up 2: one line, last touch, easy out.
-Set `followup_draft_pending=true` and `draft.created=<now>`.
+`max_followups` sent): send a follow-up as a reply in the original thread, in the step 5 format but
+shorter. Follow-up 1: mention the earlier email, offer one **second idea** not already in the email
+they received (read the thread first), 4 bullets, demo link. Follow-up 2: one or two lines, last
+touch, easy out, no bullets. Both keep the sign-off and the "No" line (and the postal address for the US).
+After sending: `followups` +1, `status=followup_<n>`, `last_followup_on=<today>`,
+`followup_draft_pending=false`, and log it.
 Skip Tamil Nadu leads (tiers 1–4, or no `region` field and an Indian city in Tamil Nadu):
 no follow-ups to them. Only replies they send are still handled in step 2.
 
@@ -140,37 +151,50 @@ Add the picks from each file: `python3 scripts/crm.py add out/candidates_north.j
 `python3 scripts/crm.py add out/candidates_us.json <id> ...`, then set
 any emails you found: `crm.py set-json <id> emails '["a@b.com"]'` and `crm.py set <id> email_source=...`.
 
-### 5. Research and draft first emails
+### 5. Research and send first emails
 For each new lead, spend a minute on research: their website (if any), Google listing,
 social page. Find **one specific, true observation** (e.g. "your Google listing has 180
 reviews but links to an Instagram page", "bookings are by phone only", "the site isn't
 mobile-friendly", "menu is a photo on Instagram"). Save it as `insight`.
 
-Write the email (English only, always; simple, warm, plain tone; no jargon):
-- **Subject**: specific to them, under 8 words, no clickbait. e.g. `Online token booking for <Clinic name>`.
-- **Body**: under 120 words.
-  1. Greeting by business name (or owner name if public).
-  2. The observation, one sentence.
-  3. What we would build for them, one or two sentences, tied to their type, with the
-     matching demo link from company.md ("you can try it like a customer would").
-  4. North India leads: we are an AI and software team from Tamil Nadu working with
-     businesses across India over phone, WhatsApp and Google Meet; never offer to meet in person.
-     US leads: never offer to meet; say we work remotely over email, phone or Google Meet.
-  5. Ask, Indian leads: "Would a 15-minute call this week work? Reply with a time that suits you,
-     or WhatsApp me on +91 7810031787."
-     US leads: "Would a 15-minute call this week work? Just reply with a day and time
-     (your time) and I'll send a Google Meet link."
-  6. Sign-off (exactly, no personal name anywhere in the email):
-     "Team NEXUS by DIL", then "+91 7810031787 · https://nexusbydil.com".
-     US leads add a third line: "NEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India"
-  7. Last line: "If this isn't relevant, just reply 'no' and I won't write again."
-- No attachments, no images, no tracking links, max 2 links.
-- US tone: friendly and direct, American spelling ("customize", "color"), no Indian-English
-  phrases ("do the needful", "kindly", "revert"). Mention their city or neighborhood when it
-  is natural. Never mention price or that we are cheaper.
+Write the email in **the owner's format** (set 23 Dec 2026; English only, always; warm, plain tone).
+Use `htmlBody` with `<p>`, `<ul><li>`, `<b>` and `<a href="URL">URL</a>`, never plain-text links.
+**Subject**: specific to them, under 8 words, no clickbait. Body, in this order:
 
-Create a Gmail draft to the lead's email. Store
-`draft` = `{"subject", "body", "gmail_draft_id", "created"}` and `status=drafted`.
+1. `Hello <Business> Team,` (or the owner's name if public).
+2. "I was exploring your website and noticed..." with the specific, true observation (or "I came across
+   your <business> and noticed your impressive <n> Google reviews...").
+3. "I thought there could be an opportunity to..." in one sentence.
+4. "At NEXUS by DIL, we build customized <AI assistants / booking systems / websites> that could help
+   <Business> with:" then **4-5 bullets**, each `<b>Short Name:</b> one plain sentence`, written for that
+   business (e.g. Instant FAQ Assistance, Trial Lesson Guidance, Inquiry Capture, Smart Handover).
+5. Optional for AI assistants: "The assistant would use your own verified website content and
+   policies, ensuring customers receive consistent information even outside business hours."
+6. "You can explore a working example here:" (demo) or "You can explore the kind of customized
+   software solutions we build here:" (services page), then the matching link from company.md.
+7. US: "We're **NEXUS by DIL**, a software development team based in India, working remotely with US
+   businesses through email, phone and Google Meet."
+   India: "We're **NEXUS by DIL**, an AI and software development team based in Tamil Nadu, working with
+   businesses across India through phone, WhatsApp and Google Meet."
+8. US: "Would you be available for a quick 15-minute conversation this week? Just reply with a
+   convenient day and time in your local time zone, and we'll send a Google Meet invitation."
+   India: "Would you be available for a quick 15-minute conversation this week? Reply with a convenient
+   time or WhatsApp us directly at +91 7810031787."
+   (Around holidays, say "early next week" or "early in the new year" instead of "this week".)
+9. "Looking forward to hearing from you!"
+10. Sign-off, no personal name: `<b>Team NEXUS by DIL</b>`, +91 7810031787, https://nexusbydil.com, one per line.
+    US leads also get "NEXUS by DIL", then "213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India".
+11. Last line: `If this isn't relevant, simply reply "No" and we won't follow up.`
+
+- No attachments, images or tracking links; max 2 links. Never offer to meet in person, never
+  mention price or that we are cheaper.
+- US leads: American spelling (customize, inquiry, program). Indian leads: customise, enquiry, programme.
+- Never promise something company.md doesn't support, and never invent results or numbers.
+
+Create the draft, check it (rule 1), send it with `send_message`, then store
+`draft` = `{"subject", "body", "gmail_draft_id", "created"}`, `thread_id`, `status=contacted`,
+`contacted_on=<today>`. If sending fails, set `status=drafted` and report it. After the last send,
+check once for bounces (step 2).
 
 For `no_email` leads, write a short WhatsApp/phone opener instead (3 sentences, same
 observation and demo link) in `draft.whatsapp` — the owner can send it by hand.
@@ -264,15 +288,11 @@ git pull --rebase origin main && git push origin HEAD:main
 ```
 (Lead records are always saved on the `main` branch. On a push conflict, pull again and retry once.)
 
-### 8b. Sending tip for US drafts
-US drafts are created in the Indian morning, which is the middle of the night in the US.
-Say in the final message that US drafts are best sent between 6:30 and 9:30 PM IST
-(`us_send_window_ist`, the US morning), or with Gmail's "Schedule send".
-
 ### 9. Final message
 Reply with a short summary the owner can read on their phone:
 - Dashboard link.
-- Drafts waiting in Gmail (count + "open Gmail → Drafts").
+- Emails sent today: first emails, follow-ups and replies (counts), plus any bounces.
+- Drafts left for the owner and why (only the exceptions in rule 1).
 - Replies and what you did with each.
 - Calls in the next 48 hours.
 - LinkedIn: today's post topic (full text is on the dashboard), or the date the next post is due.

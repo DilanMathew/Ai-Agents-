@@ -3,18 +3,18 @@
 A daily marketing agent for NEXUS by DIL. Every morning at 8:30 AM IST a Claude
 cloud session runs the playbook in [AGENT.md](AGENT.md):
 
-1. Checks Gmail: which drafts you sent, who replied, bounces.
-2. Handles replies: books calls on your Google Calendar (with email reminders) and drafts the reply.
-3. Drafts follow-ups for leads with no reply after 4 days (max 2).
+1. Checks Gmail: who replied, bounces, anything left unsent.
+2. Handles replies: books calls on your Google Calendar (with email reminders) and sends the reply.
+3. Sends follow-ups for leads with no reply after 4 days (max 2).
 4. Finds 10 new small-business leads with Google Places. Since 8 Dec 2026 the main market is
    the USA (Houston, Dallas, Atlanta, Charlotte and more); the Tamil Nadu tiers are a fallback.
    Drops big companies, chains and franchises. US emails follow CAN-SPAM (postal address + opt-out).
 5. Scores them (High / Medium / Low) and finds a verified email for each where one exists.
-6. Writes a short, personal email for each and saves it as a **Gmail draft**.
+6. Writes a personal email for each in the owner's bullet-list format and **sends it**.
 7. Publishes the dashboard and saves the lead records to git.
 
-**Nothing is ever sent automatically.** You approve an email by pressing Send in Gmail,
-reject it by deleting the draft. The next run notices either way.
+**Emails are sent automatically** (owner's instruction, 23 Dec 2026). Complaints, legal questions and
+price or contract requests are left as Gmail drafts for you and flagged on the dashboard.
 
 ## Files
 | Path | What it is |
@@ -35,14 +35,11 @@ Score = location (US main cities 40, more US cities 35; Tuticorin 40, nearby 30,
 ## Viewing it every day
 - **Dashboard** (bookmark it, works on phone): https://claude.ai/artifact/3ht1XfgUx1VMYUKdypo9Ts
   Pin it in the claude.ai sidebar for one-tap access.
-- **Gmail → Drafts** in nexusbydil@gmail.com: today's emails, ready to Send.
+- **Gmail → Sent** has everything that went out; **Drafts** in nexusbydil@gmail.com: only the replies that need your decision.
 - **Google Calendar**: booked calls, with email reminders 1 day and 1 hour before.
 - **Claude app notification**: each run ends with a short summary in the scheduled session.
 
-Send US drafts between 6:30 and 9:30 PM IST (the US morning), or use Gmail's Schedule send.
-
-A good 10-minute morning routine: open the dashboard → read "Replies that need you" →
-open Gmail Drafts, edit and send the ones you like, delete the rest → check calls.
+A good 5-minute morning routine: open the dashboard → read "Replies that need you" → check calls.
 
 ## Running by hand
 ```bash
