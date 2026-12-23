@@ -215,6 +215,27 @@
         "callout": "Is the competitor data current?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-23",
+      "status": "draft",
+      "topic": "Discussion: OpenAI launched ChatGPT for Marketing, which drafts whole campaigns. If every shop uses the same AI, will all their marketing sound the same?",
+      "source_title": "OpenAI: Market beyond your means (18 Dec 2026)",
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "text": "If every small business uses the same AI to write its marketing, will they all start to sound the same?\n\nOn 18 December, OpenAI launched ChatGPT for Marketing. It can research your audience, draft briefs, emails and social posts, and help create ads and videos. You show it your brand guidelines and past campaigns, and it connects to tools like Canva and HubSpot. Adweek reports it is on paid plans from Plus upwards, not on Free or Go at launch.\n\nThe upside: an owner with no marketing team can go from one idea to a full campaign draft.\n\nThe catch: many small businesses have no brand guide or past campaigns to show it. With little to learn from, the result is likely to be generic. And someone still has to check every claim before it goes out.\n\nOur view: let AI write the first draft, but keep the stories, photos and promises your own. Customers notice the difference.\n\nThat's the kind of thing we build here at NEXUS by DIL: websites and AI assistants that use your own words and details, for small businesses in India and the USA. Try one: https://nexusbydil.com/demos/business-website/\n\nWould you let AI write your next campaign, or only the first draft? Tell us in the comments.\n\n#AI #SmallBusiness #Marketing #SmallBusinessIndia #NEXUSbyDIL",
+      "first_comment": "Source: OpenAI, 'Market beyond your means' (18 Dec 2026) https://openai.com/index/market-beyond-your-means",
+      "image_idea": "Three identical shop signs in a row, with one hand-painted sign standing out, under 'Will AI make all marketing sound the same?'",
+      "image": {
+        "headline": "Will AI make all marketing sound the same?",
+        "points": [
+          "Show it your brand",
+          "It researches your audience",
+          "It drafts emails and ads",
+          "You check every claim"
+        ],
+        "callout": "No brand guide? Expect generic.",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }

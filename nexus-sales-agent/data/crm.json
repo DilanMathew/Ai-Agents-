@@ -18996,6 +18996,814 @@
         "created": "2026-12-22T08:11+05:30",
         "kind": "first"
       }
+    },
+    "ChIJkbUeMS8ZDTkRUc1wkoY8lnU": {
+      "id": "ChIJkbUeMS8ZDTkRUc1wkoY8lnU",
+      "name": "Cafe AURIKA | Sushant Lok -1, Sector 43",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Cafe",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "C - 14, Block C, Sushant Lok Phase I, Sector 43, Gurugram, Haryana 122009",
+      "phone": "088260 02788",
+      "phone_intl": "+91 88260 02788",
+      "website": "https://aurikacafeggn.lovable.app/",
+      "maps_url": "https://maps.google.com/?cid=8473026297624317265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.3,
+      "reviews": 1074,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "hello@cafeaurika.in"
+        ]
+      },
+      "emails": [
+        "hello@cafeaurika.in"
+      ],
+      "email_source": "Business website contact page (aurikacafeggn.lovable.app/contact)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 1074 Google reviews, 4.3★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Gurugram",
+      "status": "drafted",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Site runs on a lovable.app address; the online menu ends with 'call' or 'Order on WhatsApp', and table bookings are a request form; 1,074 Google reviews (4.3).",
+      "brief": {
+        "what_we_build": "QR menu ordering with a live kitchen board and an AI waiter, on a website with their own address.",
+        "what_is_needed": "Orders from the online menu go by phone call or WhatsApp, and table requests need someone to confirm them. The site also sits on a lovable.app address.",
+        "profit": {
+          "rating": "High",
+          "why": "A busy cafe with several seating areas; ordering, reservations and website could all be one project."
+        },
+        "client_payback": "Fewer orders to take by hand at busy times, and fewer requests missed.",
+        "demand_now": "1,074 Google reviews, open 8 AM to midnight, with indoor, garden and rooftop seating.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy cafe taking orders by call and WhatsApp likely loses time at peak hours."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Their name, menu and branding on it in weeks",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "thread_id": "1a2a0c7307f49984",
+      "draft": {
+        "subject": "Online ordering for Cafe AURIKA",
+        "body": "Hi Cafe AURIKA team,\n\nYour menu is nicely laid out online, but to order from it, a guest still has to call or message you on WhatsApp.\n\nWe could build QR menu ordering for your garden and rooftop tables, with a live kitchen board and an AI waiter that answers menu questions. You can try it like a customer would: https://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, an AI and software team from Tamil Nadu working with businesses across India over phone, WhatsApp and Google Meet.\n\nWould a 15-minute call this week work? Reply with a time that suits you, or WhatsApp me on +91 7810031787.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r5548958159374008255",
+        "created": "2026-12-23T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJTauKHNIjDTkRdRSebNEdgbo": {
+      "id": "ChIJTauKHNIjDTkRdRSebNEdgbo",
+      "name": "Greedy's Cafe, Sec 62, Gurgaon",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Cafe",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Unit No- 2&3, Good Earth Trade Tower, Golf Course Extension Road, Sector 62, Gurugram, Haryana 122098",
+      "phone": "083779 07900",
+      "phone_intl": "+91 83779 07900",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=13439055548357940341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 268,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 268 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "No published email found; WhatsApp opener saved for owner"
+        }
+      ],
+      "insight": "268 Google reviews (4.8) and no website on the Google listing; cafe in Good Earth Trade Tower, Sector 62.",
+      "brief": {
+        "what_we_build": "A cafe website with menu, QR ordering and a live kitchen board.",
+        "what_is_needed": "No website on the Google listing, so people searching cannot see a menu from the cafe itself.",
+        "profit": {
+          "rating": "High",
+          "why": "First website plus ordering, with room to add an AI waiter later."
+        },
+        "client_payback": "Office visitors nearby can check the menu and order without waiting for staff.",
+        "demand_now": "268 reviews at 4.8, in a commercial tower.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Lunch-hour customers likely choose from what they can see online."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Their name, menu and branding on it in weeks",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Greedy's Cafe, this is NEXUS by DIL, an AI and software team. You have 268 Google reviews at 4.8 stars, but your Google listing has no website where people can see your menu. We build cafe websites with QR menu ordering and a live kitchen board, and you can try one here: https://nexusbydil.com/demos/restaurant/ Would a 15-minute call this week suit you?",
+        "created": "2026-12-23T08:11+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJW6c948gZDTkRIwe__Ae-SZo": {
+      "id": "ChIJW6c948gZDTkRIwe__Ae-SZo",
+      "name": "The Fitness Studio",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Gym",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "2nd & 3rd floor, Ch. Dharamvir Katariya tower, Round About, near by Sec 5, Block E, Ashok Vihar, Gurgaon Rural, Gurugram, Haryana 122001",
+      "phone": "099536 61335",
+      "phone_intl": "+91 99536 61335",
+      "website": "https://www.instagram.com/thefitnessstudioggn?igsh=czR2N3p4aHEyOGx3",
+      "maps_url": "https://maps.google.com/?cid=11117626096655206179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 134,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Only a social/directory page, no website",
+        "Busy: 134 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "fitness studio in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "No published email found; WhatsApp opener saved for owner"
+        }
+      ],
+      "insight": "134 Google reviews (4.9); the Google listing links to an Instagram page, no website.",
+      "brief": {
+        "what_we_build": "A gym website with class booking, phone-number check-in and renewal reminders.",
+        "what_is_needed": "The listing points to Instagram only, so there is no place to join or book.",
+        "profit": {
+          "rating": "High",
+          "why": "Website plus a member system is a good-sized build with likely follow-on work."
+        },
+        "client_payback": "Fewer missed renewals and less register work at the front desk.",
+        "demand_now": "134 reviews at 4.9, on two floors.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Memberships and renewals are likely tracked by hand."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit website text themselves",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi The Fitness Studio, this is NEXUS by DIL, an AI and software team. You have 134 Google reviews at 4.9 stars, but your Google listing links only to Instagram. We build gym websites with class booking, phone-number check-in and renewal reminders, and you can try one here: https://nexusbydil.com/demos/gym/ Would a 15-minute call this week suit you?",
+        "created": "2026-12-23T08:11+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJyR9BpYYiDTkR-8WmNSfFGaE": {
+      "id": "ChIJyR9BpYYiDTkR-8WmNSfFGaE",
+      "name": "Fitness Studio",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Fitness center",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "D-48, market, near D-Block, South City II, Sector 49, Gurugram, Haryana 122018",
+      "phone": "099997 26171",
+      "phone_intl": "+91 99997 26171",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=11608526286718682619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.3,
+      "reviews": 102,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 102 Google reviews, 4.3★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "fitness studio in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "No published email found; WhatsApp opener saved for owner"
+        }
+      ],
+      "insight": "102 Google reviews (4.3) and no website on the Google listing; gym in the D-Block market, South City II, Sector 49.",
+      "brief": {
+        "what_we_build": "A gym website with timings, class booking, check-in and renewal reminders.",
+        "what_is_needed": "No website on the Google listing for timings, plans or joining.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A useful first website and member system for a neighbourhood gym."
+        },
+        "client_payback": "Enquiries can be answered online and renewals are followed up on time.",
+        "demand_now": "102 reviews in a busy residential market.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "People comparing nearby gyms currently find no page from the gym itself."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit website text themselves",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Fitness Studio, this is NEXUS by DIL, an AI and software team. Your South City II gym has 102 Google reviews, but no website on its Google listing for people to see timings or join. We build gym websites with class booking, check-in and renewal reminders, and you can try one here: https://nexusbydil.com/demos/gym/ Would a 15-minute call this week suit you?",
+        "created": "2026-12-23T08:11+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJGfyrSqUjDTkRSD_sGryQIt8": {
+      "id": "ChIJGfyrSqUjDTkRSD_sGryQIt8",
+      "name": "Gurgaon Developers : Property Dealer Golf Course Extension Road",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Consultant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Urban Shopping Complex, C - 1121, Golf Course Ext Rd, Sector 62, Gurugram, Haryana 122098",
+      "phone": "098108 19095",
+      "phone_intl": "+91 98108 19095",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16078572757246033736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 108,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 108 Google reviews, 5★"
+      ],
+      "found_by": "builders and developers in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "No published email found; WhatsApp opener saved for owner"
+        }
+      ],
+      "insight": "108 Google reviews (5.0) and no website on the Google listing; property dealer on Golf Course Extension Road, Sector 62.",
+      "brief": {
+        "what_we_build": "A property website with listings, EMI calculator, site-visit booking and a leads pipeline.",
+        "what_is_needed": "No website on the Google listing, so buyers cannot browse properties.",
+        "profit": {
+          "rating": "High",
+          "why": "Listings plus a leads pipeline is a solid build with likely follow-on work."
+        },
+        "client_payback": "Buyer enquiries stay in one place and site visits are easier to arrange.",
+        "demand_now": "108 reviews at 5.0 on a busy property corridor.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Buyers usually shortlist online before calling a dealer."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "Owner can edit website text themselves",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Gurgaon Developers, this is NEXUS by DIL, an AI and software team. You have 108 Google reviews at 5 stars, but no website on your Google listing where buyers can see your properties. We build property sites with listings, an EMI calculator and site-visit booking, and you can try one here: https://nexusbydil.com/demos/real-estate/ Would a 15-minute call this week suit you?",
+        "created": "2026-12-23T08:11+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJS6tLW6idVogR-gWygIaWgKo": {
+      "id": "ChIJS6tLW6idVogR-gWygIaWgKo",
+      "name": "Musicians In Motion",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "6303 Carmel Rd #106, Charlotte, NC 28226",
+      "phone": "(704) 315-5261",
+      "phone_intl": "+1 704-315-5261",
+      "website": "https://www.musiciansinmotion.com/",
+      "maps_url": "https://maps.google.com/?cid=12285985287895647738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 154,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@musiciansinmotion.com"
+        ]
+      },
+      "emails": [
+        "info@musiciansinmotion.com"
+      ],
+      "email_source": "Business website header (musiciansinmotion.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 154 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "music school in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Private, group and in-home lessons from Charlotte and Waxhaw; the 'Get started' step is an inquiry form, not a lesson time; 154 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Trial lesson booking by instrument, location and open time, with an inquiry tracker for the office.",
+        "what_is_needed": "New families fill in a form or call, then wait for the team to find a time.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused custom tool, with possible follow-on for scheduling across both locations."
+        },
+        "client_payback": "Less back-and-forth to place a new student, and fewer inquiries going cold.",
+        "demand_now": "154 reviews at 4.9 and two locations plus in-home lessons.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Matching teachers, instruments and locations is likely done by hand."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "thread_id": "1a2a0c732a44bb5b",
+      "draft": {
+        "subject": "Trial lesson booking for Musicians In Motion",
+        "body": "Hi Musicians In Motion team,\n\nYou teach private, group and in-home lessons from Charlotte and Waxhaw, and the \"Get started\" step on your site is a form that someone on your team then has to follow up.\n\nWe could build a booking page where families pick the instrument, location and an open trial time, with every inquiry tracked in one simple admin screen. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-2689902967693256098",
+        "created": "2026-12-23T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJPct4i2KfVogRl7k6NP9-Nss": {
+      "id": "ChIJPct4i2KfVogRl7k6NP9-Nss",
+      "name": "GreenWorx180",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "6425 Bannington Rd Unit A, Charlotte, NC 28226",
+      "phone": "(704) 728-1255",
+      "phone_intl": "+1 704-728-1255",
+      "website": "https://www.greenworx180.us/",
+      "maps_url": "https://maps.google.com/?cid=14643030872999770519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 296,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "brett@greenworx180.us"
+        ]
+      },
+      "emails": [
+        "brett@greenworx180.us"
+      ],
+      "email_source": "Business website contact page (greenworx180.us/contact)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 296 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "landscaping company in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Wide service list (design, drainage, hardscape, turf, lighting) across NC and SC; quotes are requested by call, text, email or web form; 296 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A quote and job tracker with photos, addresses, status and follow-up reminders.",
+        "what_is_needed": "Requests arrive by call, text, email and web form, so they likely end up in different places.",
+        "profit": {
+          "rating": "High",
+          "why": "Many services and a wide area; a tracker can grow into scheduling and invoicing."
+        },
+        "client_payback": "Fewer quote requests forgotten and faster replies to homeowners.",
+        "demand_now": "296 reviews at 4.9 and service pages for many Charlotte neighborhoods.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Each missed quote request can be a lost project."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Homeowners can upload yard photos with their request (proposal idea)"
+        ]
+      },
+      "thread_id": "1a2a0c73515bae62",
+      "draft": {
+        "subject": "Tracking quote requests at GreenWorx180",
+        "body": "Hi Brett,\n\nGreenWorx180 covers everything from drainage to turf and lighting across the Charlotte area, and quote requests can reach you by call, text, email or your web form.\n\nWe could build a simple quote tracker that puts every request in one list with photos, address, status and follow-up reminders, so none slips through in the busy season. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r9114529265939354821",
+        "created": "2026-12-23T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJKbcJBoicVogRs2_4u6OEhiQ": {
+      "id": "ChIJKbcJBoicVogRs2_4u6OEhiQ",
+      "name": "Top Martial Arts Charlotte (TMA Charlotte) - Brazilian Jiu Jitsu",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "563-565 N Polk St, Pineville, NC 28134",
+      "phone": "(803) 701-9801",
+      "phone_intl": "+1 803-701-9801",
+      "website": "http://tmacharlotte.com/",
+      "maps_url": "https://maps.google.com/?cid=2631936871012790195&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 69,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "topmartialarts.hq@gmail.com"
+        ]
+      },
+      "emails": [
+        "topmartialarts.hq@gmail.com"
+      ],
+      "email_source": "Business website contact section (tmacharlotte.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 69 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "martial arts school in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Full weekly timetable on the site, but the free trial is a contact form, and class changes are posted on Facebook or Instagram; 69 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Class and trial booking with phone-number check-in, renewal reminders and a live schedule.",
+        "what_is_needed": "Trials start with a form and a call back, and class changes are only on social pages.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A good fit for our gym demo, and there are sister gyms in Mint Hill and Rock Hill."
+        },
+        "client_payback": "More trial visitors turn up to a class they picked, with less messaging.",
+        "demand_now": "A packed timetable of kids and adult classes and a 5.0 rating.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A large timetable is hard to run by form and social posts."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "thread_id": "1a2a0c736814ff7a",
+      "draft": {
+        "subject": "Class booking for TMA Charlotte",
+        "body": "Hi TMA Charlotte team,\n\nYour site has a full weekly timetable, but the free trial is a contact form, and schedule changes are posted on Facebook or Instagram.\n\nWe could build a page where new students book a specific trial class, members check in with their phone number, and schedule changes show up in one place. You can try it like a member would: https://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r8145261130552788692",
+        "created": "2026-12-23T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ03dtc1SeVogR3wblgJCzSRs": {
+      "id": "ChIJ03dtc1SeVogR3wblgJCzSRs",
+      "name": "Tyme Day Spa",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Spa",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "402 W Trade St Ste 102, Charlotte, NC 28202",
+      "phone": "(704) 621-2070",
+      "phone_intl": "+1 704-621-2070",
+      "website": "https://www.tymedayspa.com/",
+      "maps_url": "https://maps.google.com/?cid=1966300145543087839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 925,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@tymedayspa.com"
+        ]
+      },
+      "emails": [
+        "info@tymedayspa.com"
+      ],
+      "email_source": "Business website header (tymedayspa.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 925 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "day spa in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Two Uptown Charlotte booking locations, plus memberships, gift cards, monthly specials and corporate mobile services on the site; 925 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers service, membership and parking questions and sends guests to the right booking page.",
+        "what_is_needed": "A wide menu across two locations likely means many repeat questions by phone and text.",
+        "profit": {
+          "rating": "Medium",
+          "why": "They already have booking, so this is an add-on rather than a full build."
+        },
+        "client_payback": "Less time on repeat questions, and guests get answers after hours.",
+        "demand_now": "925 reviews at 4.8 and open seven days.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Booking works already; this helps guests choose."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "thread_id": "1a2a0c7374e4be38",
+      "draft": {
+        "subject": "Answering guest questions at Tyme Day Spa",
+        "body": "Hi Tyme Day Spa team,\n\nBetween massages, custom facials, memberships, gift cards, monthly specials and two Uptown locations, your guests have a lot to choose from.\n\nWe could build an AI assistant for your site that answers questions using your own service details, day or night, and points each guest to the right booking page. If you ever want booking and staff calendars in one place too, you can try our demo: https://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r-4477078136091565030",
+        "created": "2026-12-23T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ351pB-InVIgRJAx2cSO_b_k": {
+      "id": "ChIJ351pB-InVIgRJAx2cSO_b_k",
+      "name": "OnStage School of Music - The Fountains",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "8129 Ardrey Kell Rd, Charlotte, NC 28277",
+      "phone": "(980) 372-7071",
+      "phone_intl": "+1 980-372-7071",
+      "website": "https://onstageschoolofmusic.com/?utm_source=gbp&utm_medium=organic&utm_campaign=listing&utm_content=fountains",
+      "maps_url": "https://maps.google.com/?cid=17973794796807261220&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 331,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@onstageschoolofmusic.com"
+        ]
+      },
+      "emails": [
+        "info@onstageschoolofmusic.com"
+      ],
+      "email_source": "Business website footer (onstageschoolofmusic.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 331 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "music school in Charlotte, NC",
+      "status": "drafted",
+      "added_on": "2026-12-23",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-23T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-23T08:12+05:30",
+          "event": "First email drafted in Gmail (owner to send)"
+        }
+      ],
+      "insight": "Long FAQ page covering trials, rescheduling, billing and closures, and four locations listed on the site; 331 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers parents' questions from the school's own policies and guides them to trial booking.",
+        "what_is_needed": "Policies are spread over long FAQ and policy pages, so staff likely answer the same questions often.",
+        "profit": {
+          "rating": "Medium",
+          "why": "They already have booking and student software, so this is a focused add-on."
+        },
+        "client_payback": "Less front-desk time on repeat questions, and quicker answers for new families.",
+        "demand_now": "331 reviews at 4.9 and four locations listed.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The basics work already; this saves staff time."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "thread_id": "1a2a0c739f2cfcce",
+      "draft": {
+        "subject": "An AI assistant for OnStage parents",
+        "body": "Hi OnStage School of Music team,\n\nYour FAQ page covers a lot, from trial lessons and rescheduling to billing and weather closures, across four locations.\n\nWe could build an AI assistant that answers those questions for parents right away, using only your own policies, and then guides them to your trial lesson page. Anything it can't answer goes to your team. Here is the kind of work we do: https://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a small software team that works remotely with US businesses over email, phone and Google Meet.\n\nWould a 15-minute call this week work? Just reply with a day and time (your time) and I'll send a Google Meet link.\n\nTeam NEXUS by DIL\n+91 7810031787 · https://nexusbydil.com\nNEXUS by DIL, 213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, just reply 'no' and I won't write again.",
+        "gmail_draft_id": "r757103989610044262",
+        "created": "2026-12-23T08:12+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -19231,7 +20039,17 @@
     "barber shop in Charlotte, NC": "2026-12-22",
     "bakery in Charlotte, NC": "2026-12-22",
     "pilates studio in Charlotte, NC": "2026-12-22",
-    "florist in Charlotte, NC": "2026-12-22"
+    "florist in Charlotte, NC": "2026-12-22",
+    "spa in Gurugram": "2026-12-23",
+    "cafe in Gurugram": "2026-12-23",
+    "fitness studio in Gurugram": "2026-12-23",
+    "handloom store in Gurugram": "2026-12-23",
+    "builders and developers in Gurugram": "2026-12-23",
+    "music school in Charlotte, NC": "2026-12-23",
+    "landscaping company in Charlotte, NC": "2026-12-23",
+    "med spa in Charlotte, NC": "2026-12-23",
+    "day spa in Charlotte, NC": "2026-12-23",
+    "martial arts school in Charlotte, NC": "2026-12-23"
   },
   "runs": [
     {
@@ -19302,6 +20120,9 @@
     },
     {
       "at": "2026-12-22T08:06+05:30"
+    },
+    {
+      "at": "2026-12-23T08:06+05:30"
     }
   ]
 }
