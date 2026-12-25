@@ -21086,6 +21086,812 @@
         "created": "2026-12-24T08:10+05:30",
         "kind": "whatsapp"
       }
+    },
+    "ChIJAzBZHHkXDTkRhLjaIJh9Fds": {
+      "id": "ChIJAzBZHHkXDTkRhLjaIJh9Fds",
+      "name": "Happy Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Plot No 344, near ESIC HOSPITAL, FG Colony, Phase II, Feroz Gandhi Colony, Sector 9, Gurugram, Haryana 122001",
+      "phone": "098918 51632",
+      "phone_intl": "+91 98918 51632",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=15786662161156847748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1270,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 1270 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "1,270 Google reviews (4.9) and no website on the Google listing.",
+      "brief": {
+        "what_we_build": "A mobile-friendly website with lesson booking by course and time slot, plus an enquiry list.",
+        "what_is_needed": "No website on the Google listing, so learners cannot see courses or book a slot online.",
+        "profit": {
+          "rating": "High",
+          "why": "First website plus a booking system, with likely follow-on work for instructor scheduling."
+        },
+        "client_payback": "Fewer calls to answer by hand and fewer lesson enquiries lost.",
+        "demand_now": "1,270 Google reviews at 4.9 show a very busy listing.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Lessons run on time slots, which are likely arranged by phone."
+        },
+        "premium": [
+          "Try the working business website demo before paying anything",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Happy Driving School, this is NEXUS by DIL, an AI and software team. You have 1,270 Google reviews at 4.9 stars, but no website on your Google listing where learners can see your courses or book a lesson slot. We build websites with online booking, and you can try a sample here: https://nexusbydil.com/demos/business-website/ Would a 15-minute call early next week suit you?",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJSRpcByEZDTkRPdklljrjwFI": {
+      "id": "ChIJSRpcByEZDTkRPdklljrjwFI",
+      "name": "Jaiswal Motor Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1027, Maruti Vihar, Chakkarpur, Gurugram, Haryana 122002",
+      "phone": "099711 36548",
+      "phone_intl": "+91 99711 36548",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=5963015747405207869&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 795,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 795 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "795 Google reviews (4.9) and no website on the Google listing.",
+      "brief": {
+        "what_we_build": "A simple website with course details, lesson slot booking and an enquiry inbox.",
+        "what_is_needed": "No website on the Google listing for courses, timings or bookings.",
+        "profit": {
+          "rating": "High",
+          "why": "First website plus booking, with room for learner progress tracking later (likely)."
+        },
+        "client_payback": "Less time on repeat questions by phone and clearer lesson schedules.",
+        "demand_now": "795 Google reviews at 4.9.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "New learners likely compare schools online before they call."
+        },
+        "premium": [
+          "Try the working business website demo before paying anything",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hi Jaiswal Motor Driving School, this is NEXUS by DIL, an AI and software team. You have 795 Google reviews at 4.9 stars, but no website on your Google listing with your courses, timings or a way to book. We build simple websites with online booking and an enquiry inbox, and you can try a sample here: https://nexusbydil.com/demos/business-website/ Would a 15-minute call early next week suit you?",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "whatsapp"
+      }
+    },
+    "ChIJz9NkyGBZGjkRhyteYZtP0WA": {
+      "id": "ChIJz9NkyGBZGjkRhyteYZtP0WA",
+      "name": "Spade® Events",
+      "segment": "services",
+      "demo": "website",
+      "category": "travel agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1770, near hudda market, Huda Colony, Sector 46, Gurugram, Haryana 122003",
+      "phone": "099717 76358",
+      "phone_intl": "+91 99717 76358",
+      "website": "https://www.spadeems.com/",
+      "maps_url": "https://maps.google.com/?cid=6976444826545695623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 995,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "info@spadeems.com"
+        ]
+      },
+      "emails": [
+        "info@spadeems.com"
+      ],
+      "email_source": "Business website contact page (spadeems.com/contact)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 995 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event management in Gurugram",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Corporate events, gifting and weddings all lead to one general message form (name, email, phone, message); 995 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "An event enquiry system: guided brief form, enquiry pipeline and follow-up reminders.",
+        "what_is_needed": "Corporate events, gifting and weddings share one general message form, so event details have to be collected afterwards.",
+        "profit": {
+          "rating": "High",
+          "why": "Custom enquiry and event tracking tool, with likely follow-on work for vendors and event tasks."
+        },
+        "client_payback": "Less back-and-forth to collect a brief and fewer enquiries slipping through.",
+        "demand_now": "995 Google reviews at 4.9 across several services.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Each event has many details, and the current form captures only a message."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Event enquiry tracking for Spade Events",
+        "body": "Hello Spade Events Team,\n\nI was exploring your website and noticed that corporate events, gifting and weddings all lead to one general form with name, email, phone and a message.\n\nI thought there could be an opportunity to collect the full event brief upfront and keep every enquiry organised in one place.\n\nAt NEXUS by DIL, we build customised enquiry and event management systems that could help Spade Events with:\n\n• Guided Event Brief: Ask for event type, date, city and guest count in a few quick steps.\n• Enquiry Pipeline: See every corporate, gifting and wedding enquiry by status and event date.\n• Follow-up Reminders: Know which clients are waiting for a proposal or a call back.\n• Event Task Lists: Track vendors, venues and to-dos for each confirmed event.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJUTznFZkZDTkRHMolur0v2JU": {
+      "id": "ChIJUTznFZkZDTkRHMolur0v2JU",
+      "name": "Arya Power Yoga Academy",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Yoga studio",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "D-2/3, DLF Exclusive Floors, Society, DLF Phase 5, Sector 53, Gurugram, Haryana 122009",
+      "phone": "098997 21379",
+      "phone_intl": "+91 98997 21379",
+      "website": "http://www.aryapoweryogaacademy.com/",
+      "maps_url": "https://maps.google.com/?cid=10797432598539127324&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 235,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "aryapoweryoga@gmail.com"
+        ]
+      },
+      "emails": [
+        "aryapoweryoga@gmail.com"
+      ],
+      "email_source": "Business website contact page (aryapoweryogaacademy.com/contact-us)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 235 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "yoga studio in Gurugram",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Home page still features a retreat dated 30 January to 3 February 2024 under \"Recent Events\"; several centres in Gurugram and Delhi; 235 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Class and retreat booking across centres, with check-in and renewal reminders.",
+        "what_is_needed": "The home page still features a January 2024 retreat, and students must choose between several centres and class styles.",
+        "profit": {
+          "rating": "High",
+          "why": "Multi-centre class booking, likely with teacher training and retreat registration as follow-on work."
+        },
+        "client_payback": "Less time answering timing questions and fewer missed renewals.",
+        "demand_now": "Several centres, many class styles and 235 Google reviews at 4.9.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Schedules across several centres are hard to manage by phone and email."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Class booking for Arya Power Yoga Academy",
+        "body": "Hello Arya Power Yoga Academy Team,\n\nI was exploring your website and noticed that you run several centres across Gurugram and Delhi, while the retreat featured on your home page is from January 2024.\n\nI thought there could be an opportunity to give students one up-to-date place to find and book classes, retreats and teacher training.\n\nAt NEXUS by DIL, we build customised class booking systems that could help Arya Power Yoga Academy with:\n\n• Centre-wise Class Booking: Let students pick a centre, class style and time slot.\n• Retreat and Training Registration: Publish upcoming programmes and collect registrations online.\n• Quick Check-in: Mark attendance with just a phone number.\n• Renewal Reminders: Remind members before their plan ends.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ4arWMFQXDTkR-oV4gAy-1PE": {
+      "id": "ChIJ4arWMFQXDTkR-oV4gAy-1PE",
+      "name": "The Yoga Studio by Ritu",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Yoga studio",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "457, Surya Vihar, Sector 9A, Gurugram, Haryana 122001",
+      "phone": "097116 37511",
+      "phone_intl": "+91 97116 37511",
+      "website": "http://www.theyogastudiobyritu.com/",
+      "maps_url": "https://maps.google.com/?cid=17425761819107558906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 208,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2025,
+        "emails": [
+          "theyogastudio.ritu@gmail.com"
+        ]
+      },
+      "emails": [
+        "theyogastudio.ritu@gmail.com"
+      ],
+      "email_source": "Business website contact page (theyogastudiobyritu.com/contact-us)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 208 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "yoga studio in Gurugram",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Time table page lists class times for India (IST) and Australia (AEST) but has no booking option; 208 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online class booking with time-zone aware schedules, private session requests and renewal reminders.",
+        "what_is_needed": "The time table lists class times in two time zones, but students cannot reserve a place from it.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused booking build, with likely follow-on work for memberships."
+        },
+        "client_payback": "Fewer messages about timings and places, and clearer class lists.",
+        "demand_now": "208 Google reviews at 5.0, with live Zoom and in-person classes in two countries.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Two time zones and several class types are hard to manage by message."
+        },
+        "premium": [
+          "Try a working demo for their business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team, easy to reach on phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online class booking for The Yoga Studio",
+        "body": "Hello The Yoga Studio by Ritu Team,\n\nI was exploring your website and noticed that your time table lists classes in both Indian and Australian time, but students can't reserve a place from that page.\n\nI thought there could be an opportunity to turn your time table into a simple online booking page.\n\nAt NEXUS by DIL, we build customised class booking systems that could help The Yoga Studio by Ritu with:\n\n• Online Class Booking: Let students reserve a studio or Zoom class in a few taps.\n• Time Zone Display: Show each student class times in their own time zone.\n• Private Session Requests: Collect preferred times and goals for one-on-one sessions.\n• Renewal Reminders: Remind students before their plan ends.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJMzm4UCcDVIgRwJyqyBxNCBc": {
+      "id": "ChIJMzm4UCcDVIgRwJyqyBxNCBc",
+      "name": "Lavish Events Charlotte",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "9681 Colts Neck Ln, Concord, NC 28027",
+      "phone": "(703) 973-3267",
+      "phone_intl": "+1 703-973-3267",
+      "website": "https://www.lavisheventscharlotte.com/",
+      "maps_url": "https://maps.google.com/?cid=1659661248707075264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 24,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "mohana.gummadi@gmail.com"
+        ]
+      },
+      "emails": [
+        "mohana.gummadi@gmail.com"
+      ],
+      "email_source": "Business website contact page (lavisheventscharlotte.com/contact)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event planner in Charlotte, NC",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Home page shows \"Website in Construction\" several times and the gallery page has \"Lorem ipsum\" text; 24 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "A finished business website with a real event gallery and a guided inquiry form.",
+        "what_is_needed": "The home page shows \"Website in Construction\" and the gallery has placeholder text.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A small website build, with an inquiry tracker as likely follow-on work."
+        },
+        "client_payback": "Visitors see real work and can send event details instead of leaving.",
+        "demand_now": "24 Google reviews at 5.0, while the site is visibly unfinished.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "The website is the first thing couples and hosts see, and it is not finished."
+        },
+        "premium": [
+          "Try the working business website demo before paying anything",
+          "The owner can edit the text",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Finishing the Lavish Events Charlotte website",
+        "body": "Hello Lavish Events Charlotte Team,\n\nI was exploring your website and noticed that the home page still shows \"Website in Construction\" in several places, and the gallery page has \"Lorem ipsum\" placeholder text.\n\nI thought there could be an opportunity to finish the site so it reflects the 5-star reviews you have on Google.\n\nAt NEXUS by DIL, we build customized websites that could help Lavish Events with:\n\n• Event Gallery: Show your real setups, organized by event type.\n• Service Pages: Explain what you offer in clear, simple words.\n• Guided Inquiry Form: Collect the date, venue, guest count and theme in one step.\n• Mobile-Friendly Design: Look polished on the phones your clients use.\n• Easy Editing: Update your own text whenever you need to.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJnejvPoGeVogRHUMeYHrr46s": {
+      "id": "ChIJnejvPoGeVogRHUMeYHrr46s",
+      "name": "Sarah Elizabeth Events",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3220 Wamath Dr, Charlotte, NC 28210",
+      "phone": "(843) 324-8810",
+      "phone_intl": "+1 843-324-8810",
+      "website": "http://www.sarahelizabethevents.com/",
+      "maps_url": "https://maps.google.com/?cid=12386002311030129437&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 37,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "sarahbeth@sarahelizabethevents.com"
+        ]
+      },
+      "emails": [
+        "sarahbeth@sarahelizabethevents.com"
+      ],
+      "email_source": "Business website, contact link (sarahelizabethevents.com)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event planner in Charlotte, NC",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Services page asks couples to get in touch to schedule a consultation, but the contact page shows only a phone number and Instagram, with no form; 37 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online consultation booking with a short wedding questionnaire and an inquiry tracker.",
+        "what_is_needed": "Couples are asked to schedule a consultation, but the contact page has no form or calendar.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused booking and inquiry build, with a client planning portal as likely follow-on work."
+        },
+        "client_payback": "Fewer lost inquiries and better details before the first call.",
+        "demand_now": "37 Google reviews at 5.0 and a strong portfolio of venues.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Couples browsing in the evening have no way to send details from the site."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Consultation booking for Sarah Elizabeth Events",
+        "body": "Hello Sarah Elizabeth Events Team,\n\nI was exploring your website and noticed that couples are invited to schedule a consultation, but the contact page shows only a phone number and Instagram, with no inquiry form.\n\nI thought there could be an opportunity to let couples share their plans and request a consultation right from your website.\n\nAt NEXUS by DIL, we build customized inquiry and booking systems that could help Sarah Elizabeth Events with:\n\n• Consultation Booking: Let couples request a time that fits your calendar.\n• Wedding Questionnaire: Collect the date, venue, guest count and style before the first call.\n• Inquiry Tracking: See every couple by date and status in one place.\n• Follow-up Reminders: Know who is still waiting to hear from you.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJj9ZYg5kEVIgRyG8y6oV9Gdw": {
+      "id": "ChIJj9ZYg5kEVIgRyG8y6oV9Gdw",
+      "name": "Fiv5 Star Cleaning",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "7035 Haines Mill Road, Charlotte, NC 28273",
+      "phone": "(704) 299-9000",
+      "phone_intl": "+1 704-299-9000",
+      "website": "https://fiv5starhousecleaning.com/",
+      "maps_url": "https://maps.google.com/?cid=15859845576875208648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1023,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "fiv5starcleaning@gmail.com"
+        ]
+      },
+      "emails": [
+        "fiv5starcleaning@gmail.com"
+      ],
+      "email_source": "Business website contact page (fiv5starhousecleaning.com/contact-fiv5-star-cleaning)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 1023 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cleaning service in Charlotte, NC",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Free estimate form collects address, bedrooms, bathrooms and square footage to arrange an estimate at the home; 1,023 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Online estimate-visit booking, a job calendar and an inquiry tracker.",
+        "what_is_needed": "The estimate form collects detailed home information, but the visit itself has to be arranged afterwards (likely by phone).",
+        "profit": {
+          "rating": "High",
+          "why": "Booking plus job scheduling for a busy service, with likely follow-on work for recurring cleans."
+        },
+        "client_payback": "Less phone time arranging visits and fewer estimates that go cold.",
+        "demand_now": "1,023 Google reviews at 4.9 and a long list of services.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "High demand makes manual scheduling harder."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Estimate booking for Fiv5 Star Cleaning",
+        "body": "Hello Fiv5 Star Cleaning Team,\n\nI was exploring your website and noticed that your free estimate form already collects the address, rooms and square footage before an estimate at the home.\n\nI thought there could be an opportunity to turn that request into a booked visit without extra calls.\n\nAt NEXUS by DIL, we build customized booking systems that could help Fiv5 Star Cleaning with:\n\n• Estimate Visit Booking: Let homeowners choose an open time as they send the form.\n• Recurring Clean Scheduling: Keep weekly and monthly cleans on one calendar.\n• Request Tracking: See every estimate by status, from new to booked.\n• Follow-up Reminders: Know which estimates still need a reply.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ1T7rJk6dVogRI-WxuFMV5xg": {
+      "id": "ChIJ1T7rJk6dVogRI-WxuFMV5xg",
+      "name": "Amanda’s Maid Cleaning Services",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "6675 Cow Hollow Dr, Charlotte, NC 28226",
+      "phone": "(980) 317-8020",
+      "phone_intl": "+1 980-317-8020",
+      "website": "https://amandasmaid.com/",
+      "maps_url": "https://maps.google.com/?cid=1794426425855567139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1055,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "contact@sales.amandasmaid.com"
+        ]
+      },
+      "emails": [
+        "contact@sales.amandasmaid.com"
+      ],
+      "email_source": "Business website contact page (amandasmaid.com/contact-us)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 1055 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cleaning service in Charlotte, NC",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Quote form promises a reply in under 10 minutes during office hours, Mon-Fri 8 AM to 5 PM; 1,055 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers cleaning questions and captures quote requests after hours, with a handover list for the team.",
+        "what_is_needed": "Fast replies are promised for weekday office hours; evening and weekend visitors likely wait.",
+        "profit": {
+          "rating": "High",
+          "why": "AI assistant for a busy business, with quote tracking as likely follow-on work."
+        },
+        "client_payback": "Fewer evening and weekend inquiries lost to another cleaner.",
+        "demand_now": "1,055 Google reviews at 4.9 and a promise of quick replies.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The quote form already works; this extends it beyond office hours."
+        },
+        "premium": [
+          "The free \"3 AI ideas\" tool on our home page",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "After-hours inquiries for Amanda's Maid",
+        "body": "Hello Amanda's Maid Team,\n\nI was exploring your website and noticed that you promise a reply to quote requests in less than 10 minutes during office hours, Monday to Friday, 8 AM to 5 PM.\n\nI thought there could be an opportunity to give evening and weekend visitors a quick answer too.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Amanda's Maid with:\n\n• Instant FAQ Assistance: Answer questions about regular, deep and move-out cleaning at any hour.\n• Service Guidance: Help visitors choose the right type of cleaning for their home.\n• Quote Request Capture: Collect the ZIP code, square footage and preferred time.\n• Smart Handover: Pass each conversation to your team, ready for the next morning.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ416DEmOfVogRexwEJPnMf9o": {
+      "id": "ChIJ416DEmOfVogRexwEJPnMf9o",
+      "name": "CJS Cleaning Solutions of Charlotte",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Charlotte, NC",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4904 Park Rd, Charlotte, NC 28209",
+      "phone": "(704) 253-8647",
+      "phone_intl": "+1 704-253-8647",
+      "website": "https://cjscleaners.com/service-areas/cleaning-services-charlotte-nc",
+      "maps_url": "https://maps.google.com/?cid=15744528192733715579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 62,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@cjscleaners.com"
+        ]
+      },
+      "emails": [
+        "contact@cjscleaners.com"
+      ],
+      "email_source": "Business website contact page (cjscleaners.com/contact)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 62 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cleaning service in Charlotte, NC",
+      "status": "new",
+      "added_on": "2026-12-25",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-25T08:11+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Quote page offers 13 service types across the Triangle and Charlotte, with free quotes sent the same day; 62 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "An AI assistant that guides visitors to the right cleaning service and collects complete quote details.",
+        "what_is_needed": "Visitors choose between 13 service types on the quote form, with no guidance on which one fits.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused AI assistant, with quote tracking by area as likely follow-on work."
+        },
+        "client_payback": "More complete quote requests and less time asking for missing details.",
+        "demand_now": "62 Google reviews at 5.0 and service across two metro areas.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The quote form and phone line already work well; this adds guidance and organization."
+        },
+        "premium": [
+          "The free \"3 AI ideas\" tool on our home page",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Service guidance for CJS Cleaning Solutions",
+        "body": "Hello CJS Cleaning Solutions Team,\n\nI was exploring your website and noticed that your quote form offers 13 service types across the Triangle and Charlotte, with free quotes sent the same day.\n\nI thought there could be an opportunity to help visitors choose the right service and send you complete details the first time.\n\nAt NEXUS by DIL, we build customized AI assistants that could help CJS Cleaning Solutions with:\n\n• Service Guidance: Help visitors pick between standard, deep, move-out and other cleanings.\n• Instant FAQ Assistance: Answer common questions about your services and areas.\n• Complete Quote Requests: Collect the city, home size and preferred dates in one conversation.\n• Smart Handover: Send your team a clear summary for each quote.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-25T08:11+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -21336,7 +22142,17 @@
     "car service centre in Gurugram": "2026-12-24",
     "physiotherapy clinic in Gurugram": "2026-12-24",
     "bridal makeup studio in Gurugram": "2026-12-24",
-    "bakery in Gurugram": "2026-12-24"
+    "bakery in Gurugram": "2026-12-24",
+    "yoga studio in Gurugram": "2026-12-25",
+    "mobile shop in Gurugram": "2026-12-25",
+    "driving school in Gurugram": "2026-12-25",
+    "event management in Gurugram": "2026-12-25",
+    "diagnostic lab in Gurugram": "2026-12-25",
+    "gift shop in Charlotte, NC": "2026-12-25",
+    "dance studio in Charlotte, NC": "2026-12-25",
+    "cleaning service in Charlotte, NC": "2026-12-25",
+    "event planner in Charlotte, NC": "2026-12-25",
+    "dental office in Tampa, FL": "2026-12-25"
   },
   "runs": [
     {
@@ -21413,6 +22229,9 @@
     },
     {
       "at": "2026-12-24T08:06+05:30"
+    },
+    {
+      "at": "2026-12-25T08:06+05:30"
     }
   ]
 }

@@ -236,6 +236,27 @@
         "callout": "No brand guide? Expect generic.",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-25",
+      "status": "draft",
+      "topic": "Discussion: AI assistants are now calling restaurants to book tables, and some UK owners are going back to the phone. Should a business be able to refuse a customer's AI?",
+      "source_title": "The Guardian: 'I told it to never call me again': AI bots wreak havoc with UK restaurant bookings (28 Nov 2026)",
+      "source_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "text": "Should a business be allowed to refuse a customer's AI assistant?\n\nIt's already a real question for restaurants. Meta launched its Muse assistant in the UK on 24 November. With permission, it can read your email and make bookings for you. Days later, The Guardian reported that some UK restaurant owners are going back to the telephone. One co-owner in London got a call from an AI booking agent, argued with it and told it never to call again.\n\nThe upside: customers who hate filling in forms can book you in one sentence, even late at night.\n\nThe catch: bots can also flood you. The same report says the booking platform Resy has banned them after agents refreshed pages thousands of times to grab tables. And if a bot books, who makes sure a person turns up?\n\nOur view: don't shut the door, but set the rules. Confirm every booking with a real person, and keep a human easy to reach.\n\nThat's the kind of thing we build here at NEXUS by DIL: online booking and AI assistants for small businesses in India and the USA, with the owner in control. Try our restaurant demo: https://nexusbydil.com/demos/restaurant/\n\nIf an AI called to book with you tomorrow, would you take the booking? Tell us in the comments.\n\n#AI #AgenticAI #SmallBusiness #Restaurants #NEXUSbyDIL",
+      "first_comment": "Source: The Guardian: 'I told it to never call me again': AI bots wreak havoc with UK restaurant bookings (28 Nov 2026) https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "image_idea": "A restaurant phone ringing with a small robot on the other end of the line, under 'Would you take a booking from an AI?'",
+      "image": {
+        "headline": "Would you take a booking from an AI?",
+        "points": [
+          "AI assistant contacts the restaurant",
+          "Owner decides: accept or refuse",
+          "Confirm with a real person",
+          "Keep a human reachable"
+        ],
+        "callout": "Who makes sure someone turns up?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
