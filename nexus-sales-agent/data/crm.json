@@ -21892,6 +21892,811 @@
         "created": "2026-12-25T08:11+05:30",
         "kind": "first"
       }
+    },
+    "ChIJzaEBOrq2bTkRCQ95UhRzLfU": {
+      "id": "ChIJzaEBOrq2bTkRCQ95UhRzLfU",
+      "name": "Grover Dental Clinic - Adarsh Nagar, Jaipur | Since 1948",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "633, Acharya Kriplani Marg, Anand Puri, Bees Dukan, Adarsh Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302004",
+      "phone": "090247 17319",
+      "phone_intl": "+91 90247 17319",
+      "website": "https://www.instagram.com/groverdentalclinic?igsh=ZjFjamJyYzVhdG9u&utm_source=qr",
+      "maps_url": "https://maps.google.com/?cid=17666903444364529417&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 1222,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Only a social/directory page, no website",
+        "Busy: 1222 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "1,222 Google reviews (5.0) for a clinic running since 1948, but the listing links to Instagram instead of a website.",
+      "brief": {
+        "what_we_build": "A clinic website with online token booking, a live queue screen and a reception dashboard, covering both Jaipur branches.",
+        "what_is_needed": "The Google listing links to Instagram, so patients likely book by phone.",
+        "profit": {
+          "rating": "High",
+          "why": "Website plus booking system, with a second Jaipur branch (Raja Park) as likely follow-on work."
+        },
+        "client_payback": "Fewer booking calls at reception and fewer new patients lost because they could not find details or book.",
+        "demand_now": "1,222 Google reviews at 5.0 shows a steady flow of patients.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A clinic this well reviewed has no website of its own on its listing."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit the website text themselves",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello Grover Dental Clinic team, this is NEXUS by DIL, an AI and software team. Your Adarsh Nagar clinic has 1,222 Google reviews at 5.0, but the listing links to Instagram, so new patients have no website where they can book. We build clinic websites with online token booking and a live queue screen, and you can try a working demo here: https://nexusbydil.com/demos/clinic/ Would a short call suit you early in the new year?",
+        "created": "2026-12-26T08:10+05:30"
+      }
+    },
+    "ChIJgyR0dCQZDTkRqEYz_PuzVeM": {
+      "id": "ChIJgyR0dCQZDTkRqEYz_PuzVeM",
+      "name": "THE BHAGAT FURNITURE",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Furniture store",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "570/4, Jacobpura, Bazar, Jacobpura, Sector 12, Gurugram, Haryana 122001",
+      "phone": "095824 00505",
+      "phone_intl": "+91 95824 00505",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16381197114479429288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.2,
+      "reviews": 340,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 340 Google reviews, 4.2★"
+      ],
+      "found_by": "furniture store in Gurugram",
+      "status": "no_email",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "340 Google reviews but no website on the Google listing; only an IndiaMART profile found.",
+      "brief": {
+        "what_we_build": "An online furniture catalogue with orders, enquiries, stock and low-stock alerts.",
+        "what_is_needed": "No website on the Google listing, so customers likely have to call or visit to see the range.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Catalogue build with stock tracking as likely follow-on work."
+        },
+        "client_payback": "Buyers arrive knowing what they want, and enquiries are kept in one place.",
+        "demand_now": "340 Google reviews shows regular footfall without any website.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "They have no online shopfront of their own beyond a directory profile."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit the website text themselves",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello, this is NEXUS by DIL, an AI and software team. The Bhagat Furniture has 340 Google reviews, but your listing has no website, so buyers can't browse your range before visiting. We build online catalogues with orders and stock alerts, and you can try a working demo here: https://nexusbydil.com/demos/retail-store/ Would a short call suit you early in the new year?",
+        "created": "2026-12-26T08:10+05:30"
+      }
+    },
+    "ChIJwTRbXks8DTkRwy3VG_bBB6s": {
+      "id": "ChIJwTRbXks8DTkRwy3VG_bBB6s",
+      "name": "Goodluck Interior : Interior designer in New Gurugram",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "43 Milestone, National Highway 48, Service Road, near Toyota BT, Sector 77, Gurugram, Haryana 122012",
+      "phone": "088000 50009",
+      "phone_intl": "+91 88000 50009",
+      "website": "https://www.goodluckinterior.com/",
+      "maps_url": "https://maps.google.com/?cid=12324032168095722947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 197,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2020,
+        "emails": [
+          "info@goodluckinterior.com"
+        ]
+      },
+      "emails": [
+        "info@goodluckinterior.com"
+      ],
+      "email_source": "Business website contact page (goodluckinterior.com/contact-us)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2020",
+        "Busy: 197 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Gurugram",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Site covers modular kitchens, furniture, civil and electrical work; contact is by a general message form, phone or WhatsApp. 197 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "An enquiry and project tracking system with site-visit booking and an AI assistant for common questions.",
+        "what_is_needed": "Enquiries arrive by a general form, phone and WhatsApp, so details are likely scattered.",
+        "profit": {
+          "rating": "High",
+          "why": "Interior projects run through many stages, so an ERP-style tool has clear follow-on work."
+        },
+        "client_payback": "Fewer missed enquiries and less time chasing project details.",
+        "demand_now": "197 Google reviews at 4.8 and a wide range of services to coordinate.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Turnkey work across several trades is hard to track over calls and chat."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "The free \"3 AI ideas\" tool on our home page",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Project enquiries at Goodluck Interior",
+        "body": "Hello Goodluck Interior Team,\n\nI was exploring your website and noticed that you handle everything from modular kitchens and furniture to civil and electrical work, while new enquiries come in through a general message form, phone or WhatsApp.\n\nI thought there could be an opportunity to collect complete project details from the first enquiry and keep every project moving in one place.\n\nAt NEXUS by DIL, we build customised enquiry and project tracking systems that could help Goodluck Interior with:\n\n• Guided Project Enquiry: Ask for the property type, rooms, location and timeline up front.\n• Site Visit Booking: Let clients choose a convenient slot for a visit or consultation.\n• Enquiry Pipeline: See every lead from first message to confirmed project.\n• Project Status Updates: Keep design, civil and installation stages visible to your team.\n• Instant FAQ Assistance: Answer common questions about your services at any hour.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJX1tI3O-zbTkRypsSk5yBpQA": {
+      "id": "ChIJX1tI3O-zbTkRypsSk5yBpQA",
+      "name": "Krishna Kripa Dental Clinic",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "G-40, near Space Cinema, Sindhi Colony, Bani Park, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302016",
+      "phone": "081071 29712",
+      "phone_intl": "+91 81071 29712",
+      "website": "https://kkdentalhospitals.com/",
+      "maps_url": "https://maps.google.com/?cid=46585880639609802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 838,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@kkdentalhospitals.com"
+        ]
+      },
+      "emails": [
+        "info@kkdentalhospitals.com"
+      ],
+      "email_source": "Business website contact page (kkdentalhospitals.com/contact-us)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 838 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Contact page says \"To make an appointment with our Spokane office\", leftover template text for a Jaipur clinic. 838 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A refreshed clinic website with online token booking, a live queue screen and a reception dashboard.",
+        "what_is_needed": "The contact page still has template text naming a Spokane office, and appointments go through a request form or phone.",
+        "profit": {
+          "rating": "High",
+          "why": "Website refresh plus booking system, with a clear problem to open the conversation."
+        },
+        "client_payback": "Patients get a confirmed slot, and reception spends less time on calls.",
+        "demand_now": "838 Google reviews at 4.9 and three phone numbers listed for appointments.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Wrong location text on the booking page can confuse new patients."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit the website text themselves",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Appointment page at Krishna Kripa Dental Clinic",
+        "body": "Hello Krishna Kripa Dental Clinic Team,\n\nI was exploring your website and noticed that your contact page invites patients to book with \"our Spokane office\", which looks like leftover template text, as your clinic is in Bani Park, Jaipur.\n\nI thought there could be an opportunity to refresh the appointment page and let patients book a confirmed time online.\n\nAt NEXUS by DIL, we build customised clinic websites and booking systems that could help Krishna Kripa Dental Clinic with:\n\n• Online Token Booking: Let patients pick a slot instead of waiting for a call back.\n• Live Queue Screen: Show patients in the clinic whose turn is next.\n• Reception Dashboard: Keep online, phone and walk-in patients in one list.\n• Website Refresh: Correct the page text and keep it easy for your team to edit.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJlwesVJoiDTkR585Gte3yYbo": {
+      "id": "ChIJlwesVJoiDTkR585Gte3yYbo",
+      "name": "Designs By Sanvi - Interior Designer in Gurgaon",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Gurugram",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "3rd Floor, Tower A, Spaze iTech Park, 337A, Sohna - Gurgaon Rd, Block S, Sector 49, Gurugram, Haryana 122018",
+      "phone": "095822 28698",
+      "phone_intl": "+91 95822 28698",
+      "website": "http://www.designsbysanvi.com/",
+      "maps_url": "https://maps.google.com/?cid=13430282666558017255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 189,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@designsbysanvi.com"
+        ]
+      },
+      "emails": [
+        "info@designsbysanvi.com"
+      ],
+      "email_source": "Business website header and contact page (designsbysanvi.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 189 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Gurugram",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Site has pages for more than ten service areas (kitchens, wardrobes, false ceilings...), but consultations are arranged by phone or email. 189 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A modern portfolio website with consultation booking and enquiry tracking.",
+        "what_is_needed": "The site shows many looks but relies on phone and email to start a project.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website rebuild with enquiry tracking as likely follow-on work."
+        },
+        "client_payback": "More visitors turn into consultations, and enquiries are not lost.",
+        "demand_now": "189 Google reviews at 4.9 shows happy clients and active work.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "For a design business, the website is likely the first impression."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Owner can edit the website text themselves",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Consultation booking for Designs By Sanvi",
+        "body": "Hello Designs By Sanvi Team,\n\nI was exploring your website and noticed that you present many design areas, from kitchens and wardrobes to false ceilings and soft furnishing, while the site asks clients to call or email to discuss a project.\n\nI thought there could be an opportunity to turn visitors browsing your looks into booked design consultations.\n\nAt NEXUS by DIL, we build customised websites and enquiry systems that could help Designs By Sanvi with:\n\n• Consultation Booking: Let clients choose a time to discuss their project.\n• Look-Based Enquiries: Let visitors send an enquiry about the exact design they liked.\n• Enquiry Capture: Collect the room, location and timeline in one short form.\n• Client Follow-up List: Track each enquiry from first contact to handover.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJjSRZKq_DwogRVUwXK1bULXs": {
+      "id": "ChIJjSRZKq_DwogRVUwXK1bULXs",
+      "name": "Haas Salon",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Hair salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4261 Henderson Blvd, Tampa, FL 33629",
+      "phone": "(813) 892-0813",
+      "phone_intl": "+1 813-892-0813",
+      "website": "https://www.haassalon.com/",
+      "maps_url": "https://maps.google.com/?cid=8875983907172338773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 866,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": []
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 866 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "hair salon in Tampa, FL",
+      "status": "no_email",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "Booking page says \"Call or text to book\" for both locations (Tampa and Wesley Chapel); no online booking. 866 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Online booking by service, stylist and slot for both salons, with a staff calendar and new-client questions built in.",
+        "what_is_needed": "Both locations take bookings only by call or text, with a separate new client form.",
+        "profit": {
+          "rating": "High",
+          "why": "Two locations, several stylists and level-based services make this a sizeable booking build."
+        },
+        "client_payback": "Less time answering booking texts, and clients can book after hours.",
+        "demand_now": "866 Google reviews at 4.9 and two locations.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Every appointment currently needs a staff member to answer a call or text."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Call script: Hello, this is NEXUS by DIL, a software team based in India that works remotely with US businesses. Your booking page asks clients to call or text either your Tampa or Wesley Chapel salon, and with 866 Google reviews that is likely a lot of messages. We build online booking by service, stylist and time slot, with a demo to try at https://nexusbydil.com/demos/salon-booking/ - could we set up a 15-minute Google Meet early in the new year?",
+        "created": "2026-12-26T08:10+05:30"
+      }
+    },
+    "ChIJUcd_mLjDwogRyUJEPoFS1AM": {
+      "id": "ChIJUcd_mLjDwogRyUJEPoFS1AM",
+      "name": "Franklin Gym",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Sports coaching",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "2013 N Howard Ave, Tampa, FL 33607",
+      "phone": "(813) 278-3483",
+      "phone_intl": "+1 813-278-3483",
+      "website": "http://franklingymtpa.com/",
+      "maps_url": "https://maps.google.com/?cid=275936192225362633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 300,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "kevin@franklinboxing.com"
+        ]
+      },
+      "emails": [
+        "kevin@franklinboxing.com"
+      ],
+      "email_source": "Published on the business website (franklingymtpa.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 300 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "boxing gym in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Free first class is requested through a form, then staff get the person scheduled; no instant class booking. 300 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A class booking system with instant free-trial booking, phone-number check-in and renewal reminders.",
+        "what_is_needed": "Free class requests go through a form and staff schedule each one.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused booking build with member management as likely follow-on work."
+        },
+        "client_payback": "More trial requests turn into visits, with less back-and-forth for staff.",
+        "demand_now": "A newly promoted women's class and 300 Google reviews at 4.9.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "The free class is their main way to win members, and it depends on manual scheduling."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Free class booking at Franklin Gym",
+        "body": "Hello Franklin Gym Team,\n\nI was exploring your website and noticed that new visitors request a free first class through a form, and your team then gets them scheduled.\n\nI thought there could be an opportunity to let people reserve their spot right away, while they are still excited to try it.\n\nAt NEXUS by DIL, we build customized class booking systems that could help Franklin Gym with:\n\n• Instant Trial Booking: Let visitors pick a class and reserve a spot themselves.\n• Program Guidance: Point adults, teens, kids and women to the right class.\n• Phone-Number Check-in: Make arrivals quick at the front desk.\n• Renewal Reminders: Let members know when a membership is due.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ-wLjtDTCwogRidW6S8C2XKA": {
+      "id": "ChIJ-wLjtDTCwogRidW6S8C2XKA",
+      "name": "Tampa City Boxing",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Sports coaching",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4435 N Lauber Way, Tampa, FL 33614",
+      "phone": "(813) 817-4014",
+      "phone_intl": "+1 813-817-4014",
+      "website": "http://www.tampacityboxing.com/",
+      "maps_url": "https://maps.google.com/?cid=11555311680946361737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 223,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "gym@tampacityboxing.com"
+        ]
+      },
+      "emails": [
+        "gym@tampacityboxing.com"
+      ],
+      "email_source": "Published on the business website header (tampacityboxing.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 223 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "boxing gym in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Site stresses it teaches real boxing, \"not boxing for fitness\", for beginners to pros, with a 1-day free class pass. 223 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers newcomer questions and guides visitors to a free class.",
+        "what_is_needed": "Newcomers need to know whether real boxing training suits them, and questions likely go to email or phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused AI assistant, with class check-in and renewals as likely follow-on work."
+        },
+        "client_payback": "Fewer repeated questions for coaches and more trial visitors who know what to expect.",
+        "demand_now": "223 Google reviews at 4.9 and a free class offer already in place.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The site already explains the program and offers a free class; this adds faster answers."
+        },
+        "premium": [
+          "The free \"3 AI ideas\" tool on our home page",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Helping beginners start at Tampa City Boxing",
+        "body": "Hello Tampa City Boxing Team,\n\nI was exploring your website and noticed how clearly you explain that you teach people how to box, not boxing for fitness, and that you offer a free 1-day class pass.\n\nI thought there could be an opportunity to answer newcomers' questions right away and guide them to the right first class.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Tampa City Boxing with:\n\n• Instant FAQ Assistance: Answer questions about experience level, gear and non-contact options.\n• Trial Class Guidance: Help visitors choose a class for their free pass.\n• Inquiry Capture: Collect names and contact details from people who are not ready to join yet.\n• Smart Handover: Pass detailed questions to your coaches with a clear summary.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJdyd0zpLAwogRbiHg5dZS7us": {
+      "id": "ChIJdyd0zpLAwogRbiHg5dZS7us",
+      "name": "The Salon and Spa at Mystic Hair",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Hair salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "13801 N Dale Mabry Hwy, Tampa, FL 33618",
+      "phone": "(813) 264-2215",
+      "phone_intl": "+1 813-264-2215",
+      "website": "https://www.mystichair.com/",
+      "maps_url": "https://maps.google.com/?cid=17000616726303351150&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 940,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "welovepureology@gmail.com"
+        ]
+      },
+      "emails": [
+        "welovepureology@gmail.com"
+      ],
+      "email_source": "Published on the business website contact page (mystichair.com/contact)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 940 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "hair salon in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "FAQ page has two entries still titled \"New question\"; online booking already exists. 940 Google reviews (4.9), open since 1993.",
+      "brief": {
+        "what_we_build": "An AI assistant that answers new guest questions and points them to consultations and the existing online booking.",
+        "what_is_needed": "The FAQ page has unfinished headings, and pricing questions are sent to the salon directly.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused AI assistant alongside the booking system they already use."
+        },
+        "client_payback": "Fewer routine calls and better-prepared new guests.",
+        "demand_now": "940 Google reviews at 4.9 and a wide menu of hair and spa services.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Online booking already works; this improves the step before it."
+        },
+        "premium": [
+          "The free \"3 AI ideas\" tool on our home page",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "FAQ page at Mystic Hair",
+        "body": "Hello The Salon and Spa at Mystic Hair Team,\n\nI was exploring your website and noticed that two entries on your FAQ page are still titled \"New question,\" including the one that explains how to find your Instant Consultation.\n\nI thought there could be an opportunity to give new guests quick, clear answers before they book.\n\nAt NEXUS by DIL, we build customized AI assistants that could help The Salon and Spa at Mystic Hair with:\n\n• Instant FAQ Assistance: Answer questions about services, walk-ins and policies.\n• Service Guidance: Help guests choose between color, extensions, facials and waxing.\n• Consultation Routing: Point guests to your complimentary consultation and online booking.\n• Smart Handover: Pass detailed color or extension questions to your team with a summary.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJecQ-fvzpwogRgklWCECXdPw": {
+      "id": "ChIJecQ-fvzpwogRgklWCECXdPw",
+      "name": "Ranch House Restaurant",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Breakfast restaurant",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "7706 W Hillsborough Ave, Tampa, FL 33615",
+      "phone": "(813) 884-1220",
+      "phone_intl": "+1 813-884-1220",
+      "website": "http://www.ranchhouserestaunrant.com/",
+      "maps_url": "https://maps.google.com/?cid=18191331096129849730&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.3,
+      "reviews": 680,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "ranchhouse2023@gmail.com"
+        ]
+      },
+      "emails": [
+        "ranchhouse2023@gmail.com"
+      ],
+      "email_source": "Published on the business website (ranchhouserestaunrant.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 680 Google reviews, 4.3★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "family restaurant in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-26",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-26T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Takes online orders and reservations, and handles private parties and catering as separate inquiries. 680 Google reviews (4.3).",
+      "brief": {
+        "what_we_build": "An AI waiter for menu questions plus catering and party inquiry capture, with QR menu ordering as an option.",
+        "what_is_needed": "Catering and party requests likely need several messages before the details are complete.",
+        "profit": {
+          "rating": "Medium",
+          "why": "AI assistant first, with QR ordering and a kitchen board as likely follow-on work."
+        },
+        "client_payback": "Event inquiries arrive complete, and staff answer fewer routine questions.",
+        "demand_now": "680 Google reviews and active promotion of catering and events.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Ordering and reservations already work online; this helps with events and questions."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Catering and party inquiries at Ranch House",
+        "body": "Hello Ranch House Restaurant Team,\n\nI was exploring your website and noticed that, alongside online orders and reservations, you also welcome catering, private party and group inquiries.\n\nI thought there could be an opportunity to answer menu questions right away and collect complete event details the first time.\n\nAt NEXUS by DIL, we build customized AI assistants and restaurant tools that could help Ranch House Restaurant with:\n\n• AI Waiter: Answer guests' questions about your breakfast and lunch menu.\n• Catering Inquiry Capture: Collect the date, headcount and menu preferences in one conversation.\n• Party Request Guidance: Help guests share what they need for a group event.\n• QR Menu Ordering: Let guests browse and order from their table.\n• Smart Handover: Send your team a clear summary of each request.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-26T08:10+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -22152,7 +22957,17 @@
     "dance studio in Charlotte, NC": "2026-12-25",
     "cleaning service in Charlotte, NC": "2026-12-25",
     "event planner in Charlotte, NC": "2026-12-25",
-    "dental office in Tampa, FL": "2026-12-25"
+    "dental office in Tampa, FL": "2026-12-25",
+    "furniture store in Gurugram": "2026-12-26",
+    "music school in Gurugram": "2026-12-26",
+    "interior designer in Gurugram": "2026-12-26",
+    "courier service in Gurugram": "2026-12-26",
+    "dental clinic in Jaipur": "2026-12-26",
+    "hair salon in Tampa, FL": "2026-12-26",
+    "family restaurant in Tampa, FL": "2026-12-26",
+    "boxing gym in Tampa, FL": "2026-12-26",
+    "boutique in Tampa, FL": "2026-12-26",
+    "real estate agent in Tampa, FL": "2026-12-26"
   },
   "runs": [
     {
@@ -22232,6 +23047,9 @@
     },
     {
       "at": "2026-12-25T08:06+05:30"
+    },
+    {
+      "at": "2026-12-26T08:06+05:30"
     }
   ]
 }
