@@ -22697,6 +22697,815 @@
         "created": "2026-12-26T08:10+05:30",
         "kind": "first"
       }
+    },
+    "ChIJR02xPCS0bTkRgGKI_ht10GA": {
+      "id": "ChIJR02xPCS0bTkRgGKI_ht10GA",
+      "name": "Saundarya beauty salon and academy",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "6-A, Behind Maharwal Optical, Behind Vidhan Sabha Lal Kothi, Janpath Road, Friends Colony, Satya Vihar, Friends Colony, Krishna Nagar II, Lalkothi, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302015",
+      "phone": "098290 23927",
+      "phone_intl": "+91 98290 23927",
+      "website": "https://www.instagram.com/saundaryabeautysalon?igsh=dzJ4ZnZxd25zNjdt",
+      "maps_url": "https://maps.google.com/?cid=6976204585891816064&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1287,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Only a social/directory page, no website",
+        "Busy: 1287 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "1,287 Google reviews (4.9), but the Google listing links to an Instagram page instead of a website.",
+      "brief": {
+        "what_we_build": "Online booking by service, stylist and slot with a staff calendar, plus a page for the academy's enquiries.",
+        "what_is_needed": "The listing points only to Instagram, so bookings and course enquiries likely arrive as calls and messages.",
+        "profit": {
+          "rating": "High",
+          "why": "Salon booking first, with a website and academy enquiry tracking as likely follow-on work."
+        },
+        "client_payback": "Fewer missed messages, and clients can book without waiting for a reply.",
+        "demand_now": "1,287 Google reviews show a very busy salon with no website of its own.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A salon this busy is relying on Instagram alone online."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello, this is NEXUS by DIL, an AI and software team. Saundarya Beauty Salon has 1,287 Google reviews, but your listing opens Instagram, so clients can't pick a service and time by themselves. We build online booking for salons and academies, and you can try a working demo here: https://nexusbydil.com/demos/salon-booking/ Would a short call suit you early in the new year?",
+        "created": "2026-12-27T08:09+05:30"
+      }
+    },
+    "ChIJC0gi8PGzbTkRwH_1DYMnyPY": {
+      "id": "ChIJC0gi8PGzbTkRwH_1DYMnyPY",
+      "name": "Haveli Cafe - Jaipur Candle Light Dinner",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Cafe",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "D, 219(B, Bhaskar Marg, Sindhi Colony, Bani Park, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302016",
+      "phone": "099836 30202",
+      "phone_intl": "+91 99836 30202",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=17782506572500795328&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 340,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 340 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "340 Google reviews (4.9) for candle light dinners, but no website on the Google listing.",
+      "brief": {
+        "what_we_build": "A website with online reservation requests for candle light dinners, plus a QR menu and an AI waiter for menu questions.",
+        "what_is_needed": "No website on the listing, so couples likely have to call to ask about dates and arrangements.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Website and reservations first, with QR ordering as likely follow-on work."
+        },
+        "client_payback": "Dinner enquiries arrive with the date and guest details already filled in.",
+        "demand_now": "340 Google reviews at 4.9 for an occasion people plan in advance.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Planned dinners depend on date enquiries, and there is no website to take them."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello, this is NEXUS by DIL, an AI and software team. Haveli Cafe has 340 Google reviews at 4.9 for its candle light dinners, but your listing has no website where couples can see the options and request a date. We build cafe websites with reservations and QR menus, and you can try a working demo here: https://nexusbydil.com/demos/restaurant/ Would a short call suit you early in the new year?",
+        "created": "2026-12-27T08:09+05:30"
+      }
+    },
+    "ChIJdZo-lSa0bTkRmniBKxP39_k": {
+      "id": "ChIJdZo-lSa0bTkRmniBKxP39_k",
+      "name": "Hardik Beauty Salon",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "64, Tonk Rd, behind Apex Mall, Satya Vihar, Greater Kailash Colony, Vidhayak Nagar, Lalkothi, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302015",
+      "phone": "093515 76710",
+      "phone_intl": "+91 93515 76710",
+      "website": "https://hardikbeautysalon.com/",
+      "maps_url": "https://maps.google.com/?cid=18012136896397932698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 1415,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2021,
+        "emails": [
+          "info@hardikbeautysalon.com"
+        ]
+      },
+      "emails": [
+        "info@hardikbeautysalon.com"
+      ],
+      "email_source": "Published on the business website (hardikbeautysalon.com)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2021",
+        "Busy: 1415 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Appointment page is a general message form with no service, date or time to choose. 1,415 Google reviews (4.7); footer says 2021.",
+      "brief": {
+        "what_we_build": "Online booking by service, stylist and slot with a staff calendar, plus a light website refresh.",
+        "what_is_needed": "The appointment form has no date or time field, so staff likely have to reply to fix each booking.",
+        "profit": {
+          "rating": "High",
+          "why": "Busy salon with a clear booking gap; a website refresh is likely follow-on work."
+        },
+        "client_payback": "Less back and forth per booking, and a clear staff calendar for the day.",
+        "demand_now": "1,415 Google reviews and an appointment page already on the site.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "They already invite appointments online but cannot confirm them there."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online appointments at Hardik Beauty Salon",
+        "body": "Hello Hardik Beauty Salon Team,\n\nI was exploring your website and noticed that your appointment page is a general message form, without a way to choose a service, date or time.\n\nI thought there could be an opportunity to let clients book a confirmed slot by themselves, while walk-ins continue as usual.\n\nAt NEXUS by DIL, we build customised salon booking systems that could help Hardik Beauty Salon with:\n\n• Service Booking: Let clients choose hair, facial, makeup or other services online.\n• Slot Selection: Show the free times so clients can pick one that suits them.\n• Staff Calendar: Give your team one clear view of the day's appointments.\n• Bridal Enquiries: Collect the event date and requirements in one place.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJedOH5YK1bTkRgNuDROxcYyg": {
+      "id": "ChIJedOH5YK1bTkRgNuDROxcYyg",
+      "name": "Beauty Zone",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Shop No. 2 Ganesh Aangan Apartment Janki Vihar Dhawas Road, West, Dhawas, Heerapura, Vaishali Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302024",
+      "phone": "099500 19014",
+      "phone_intl": "+91 99500 19014",
+      "website": "https://www.beautyzonejaipur.com/",
+      "maps_url": "https://maps.google.com/?cid=2910271954043001728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 793,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "beautyzonejaipur@gmail.com"
+        ]
+      },
+      "emails": [
+        "beautyzonejaipur@gmail.com"
+      ],
+      "email_source": "Published on the business website (beautyzonejaipur.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 793 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Booking goes through a contact form that asks for the service but no date or time. 793 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online booking by service, stylist and slot with a staff calendar.",
+        "what_is_needed": "The booking form takes a service but no date or time, so each request likely needs a call or message.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Focused booking build on top of a working site."
+        },
+        "client_payback": "Clients get a confirmed time, and staff spend less time arranging it.",
+        "demand_now": "793 Google reviews and Book Now buttons already on the site.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Clients are invited to book online but cannot pick a time."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Letting clients pick a time at Beauty Zone",
+        "body": "Hello Beauty Zone Team,\n\nI was exploring your website and noticed that your booking form asks which service a client wants, but not the date or time they would like.\n\nI thought there could be an opportunity to turn those requests into confirmed appointments straight away.\n\nAt NEXUS by DIL, we build customised salon booking systems that could help Beauty Zone with:\n\n• Slot Booking: Let clients choose a service and an open time together.\n• Stylist Choice: Let regular clients book with the person they prefer.\n• Staff Calendar: Keep phone, WhatsApp and online bookings in one view.\n• Bridal Makeup Enquiries: Collect the event date and requirements up front.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJYS5zH7WzbTkRZdx_CNCu17s": {
+      "id": "ChIJYS5zH7WzbTkRZdx_CNCu17s",
+      "name": "12Maah Homes",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Consultant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Shiv Park, Ambabari, Vidyadhar Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302039",
+      "phone": "078218 55031",
+      "phone_intl": "+91 78218 55031",
+      "website": "https://12maahhomes.wordpress.com/",
+      "maps_url": "https://maps.google.com/?cid=13535479413604342885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 113,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": true,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "12maahhomes@gmail.com"
+        ]
+      },
+      "emails": [
+        "12maahhomes@gmail.com"
+      ],
+      "email_source": "Published on the business website (12maahhomes.wordpress.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: free site-builder domain",
+        "Busy: 113 Google reviews, 4.8★"
+      ],
+      "found_by": "real estate agent in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Runs on a free WordPress.com site; the home page still shows sample text about a 5-bedroom home on 2.5 acres.",
+      "brief": {
+        "what_we_build": "A property website with searchable listings, an EMI calculator, site-visit booking and a leads pipeline.",
+        "what_is_needed": "Listings are typed into plain pages on a free WordPress.com address, with leftover sample text on the home page.",
+        "profit": {
+          "rating": "High",
+          "why": "Listings site plus leads pipeline is a full build."
+        },
+        "client_payback": "Enquiries arrive tied to a specific property and are tracked in one place.",
+        "demand_now": "113 Google reviews and many rental listings already kept by code.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Listings are their product, and the current site cannot search or track them."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "A property website for 12Maah Homes",
+        "body": "Hello 12Maah Homes Team,\n\nI was exploring your website and noticed that the home page still shows sample text about a 5-bedroom home on 2.5 acres, alongside your own Jaipur listings.\n\nI thought there could be an opportunity to give your listings a proper home, where people can search by area and BHK.\n\nAt NEXUS by DIL, we build customised real estate websites that could help 12Maah Homes with:\n\n• Searchable Listings: Let people filter homes by area, BHK, and rent or sale.\n• Site-Visit Booking: Let interested people request a visit for a specific property.\n• Leads Pipeline: See every enquiry and its status in one place.\n• EMI Calculator: Help buyers estimate monthly payments on the page.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/real-estate/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ7fmkPfbHwogRPfyTqxYkoY8": {
+      "id": "ChIJ7fmkPfbHwogRPfyTqxYkoY8",
+      "name": "JIN'S MATH & SAT TUTORING CENTER",
+      "segment": "education",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "14517 Bruce B Downs Blvd Suite 102, Tampa, FL 33613",
+      "phone": "(813) 317-7866",
+      "phone_intl": "+1 813-317-7866",
+      "website": "https://www.jmathsat.com/",
+      "maps_url": "https://maps.google.com/?cid=10349593098460593213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 155,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "jinmathsat@gmail.com",
+          "jincats1@gmail.com"
+        ]
+      },
+      "emails": [
+        "jinmathsat@gmail.com"
+      ],
+      "email_source": "Published on the business website (jmathsat.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 155 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tutoring center in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "New students register through a Google Form, then wait for a call back. Two Tampa locations, 155 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "A student registration and inquiry system with an AI assistant that answers program questions.",
+        "what_is_needed": "Registration is an outside Google Form, and separate phone numbers cover tutoring and college applications.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Registration and inquiry tracking first, with scheduling as likely follow-on work."
+        },
+        "client_payback": "Families get answers sooner, and new-student details stay in one list.",
+        "demand_now": "155 Google reviews at 5.0, two locations and several programs to explain.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The Google Form works today; this makes it smoother and easier to track."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Working software early, with plain communication",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "New student registration at Jin's Math & SAT",
+        "body": "Hello Jin's Math & SAT Tutoring Center Team,\n\nI was exploring your website and noticed that new students register through a separate Google Form, and your team then gets back to them to discuss study options.\n\nI thought there could be an opportunity to answer families' first questions right away and keep every registration in one place.\n\nAt NEXUS by DIL, we build customized AI assistants and inquiry systems that could help Jin's Math & SAT Tutoring Center with:\n\n• Program Guidance: Help families compare one-on-one lessons, SAT/ACT bootcamps and college application support.\n• Registration on Your Site: Collect student details without sending families to another page.\n• Location Choice: Let families pick North Tampa, South Tampa or online lessons.\n• Inquiry Tracking: See every new student and the next step in one list.\n• Smart Handover: Pass detailed questions to your team with a clear summary.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJT9tKeoS3wogRKclwnbq7uZA": {
+      "id": "ChIJT9tKeoS3wogRKclwnbq7uZA",
+      "name": "Infinite Edge Learning Center",
+      "segment": "education",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "17419 Bridge Hill Ct, Tampa, FL 33647",
+      "phone": "(813) 971-6500",
+      "phone_intl": "+1 813-971-6500",
+      "website": "https://infiniteedgelearningcenter.com/",
+      "maps_url": "https://maps.google.com/?cid=10428572822332819753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 123,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "infiniteedgelearningcenter@gmail.com"
+        ]
+      },
+      "emails": [
+        "infiniteedgelearningcenter@gmail.com"
+      ],
+      "email_source": "Published on the business website (infiniteedgelearningcenter.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 123 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tutoring center in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Registration forms are a PDF to download. Center opens at 2 pm on weekdays. 123 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Online enrollment with inquiry tracking, plus an AI assistant for program questions.",
+        "what_is_needed": "Families download a PDF registration form, and weekday hours start at 2 pm.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Online enrollment first, with scheduling as likely follow-on work."
+        },
+        "client_payback": "Staff avoid retyping paper forms, and morning questions get an answer.",
+        "demand_now": "123 Google reviews and a wide list of programs and tests to explain.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Paper enrollment adds work for both families and staff."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Working software early, with plain communication",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online enrollment for Infinite Edge",
+        "body": "Hello Infinite Edge Learning Center Team,\n\nI was exploring your website and noticed that families download a PDF to register, and that the center opens at 2 pm on weekdays.\n\nI thought there could be an opportunity to let parents enroll online and get answers in the morning, before your team is in.\n\nAt NEXUS by DIL, we build customized AI assistants and enrollment systems that could help Infinite Edge Learning Center with:\n\n• Online Enrollment: Replace the PDF with a form parents can complete on their phone.\n• Program Guidance: Point families to SAT/ACT, GRE, homework or home school support.\n• Instant FAQ Assistance: Answer common questions outside your opening hours.\n• Inquiry Tracking: Keep every family and their next step in one list.\n• Smart Handover: Send your team a summary when a parent needs a person.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJYwZ_0FDEwogROz1MUcbMfk4": {
+      "id": "ChIJYwZ_0FDEwogROz1MUcbMfk4",
+      "name": "Ybor City Chiropractic",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Chiropractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1623 E 4th Ave, Tampa, FL 33605",
+      "phone": "(813) 248-2900",
+      "phone_intl": "+1 813-248-2900",
+      "website": "http://www.yborcitychiro.com/",
+      "maps_url": "https://maps.google.com/?cid=5656183334163463483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 230,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "office@yborcitychiro.com"
+        ]
+      },
+      "emails": [
+        "office@yborcitychiro.com"
+      ],
+      "email_source": "Published on the business website (yborcitychiro.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 230 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "chiropractor in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Closed on weekends; offers physical therapy, chiropractic, laser, cupping and shockwave therapy. 230 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers service questions and captures appointment requests, with online booking as an option.",
+        "what_is_needed": "The office is closed on weekends, when people with pain may still be looking for help.",
+        "profit": {
+          "rating": "Medium",
+          "why": "AI assistant first, with a reception dashboard as likely follow-on work."
+        },
+        "client_payback": "Weekend questions become appointment requests waiting on Monday.",
+        "demand_now": "230 Google reviews at 5.0 and several therapies to explain.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The site already takes appointment requests; this covers questions and off hours."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Working software early, with plain communication",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Weekend questions at Ybor City Chiropractic",
+        "body": "Hello Ybor City Chiropractic Team,\n\nI was exploring your website and noticed that you offer physical therapy, chiropractic, laser, cupping and shockwave therapy, and that the office is closed on weekends.\n\nI thought there could be an opportunity to answer new patients' questions on the days the office is closed.\n\nAt NEXUS by DIL, we build customized AI assistants and clinic booking systems that could help Ybor City Chiropractic with:\n\n• Instant FAQ Assistance: Answer questions about hours, location and what each service involves.\n• Service Information: Share your own descriptions of each therapy, without giving medical advice.\n• Appointment Requests: Collect a preferred day and contact details at any hour.\n• Smart Handover: Give your front desk a clear summary to follow up on.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ63ADd4S3wogRFZrU_vfZANI": {
+      "id": "ChIJ63ADd4S3wogRFZrU_vfZANI",
+      "name": "North Tampa Spine & Joint Center",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Chiropractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "17429 Bridge Hill Ct, Tampa, FL 33647",
+      "phone": "(813) 983-7921",
+      "phone_intl": "+1 813-983-7921",
+      "website": "http://www.northtampachiropractor.com/",
+      "maps_url": "https://maps.google.com/?cid=15132334407120362005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1057,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@northtampachiropractor.com"
+        ]
+      },
+      "emails": [
+        "info@northtampachiropractor.com"
+      ],
+      "email_source": "Published on the business website (northtampachiropractor.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 1057 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "chiropractor in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Online booking covers chiropractic only; massage and decompression need a call or text. 1,057 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "One booking flow for every service, with a reception dashboard.",
+        "what_is_needed": "The appointments page says massage, decompression and functional medicine must be booked by call or text.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Booking for several services; must fit alongside their current scheduling tool."
+        },
+        "client_payback": "Fewer calls and texts for the front desk, and patients can book every service the same way.",
+        "demand_now": "1,057 Google reviews show a busy front desk.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Several services cannot be booked online today."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Working software early, with plain communication",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online booking for massage and decompression",
+        "body": "Hello North Tampa Spine & Joint Center Team,\n\nI was exploring your website and noticed that online booking is for chiropractic visits only, while massage and decompression appointments need a call or text.\n\nI thought there could be an opportunity to let patients book every service the same way.\n\nAt NEXUS by DIL, we build customized clinic booking systems that could help North Tampa Spine & Joint Center with:\n\n• All-Service Booking: Let patients choose chiropractic, massage or decompression in one place.\n• Provider Calendar: Show open times for each provider and service.\n• Reception Dashboard: Keep online, phone and text bookings in one list.\n• Instant FAQ Assistance: Answer common first-visit questions from your own website content.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJZQ-ozYTEwogR6Epl0bpmpwQ": {
+      "id": "ChIJZQ-ozYTEwogR6Epl0bpmpwQ",
+      "name": "Dynamic Wellness & Chiropractic",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Chiropractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "800 W Platt St #2, Tampa, FL 33606",
+      "phone": "(813) 515-5007",
+      "phone_intl": "+1 813-515-5007",
+      "website": "https://www.dynamicwellnesschiro.com/",
+      "maps_url": "https://maps.google.com/?cid=335349649825417960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 480,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@dynamicwellnesschiro.com"
+        ]
+      },
+      "emails": [
+        "info@dynamicwellnesschiro.com"
+      ],
+      "email_source": "Published on the business website (dynamicwellnesschiro.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 480 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "chiropractor in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-27",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-27T08:09+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "New patients who book online must still call or text within 24 hours to confirm. 480 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online booking with built-in confirmation and a reception dashboard.",
+        "what_is_needed": "The appointments page tells new patients they must call or text within 24 hours to confirm.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Booking and confirmation build; must fit alongside their current scheduling tool."
+        },
+        "client_payback": "Fewer unconfirmed bookings to chase, and one less step for new patients.",
+        "demand_now": "480 Google reviews at 5.0 and online booking already in use.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Booking works today; this removes the extra confirmation step."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Working software early, with plain communication",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "One less step for your new patients",
+        "body": "Hello Dynamic Wellness & Chiropractic Team,\n\nI was exploring your website and noticed that new patients who book online are asked to call or text within 24 hours to confirm the appointment.\n\nI thought there could be an opportunity to build that confirmation into the booking itself.\n\nAt NEXUS by DIL, we build customized clinic booking systems that could help Dynamic Wellness & Chiropractic with:\n\n• Built-In Confirmation: Let new patients confirm online without a separate call or text.\n• Reception Dashboard: See which appointments are confirmed and which still need attention.\n• New Patient Questions: Answer common first-visit questions from your own website content.\n• Smart Handover: Pass anything specific to your front desk with a clear summary.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-27T08:09+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -22967,7 +23776,12 @@
     "family restaurant in Tampa, FL": "2026-12-26",
     "boxing gym in Tampa, FL": "2026-12-26",
     "boutique in Tampa, FL": "2026-12-26",
-    "real estate agent in Tampa, FL": "2026-12-26"
+    "real estate agent in Tampa, FL": "2026-12-26",
+    "tutoring center in Tampa, FL": "2026-12-27",
+    "auto repair shop in Tampa, FL": "2026-12-27",
+    "chiropractor in Tampa, FL": "2026-12-27",
+    "nail salon in Tampa, FL": "2026-12-27",
+    "cafe in Tampa, FL": "2026-12-27"
   },
   "runs": [
     {
@@ -23050,6 +23864,9 @@
     },
     {
       "at": "2026-12-26T08:06+05:30"
+    },
+    {
+      "at": "2026-12-27T08:06+05:30"
     }
   ]
 }

@@ -257,6 +257,27 @@
         "callout": "Who makes sure someone turns up?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-27",
+      "status": "draft",
+      "topic": "Discussion: ChatGPT's dots can now email other people for you and compare their replies. Would you let an AI write to your suppliers?",
+      "source_title": "OpenAI: ChatGPT release notes, 'Email your dot on ChatGPT Plus' (15 Dec 2026)",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "text": "Would you let an AI email your suppliers for you?\n\nOn 15 December, OpenAI said dots, its AI agents in ChatGPT, can now email other people on your behalf on the Plus, Pro and Business plans. You could ask one to contact a few venues, read the replies and compare prices and availability.\n\nThe upside: chasing quotes is a job many small business owners do late at night. Handing over the first round of emails could free up that time.\n\nThe catch: the message still goes out in your business's name. If the AI gets a quantity or a date wrong, your supplier hears it from you. And if you've already told it to send, it may not check with you again.\n\nOur view: let AI write and collect, but keep a person on the send button for anything that involves money or a promise.\n\nThat's the kind of thing we build here at NEXUS by DIL: AI assistants and enquiry tracking for small businesses in India and the USA, where your team takes over when it matters. See what we build: https://nexusbydil.com/services/saas-custom-software/\n\nWhich emails would you hand to an AI, and which would you never let go of? Tell us in the comments.\n\n#AI #AgenticAI #SmallBusiness #SmallBusinessIndia #NEXUSbyDIL",
+      "first_comment": "Source: OpenAI: ChatGPT release notes, 'Email your dot on ChatGPT Plus' (15 Dec 2026) https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "image_idea": "An owner reviewing an AI-written email to a supplier, finger over the Send button",
+      "image": {
+        "headline": "Would you let an AI email your suppliers?",
+        "points": [
+          "You ask for quotes",
+          "AI emails the suppliers",
+          "AI compares the replies",
+          "You make the decision"
+        ],
+        "callout": "Who checks it before it sends?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
