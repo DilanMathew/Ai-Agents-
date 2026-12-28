@@ -23506,6 +23506,811 @@
         "created": "2026-12-27T08:09+05:30",
         "kind": "first"
       }
+    },
+    "ChIJRT795Fe1bTkRDw0aSVdkhZA": {
+      "id": "ChIJRT795Fe1bTkRDw0aSVdkhZA",
+      "name": "THE HEADMAN SALON MALVIYA JAIPUR",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "E-87, SL Marg, West Part, Lal Bahadur Nagar, Adinath Nagar, Malviya Nagar, Jaipur, Rajasthan 302018",
+      "phone": "091165 17443",
+      "phone_intl": "+91 91165 17443",
+      "website": "https://www.theheadmansalon.com/salon-in-malviya-nagar-jaipur/",
+      "maps_url": "https://maps.google.com/?cid=10413840039415516431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 543,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "theheadmansalon@gmail.com"
+        ]
+      },
+      "emails": [
+        "theheadmansalon@gmail.com"
+      ],
+      "email_source": "Published on the business website (theheadmansalon.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 543 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Appointments must be booked in advance, but the contact form only takes name, contact details and a message. 543 Google reviews (4.9), two Jaipur branches.",
+      "brief": {
+        "what_we_build": "Online booking by branch, service, stylist and slot, with a staff calendar and makeup course enquiries.",
+        "what_is_needed": "Advance appointments are required, yet the contact form has no service, date or time.",
+        "profit": {
+          "rating": "High",
+          "why": "Two branches plus a makeup course, with reminders as likely follow-on work."
+        },
+        "client_payback": "Less phone time per booking and a clear day plan for each expert.",
+        "demand_now": "543 Google reviews at 4.9 and a second branch.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Their own policy depends on advance appointments."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online appointments for The Headman Salon",
+        "body": "Hello The Headman Salon Team,\n\nI was exploring your website and noticed that appointments have to be booked in advance, but the contact form only takes a name, contact details and a message.\n\nI thought there could be an opportunity to let clients book the service, expert and time themselves, at either of your Jaipur branches.\n\nAt NEXUS by DIL, we build customised salon booking systems that could help The Headman Salon with:\n\n• Online Appointments: Clients choose a service, stylist and free slot.\n• Two-Branch Booking: Vaishali Nagar and Malviya Nagar each have their own calendar.\n• Staff Calendar: Every expert sees their bookings for the day.\n• Cancellation Rule: Your 24-hour cancellation policy is shown before a client confirms.\n• Course Enquiries: Makeup course enquiries are saved in one list.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJP3s45aW0bTkRSzsw8L0D7PU": {
+      "id": "ChIJP3s45aW0bTkRSzsw8L0D7PU",
+      "name": "Swastik Homes Real Estate Agent in Vaishali Nagar Jaipur ( Property Buying | Selling | Financing )",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Consultant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "B-2/26 Chitrakoot Scheme, Apartment, Gandhi Path Rd, opp. Symphonia, Roshan Market, Roshan Farm, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302021",
+      "phone": "094140 63100",
+      "phone_intl": "+91 94140 63100",
+      "website": "https://swastikhomes.co/",
+      "maps_url": "https://maps.google.com/?cid=17720542748109454155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 204,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "swastikhomesjaipur@gmail.com"
+        ]
+      },
+      "emails": [
+        "swastikhomesjaipur@gmail.com"
+      ],
+      "email_source": "Published on the business website (swastikhomes.co)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 204 Google reviews, 4.9★"
+      ],
+      "found_by": "real estate agent in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Much of the work is with NRI and overseas buyers; the enquiry form asks them to type their timezone into the message box. 204 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Call and site-visit booking that handles time zones, with a leads pipeline and EMI calculator.",
+        "what_is_needed": "Overseas buyers type their timezone into a message, so calls are likely fixed by hand.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A small advisory firm with a good site already; booking and pipeline are focused add-ons."
+        },
+        "client_payback": "Fewer messages to fix a call, and no enquiry gets forgotten.",
+        "demand_now": "204 Google reviews at 4.9 and a clear focus on NRI clients.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Remote buyers depend on well-timed calls."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Easier call booking for NRI buyers",
+        "body": "Hello Swastik Homes Team,\n\nI was exploring your website and noticed that a large part of your work comes from NRI and overseas clients, who are asked to mention their timezone in the enquiry message.\n\nI thought there could be an opportunity to let those buyers book a call in their own time, and to keep every enquiry organised from first message to site visit.\n\nAt NEXUS by DIL, we build customised real estate booking and enquiry systems that could help Swastik Homes with:\n\n• Timezone-Friendly Calls: Overseas buyers pick a free slot shown in their local time.\n• Site-Visit Booking: Buyers in Jaipur choose a day to visit an area with you.\n• Leads Pipeline: Each enquiry keeps its area, budget and next step together.\n• EMI Calculator: Buyers can work out a monthly payment on your site.\n• Follow-Up List: See at a glance who is due a call back.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/real-estate/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJvU_AmGy1bTkR975Fi207BQA": {
+      "id": "ChIJvU_AmGy1bTkR975Fi207BQA",
+      "name": "Blue Tuk Tuk Rooftop Cafe & Kitchen",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "North Indian restaurant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "5, Bhawani Singh Ln, near News 18 Channel, C Scheme, Lalkothi, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302001",
+      "phone": "070140 20134",
+      "phone_intl": "+91 70140 20134",
+      "website": "https://jstartuphouse.com/cafe",
+      "maps_url": "https://maps.google.com/?cid=1472716557631223&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 491,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "hello@jstartuphouse.com"
+        ]
+      },
+      "emails": [
+        "hello@jstartuphouse.com"
+      ],
+      "email_source": "Published on the café's own website (jstartuphouse.com/cafe)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 491 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Full menu is online with a PDF, but the page sends guests to WhatsApp for contact and group plans. 491 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "QR table ordering with a live kitchen board and an AI waiter, plus a group booking request form.",
+        "what_is_needed": "The menu is only for viewing, so orders are likely taken by hand on the rooftop.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Ordering first, with event and venue enquiries at the same address as likely follow-on work."
+        },
+        "client_payback": "Fewer trips for staff between rooftop and kitchen, and clearer orders.",
+        "demand_now": "491 Google reviews at 4.6 and a long menu.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The café runs without it, but a long menu and rooftop tables suit QR ordering."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "QR ordering for Blue Tuk Tuk",
+        "body": "Hello Blue Tuk Tuk Team,\n\nI was exploring your website and noticed your full menu online, from all-day breakfast to tandoor, with a PDF download and WhatsApp for group plans.\n\nI thought there could be an opportunity to turn that menu into one guests can order from at their rooftop table.\n\nAt NEXUS by DIL, we build customised restaurant ordering systems that could help Blue Tuk Tuk with:\n\n• QR Menu Ordering: Guests scan at the table and send their order to the kitchen.\n• Live Kitchen Board: The kitchen sees each order and marks it ready.\n• AI Waiter: Answers menu questions, such as which dishes are vegetarian.\n• Group Requests: Families and groups send their date and guest count in one form.\n• Easy Menu Edits: Change a dish or price once and it updates for everyone.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJZUcetEmxbTkRvMs924QeR94": {
+      "id": "ChIJZUcetEmxbTkRvMs924QeR94",
+      "name": "Hawk View Restaurant & Bar",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Indian restaurant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "76, Raja Mal Ka Talab, behind Kale Hanuman Ji Temple, Chandi Ki Taksal, J.D.A. Market, Brahampuri, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302002",
+      "phone": "094140 22447",
+      "phone_intl": "+91 94140 22447",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=16016804155729234876&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.3,
+      "reviews": 1360,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 1360 Google reviews, 4.3★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "1,360 Google reviews (4.3), but no website on the Google listing.",
+      "brief": {
+        "what_we_build": "A restaurant website with table requests, plus QR menu ordering and a live kitchen board.",
+        "what_is_needed": "No website on the Google listing, so guests likely call or walk in to ask about tables and the menu.",
+        "profit": {
+          "rating": "High",
+          "why": "Website and reservations first, with QR ordering as likely follow-on work."
+        },
+        "client_payback": "Table requests arrive with the date and guest count already filled in.",
+        "demand_now": "1,360 Google reviews show a very busy place with no website listed.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A restaurant this busy has no page of its own on its listing."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello, this is NEXUS by DIL, an AI and software team. Hawk View Restaurant & Bar has 1,360 Google reviews, but your listing has no website where guests can see the menu or request a table. We build restaurant websites with reservations and QR menu ordering, and you can try a working demo here: https://nexusbydil.com/demos/restaurant/ Would a short call suit you early in the new year?",
+        "created": "2026-12-28T08:10+05:30"
+      }
+    },
+    "ChIJqR2KoOCzbTkR6qGBWIKll7k": {
+      "id": "ChIJqR2KoOCzbTkR6qGBWIKll7k",
+      "name": "Ishika Salon & Makeup Studio | Jaipur",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1A-82, Shiv Shakti Colony Rd, Shiv Shakti Colony, Ram Nagar, Shastri Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302016",
+      "phone": "070149 70188",
+      "phone_intl": "+91 70149 70188",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=13373339597749199338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 178,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 178 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "178 Google reviews (4.9), but no website on the Google listing.",
+      "brief": {
+        "what_we_build": "A salon website with online booking by service, stylist and slot, and a staff calendar.",
+        "what_is_needed": "No website on the listing, so bookings likely come in by phone and message.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A single salon, with website and booking in one build."
+        },
+        "client_payback": "Clients can book without waiting for a reply.",
+        "demand_now": "178 Google reviews at 4.9.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "There is nowhere online to book or see services from the listing."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello, this is NEXUS by DIL, an AI and software team. Ishika Salon & Makeup Studio has 178 Google reviews at 4.9, but your listing has no website where clients can see your services or book a time. We build online booking for salons and makeup studios, and you can try a working demo here: https://nexusbydil.com/demos/salon-booking/ Would a short call suit you early in the new year?",
+        "created": "2026-12-28T08:10+05:30"
+      }
+    },
+    "ChIJBeE8_lS5wogRfseI239lUDw": {
+      "id": "ChIJBeE8_lS5wogRfseI239lUDw",
+      "name": "Driving School of Florida- Tampa, FL",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "17814 US-41, Lutz, FL 33549",
+      "phone": "(941) 926-9650",
+      "phone_intl": "+1 941-926-9650",
+      "website": "https://www.drivingschoolfl.com/",
+      "maps_url": "https://maps.google.com/?cid=4346085240230954878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 415,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "plumm.melanie@gmail.com"
+        ]
+      },
+      "emails": [
+        "plumm.melanie@gmail.com"
+      ],
+      "email_source": "Contact page of the business website (drivingschoolfl.com/contact)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 415 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Home page asks visitors to expect longer waits for testing on Tuesdays and Saturdays; walk-ins at Lutz and Bradenton offices.",
+      "brief": {
+        "what_we_build": "Online slot booking for permit and road tests, with a token queue, a live screen and a dashboard for both offices.",
+        "what_is_needed": "Their own site warns of longer waits for testing on Tuesdays and Saturdays.",
+        "profit": {
+          "rating": "High",
+          "why": "Two offices, booking plus queue, with student reminders as likely follow-on work."
+        },
+        "client_payback": "Calmer busy days, and fewer people likely to leave because of the wait.",
+        "demand_now": "415 Google reviews at 5.0 and a published notice about busy days.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Waiting is a problem they already tell customers about."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Shorter test-day waits at your offices",
+        "body": "Hello Driving School of Florida Team,\n\nI was exploring your website and noticed that Tuesdays and Saturdays are your busiest testing days, and that walk-in visitors are asked to expect longer waits.\n\nI thought there could be an opportunity to spread out those visits and let students see their place in line before they arrive.\n\nAt NEXUS by DIL, we build customized booking and live queue systems that could help Driving School of Florida with:\n\n• Online Test Slots: Students choose a permit or road test time before they come in.\n• Live Queue Screen: Walk-ins take a token and see how many people are ahead of them.\n• Two-Office View: Lutz and Bradenton each run their own queue on one dashboard.\n• Sunset Cutoff: Road test slots stop in time to finish before sunset.\n• Front Desk Dashboard: Your team sees who is booked, waiting and finished.\n\nOur demo is set up for a clinic, but the same token booking and queue screen would be tailored to a testing office.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJd7xsmiHHwogR93Dd3ntQb7s": {
+      "id": "ChIJd7xsmiHHwogR93Dd3ntQb7s",
+      "name": "J.S. DRIVING SCHOOL INC",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "5035 E Busch Blvd #4, Tampa, FL 33617",
+      "phone": "(813) 545-1668",
+      "phone_intl": "+1 813-545-1668",
+      "website": "https://www.jsdriving.com/",
+      "maps_url": "https://maps.google.com/?cid=13506102300457660663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 324,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "j.s.drivingsch@gmail.com"
+        ]
+      },
+      "emails": [
+        "j.s.drivingsch@gmail.com"
+      ],
+      "email_source": "Published on the business website (jsdriving.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 324 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "\"Book Now\" opens a form for name, email, phone, pickup location and message, with no lesson date or time to choose. 324 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "Lesson booking with packages, pickup addresses and an instructor calendar.",
+        "what_is_needed": "The booking form has no date or time, so staff likely arrange each lesson by phone or message.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused booking build, with reminders and student records as likely follow-on work."
+        },
+        "client_payback": "Less back and forth per lesson, and package sessions are easy to track.",
+        "demand_now": "324 Google reviews at 4.8, with lessons offered seven days a week.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Multi-session packages with pickups are hard to manage by message."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online lesson booking for J.S. Driving School",
+        "body": "Hello J.S. Driving School Team,\n\nI was exploring your website and noticed that \"Book Now\" on your lesson packages opens a message form with a pickup location, but no lesson date or time to choose.\n\nI thought there could be an opportunity to let students pick their own lesson slots, so your team spends less time arranging schedules.\n\nAt NEXUS by DIL, we build customized booking systems that could help J.S. Driving School with:\n\n• Lesson Slot Booking: Students choose an open day and time that matches your 7-day schedule.\n• Package Tracking: A 3-hour or 6-hour package shows which sessions are used and which are left.\n• Pickup Details: The pickup address is saved with each lesson.\n• Instructor Calendar: Each instructor sees the day's lessons in one place.\n• Lesson Reminders: Students get a reminder before each session.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJMSW4lebFwogRwz1TMNVPMLs": {
+      "id": "ChIJMSW4lebFwogRwz1TMNVPMLs",
+      "name": "C & C Homes",
+      "segment": "realestate",
+      "demo": "realestate",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1910 N Ola Ave, Tampa, FL 33602",
+      "phone": "(813) 699-0253",
+      "phone_intl": "+1 813-699-0253",
+      "website": "http://www.ccqualityhomes.com/",
+      "maps_url": "https://maps.google.com/?cid=13488368661032025539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 25,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "ccqualityhomes@gmail.com"
+        ]
+      },
+      "emails": [
+        "ccqualityhomes@gmail.com"
+      ],
+      "email_source": "Contact page of the business website (ccqualityhomes.com/contact-us)",
+      "score": 45,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)"
+      ],
+      "found_by": "home builder in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "The \"Available Custom Homes\" section asks buyers to reach out for the current list; new homes are announced in the Instagram feed.",
+      "brief": {
+        "what_we_build": "An available-homes section with visit requests, a payment calculator and a simple leads pipeline.",
+        "what_is_needed": "Buyers cannot see the current homes on the site; they have to ask.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A small builder, but a clear gap with lead tracking as likely follow-on work."
+        },
+        "client_payback": "Buyers who ask are already interested in a specific home, so calls are likely more useful.",
+        "demand_now": "New homes are being introduced on their Instagram feed now.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "For a home builder, the homes themselves are missing from the available-homes section."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Showing your available homes online",
+        "body": "Hello C&C Homes Team,\n\nI was exploring your website and noticed that the \"Available Custom Homes\" section asks buyers to reach out for the current list, while your new homes are introduced on Instagram.\n\nI thought there could be an opportunity to show those homes on your own site, so buyers can look through them and request a visit right away.\n\nAt NEXUS by DIL, we build customized real estate websites and lead tools that could help C&C Homes with:\n\n• Available Homes Page: Each home gets its own page with photos, size and location.\n• Visit Requests: Buyers pick a time to tour a home or meet your team.\n• Easy Updates: You add a new home or mark one as sold yourself.\n• Mortgage Calculator: Buyers can estimate a monthly payment on the page.\n• Leads Pipeline: Every inquiry is saved with the home it is about.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/real-estate/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJB55tmiLDwogRWl7ELbp-Pa4": {
+      "id": "ChIJB55tmiLDwogRWl7ELbp-Pa4",
+      "name": "Kodawari Studios",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Yoga studio",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "3965 Henderson Blvd Ste C, Tampa, FL 33629",
+      "phone": "(813) 999-1874",
+      "phone_intl": "+1 813-999-1874",
+      "website": "https://www.kodawaristudios.com/",
+      "maps_url": "https://maps.google.com/?cid=12555330674275671642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 252,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "frontdesk@kodawaristudios.com"
+        ]
+      },
+      "emails": [
+        "frontdesk@kodawaristudios.com"
+      ],
+      "email_source": "Published on the business website (kodawaristudios.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 252 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "yoga studio in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Detailed FAQ page covering intro visits, memberships and booking for yoga, sauna + cold plunge and strength; it sends other questions to the front desk by phone or email.",
+      "brief": {
+        "what_we_build": "An AI assistant that answers newcomer questions from their own FAQ and sends people to the right booking page.",
+        "what_is_needed": "Three different practices and several plans mean newcomers likely have many questions before a first visit.",
+        "profit": {
+          "rating": "Medium",
+          "why": "They already have booking in place, so this is a focused add-on."
+        },
+        "client_payback": "Less front-desk time on repeat questions, and faster answers for new visitors.",
+        "demand_now": "252 Google reviews at 4.9 and a new-student intro offer on the home page.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The site already works well; this saves staff time."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "draft": {
+        "subject": "An AI assistant for Kodawari newcomers",
+        "body": "Hello Kodawari Studios Team,\n\nI was exploring your website and noticed how thorough your FAQ page is, covering the intro offer, memberships and booking, with other questions going to the front desk by phone or email.\n\nI thought there could be an opportunity to give newcomers those answers in a quick chat, wherever they are on your site.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Kodawari Studios with:\n\n• Instant FAQ Assistance: Answer common questions about the intro, visits and memberships.\n• Which Class First: Guide beginners between yoga, sauna and cold plunge, and strength.\n• Schedule Guidance: Send visitors to the right booking page.\n• Inquiry Capture: Collect details for private events and teacher training.\n• Smart Handover: Pass specific questions to your front desk instead of guessing.\n\nThe assistant would use your own verified website content and policies, ensuring visitors receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ8Yx7k4fAwogRNh1ChBKGtzM": {
+      "id": "ChIJ8Yx7k4fAwogRNh1ChBKGtzM",
+      "name": "Auto Safety Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "550 N Reo St suit 300, Tampa, FL 33609",
+      "phone": "(813) 875-4809",
+      "phone_intl": "+1 813-875-4809",
+      "website": "https://autosafetydrivingschool.com/",
+      "maps_url": "https://maps.google.com/?cid=3726594630758833462&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 274,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@autosafetydrivingschool.com"
+        ]
+      },
+      "emails": [
+        "info@autosafetydrivingschool.com"
+      ],
+      "email_source": "Published on the business website (autosafetydrivingschool.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 274 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-28",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-28T08:09+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-28T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Website covers teen and adult lessons, permits, online courses, a DMV concierge service and a driving simulator, across Tampa, Pinellas Park and Lakeland.",
+      "brief": {
+        "what_we_build": "An AI assistant that guides families to the right program and office, and collects call-back requests.",
+        "what_is_needed": "Many services across three offices likely lead to repeat questions by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "An assistant first, with inquiry tracking across offices as likely follow-on work."
+        },
+        "client_payback": "Fewer repeat calls, and evening questions are captured for the next day.",
+        "demand_now": "274 Google reviews at 4.9 and a wide list of programs.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They already take registrations online; this helps people choose."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "Free '3 AI ideas for your website' tool as a conversation starter"
+        ]
+      },
+      "draft": {
+        "subject": "Helping families choose the right driving program",
+        "body": "Hello Auto Safety Driving School Team,\n\nI was exploring your website and noticed how much you offer: teen and adult lessons, permit help, online courses, a DMV concierge service and the SANDI simulator, across three offices.\n\nI thought there could be an opportunity to help parents and new drivers find the right starting point without having to call first.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Auto Safety Driving School with:\n\n• Program Guidance: Ask a few simple questions and suggest the right lesson or course.\n• Permit Questions: Explain the permit steps using the information on your site.\n• Office Information: Point families to Tampa, Pinellas Park or Lakeland.\n• Inquiry Capture: Collect contact details from families who want a call back.\n• Smart Handover: Pass specific questions to your team instead of guessing.\n\nThe assistant would use your own verified website content and policies, ensuring families receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-28T08:10+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -23781,7 +24586,17 @@
     "auto repair shop in Tampa, FL": "2026-12-27",
     "chiropractor in Tampa, FL": "2026-12-27",
     "nail salon in Tampa, FL": "2026-12-27",
-    "cafe in Tampa, FL": "2026-12-27"
+    "cafe in Tampa, FL": "2026-12-27",
+    "beauty salon in Jaipur": "2026-12-28",
+    "restaurant in Jaipur": "2026-12-28",
+    "gym in Jaipur": "2026-12-28",
+    "boutique in Jaipur": "2026-12-28",
+    "real estate agent in Jaipur": "2026-12-28",
+    "yoga studio in Tampa, FL": "2026-12-28",
+    "furniture store in Tampa, FL": "2026-12-28",
+    "home builder in Tampa, FL": "2026-12-28",
+    "driving school in Tampa, FL": "2026-12-28",
+    "plumber in Tampa, FL": "2026-12-28"
   },
   "runs": [
     {
@@ -23867,6 +24682,9 @@
     },
     {
       "at": "2026-12-27T08:06+05:30"
+    },
+    {
+      "at": "2026-12-28T08:06+05:30"
     }
   ]
 }
