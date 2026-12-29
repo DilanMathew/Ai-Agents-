@@ -24311,6 +24311,805 @@
         "created": "2026-12-28T08:10+05:30",
         "kind": "first"
       }
+    },
+    "ChIJwTE3CAC1bTkRBnwC4-GEND0": {
+      "id": "ChIJwTE3CAC1bTkRBnwC4-GEND0",
+      "name": "B&B-Brew and Brunch",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Brunch restaurant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "O-12, Ashok Marg, Patrakar Colony, C Scheme, Ashok Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302001",
+      "phone": "077370 50765",
+      "phone_intl": "+91 77370 50765",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=4410296040813657094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 1450,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 1450 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "cafe in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "No website on the Google listing, which has 1,450 reviews (4.5).",
+      "brief": {
+        "what_we_build": "A café website with QR menu ordering and a live kitchen board.",
+        "what_is_needed": "Their Google listing has no website, so guests likely rely on third-party pages for the menu.",
+        "profit": {
+          "rating": "High",
+          "why": "A website and ordering system together, with table requests as likely follow-on work."
+        },
+        "client_payback": "Guests see the menu directly and staff likely spend less time taking orders.",
+        "demand_now": "1,450 Google reviews at 4.5 with no website listed.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy café has no page of its own on its listing."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello Brew and Brunch Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your café and noticed 1,450 Google reviews, but no website on your listing. We build café websites with QR menu ordering and a live kitchen board; you can try a working demo here: https://nexusbydil.com/demos/restaurant/ Would a 15-minute call early in the new year suit you?",
+        "created": "2026-12-29T08:10+05:30"
+      }
+    },
+    "ChIJ-egd-rC1bTkRIXJNoJNR4bA": {
+      "id": "ChIJ-egd-rC1bTkRIXJNoJNR4bA",
+      "name": "The Sense Spa in Jaipur",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Spa",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Basment, Plot, No. 128, Gopalpura Bypass Rd, Sultan Nagar, Santi Nagar, Narendra Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302019",
+      "phone": "096600 61626",
+      "phone_intl": "+91 96600 61626",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=12745558114926686753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 312,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 312 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "spa in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "No website on the Google listing, which has 312 reviews (4.9).",
+      "brief": {
+        "what_we_build": "A spa website with online booking by service, therapist and slot, plus a staff calendar.",
+        "what_is_needed": "No website on the Google listing, so bookings likely come by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A website and booking system for one location."
+        },
+        "client_payback": "Fewer booking calls and a clear day plan for staff.",
+        "demand_now": "312 Google reviews at 4.9 with no website listed.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Appointments are the core of the business."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello The Sense Spa Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your spa and noticed 312 Google reviews at 4.9, but no website on your listing. We build online booking where guests choose a service, therapist and free slot; you can try a working demo here: https://nexusbydil.com/demos/salon-booking/ Would a 15-minute call early in the new year suit you?",
+        "created": "2026-12-29T08:10+05:30"
+      }
+    },
+    "ChIJR4wbVXWzbTkRW6K8GTpdIlo": {
+      "id": "ChIJR4wbVXWzbTkRW6K8GTpdIlo",
+      "name": "Dr.Arti Singh",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Doctor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Badaya Plaza, Plot 5, Khatipura Rd, opposite to Gordhan Sky Mall, Jhotwara, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302012",
+      "phone": "063774 26577",
+      "phone_intl": "+91 63774 26577",
+      "website": "https://urologyandskin.com/",
+      "maps_url": "https://maps.google.com/?cid=6494856116742955611&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 997,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2023,
+        "emails": [
+          "drartisingh2@gmail.com",
+          "drmaheshbagriya@gmail.com"
+        ]
+      },
+      "emails": [
+        "drartisingh2@gmail.com"
+      ],
+      "email_source": "Published on the clinic website (urologyandskin.com)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2023",
+        "Busy: 997 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "skin clinic in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Two specialists at separate Jhotwara addresses with morning and evening sessions; the contact page points patients to phone numbers and WhatsApp. 997 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Online token booking with a live queue screen and reception dashboard, separate for each doctor.",
+        "what_is_needed": "Appointments go through phone and WhatsApp across two addresses.",
+        "profit": {
+          "rating": "High",
+          "why": "Two specialists with separate schedules, with reminders as likely follow-on work."
+        },
+        "client_payback": "Less phone time for reception and a calmer waiting area.",
+        "demand_now": "997 Google reviews at 4.9 and two sessions a day.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Session-based clinics likely see queues at opening time."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Token booking for Skin 360 clinic",
+        "body": "Hello Skin 360 Team,\n\nI was exploring your website and noticed that you run morning and evening sessions, and patients are asked to call or WhatsApp for an appointment.\n\nI thought there could be an opportunity to let patients book a token themselves and see when their turn is near.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Skin 360 with:\n\n• Online Tokens: Patients choose the morning or evening session and book from their phone.\n• Live Queue Screen: The waiting area shows which token is being seen.\n• Reception Dashboard: Staff see online and walk-in patients in one list.\n• Doctor-Wise Booking: Dermatology and urology each keep their own schedule and address.\n• Clear Directions: Patients are shown the correct clinic for the doctor they chose.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-29T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJpdsurAm0bTkRUjMwqwDi0-c": {
+      "id": "ChIJpdsurAm0bTkRUjMwqwDi0-c",
+      "name": "Jaipur Tour Travels",
+      "segment": "services",
+      "demo": "website",
+      "category": "Tour agency",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "79, Kalwar Scheme, Gopalbari, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302001",
+      "phone": "088906 02986",
+      "phone_intl": "+91 88906 02986",
+      "website": "http://www.jaipurtourtravels.com/",
+      "maps_url": "https://maps.google.com/?cid=16704943935347241810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 630,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2019,
+        "emails": [
+          "jaipurtourt@gmail.com"
+        ]
+      },
+      "emails": [
+        "jaipurtourt@gmail.com"
+      ],
+      "email_source": "Published on the business website (jaipurtourtravels.com)",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2019",
+        "Busy: 630 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "travel agency in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Car rental form on their site posts to the theme maker's demo address (rn53themes.net), so enquiries from it probably never reach them. Worth raising on a call."
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "The website's \"Latest news\" section still shows placeholder text (\"Long established fact that a reader distracted\"), and the footer says 2019. 630 Google reviews (4.7).",
+      "brief": {
+        "what_we_build": "A new mobile-friendly tour website with an enquiry inbox and taxi and package requests.",
+        "what_is_needed": "Placeholder text and a 2019 footer on the live site; the car rental form posts to the template maker's demo address, so enquiries from it are likely lost.",
+        "profit": {
+          "rating": "High",
+          "why": "A full rebuild plus enquiry tracking, with an AI assistant as likely follow-on work."
+        },
+        "client_payback": "Enquiries reach them and are not lost.",
+        "demand_now": "630 Google reviews at 4.7 while the site looks unfinished.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Their website form likely does not deliver enquiries to them."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "notes": "Car rental form on their site posts to the theme maker's demo address (rn53themes.net), so enquiries from it probably never reach them. Worth raising on a call.",
+      "draft": {
+        "subject": "Your tour website and booking enquiries",
+        "body": "Hello Jaipur Tour Travels Team,\n\nI was exploring your website and noticed that the \"Latest news\" section still shows placeholder text from the original template, and the footer is dated 2019.\n\nI thought there could be an opportunity to give your tours and taxi services a fresh website that turns visitors into organised enquiries.\n\nAt NEXUS by DIL, we build customised websites and enquiry systems that could help Jaipur Tour Travels with:\n\n• Fresh Tour Pages: Golden Triangle, Ranthambore and day trips, easy to read on a phone.\n• Trip Enquiries: Travellers send their dates, group size and vehicle in one form.\n• Enquiry Inbox: Every request is saved in one place with its next step.\n• Easy Text Edits: Update packages and offers yourself, without a developer.\n• AI Assistant: Answers common questions on routes and vehicles from your own content.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-29T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJ6-ZczUq1bTkRO8joYyONp7o": {
+      "id": "ChIJ6-ZczUq1bTkRO8joYyONp7o",
+      "name": "Dr sanyogita singh",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Doctor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1st Floor, A-29, Prince Rd, near Nidaan Hospital, Vidhyut Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302021",
+      "phone": "099996 30100",
+      "phone_intl": "+91 99996 30100",
+      "website": "https://drsanyogitasingh.com/",
+      "maps_url": "https://maps.google.com/?cid=13449873995304847419&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 1132,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "sanyuktskin@gmail.com"
+        ]
+      },
+      "emails": [
+        "sanyuktskin@gmail.com"
+      ],
+      "email_source": "Published on the clinic website (drsanyogitasingh.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 1132 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "skin clinic in Jaipur",
+      "status": "new",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Consultation is by appointment only, but the form takes a preferred date with no time slot. 1,132 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "Online appointment slots for consultations and procedures, with a reception dashboard and live queue screen.",
+        "what_is_needed": "Visits are by appointment only, but the form has no time slot, so staff likely call back to confirm.",
+        "profit": {
+          "rating": "High",
+          "why": "A booking system for a busy clinic with a wide treatment list, with reminders as likely follow-on work."
+        },
+        "client_payback": "Fewer call backs and a clearer day for reception.",
+        "demand_now": "1,132 Google reviews at 4.8 and an appointment-only policy.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Their policy depends on appointments."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online appointment slots for Sanyukt Skin Clinic",
+        "body": "Hello Sanyukt Skin Clinic Team,\n\nI was exploring your website and noticed that consultations are by appointment only, while the appointment form takes a preferred date but no time slot.\n\nI thought there could be an opportunity to let patients pick a confirmed time themselves, without a call back.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Sanyukt Skin Clinic with:\n\n• Confirmed Slots: Patients see free times from Monday to Saturday and book one.\n• Consultation or Procedure: Each type of visit has its own slots.\n• Reception Dashboard: Staff see the full day in one place.\n• Live Queue Screen: Patients in the clinic know when their turn is near.\n• Treatment Enquiries: Questions on laser or hair treatments are saved for follow-up.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-29T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJIRQNOdLAwogRP0V-BvT4lg8": {
+      "id": "ChIJIRQNOdLAwogRP0V-BvT4lg8",
+      "name": "Blooms & Bouquets",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Florist",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4920 Newkirk Dr Ste 7, Tampa, FL 33624",
+      "phone": "(813) 935-3017",
+      "phone_intl": "+1 813-935-3017",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=1123358884040164671&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 367,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 80,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "No website",
+        "Busy: 367 Google reviews, 4.9★"
+      ],
+      "found_by": "florist in Tampa, FL",
+      "status": "no_email",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "No website on the Google listing, which has 367 reviews (4.9).",
+      "brief": {
+        "what_we_build": "An online flower shop with a catalog, cart, orders and low-stock alerts.",
+        "what_is_needed": "No website on the Google listing, so orders likely come by phone.",
+        "profit": {
+          "rating": "High",
+          "why": "A complete online shop from scratch, with delivery scheduling as likely follow-on work."
+        },
+        "client_payback": "Orders can come in while the team is busy with arrangements.",
+        "demand_now": "367 Google reviews at 4.9 with no website listed.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Shoppers comparing florists have no page to order from on the listing."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Call script: Hello, this is NEXUS by DIL, a software team in India working remotely with US businesses. I noticed Blooms & Bouquets has 367 Google reviews at 4.9 but no website on the listing. We build online flower shops with a catalog, cart and order list, and you can try a working demo at https://nexusbydil.com/demos/retail-store/ What is the best email address to send a short note to?",
+        "created": "2026-12-29T08:10+05:30"
+      }
+    },
+    "ChIJ52psaGbrwogReHKDZtCywNI": {
+      "id": "ChIJ52psaGbrwogReHKDZtCywNI",
+      "name": "Maikel's Bakery",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "7331 W Waters Ave, Tampa, FL 33634",
+      "phone": "(813) 249-7550",
+      "phone_intl": "+1 813-249-7550",
+      "website": "https://www.maikelsbakery.com/",
+      "maps_url": "https://maps.google.com/?cid=15186334551636144760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 3.4,
+      "reviews": 941,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@maikelsbakery.com"
+        ]
+      },
+      "emails": [],
+      "email_source": "website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 941 Google reviews, 3.4★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Tampa, FL",
+      "status": "no_email",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "The address info@maikelsbakery.com was found on that site, but the site does not appear to be run by the bakery, so it was not used."
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "The website linked from their Google listing (maikelsbakery.com) shows articles about other chains' menus and hours, not the bakery's own products. 941 Google reviews (3.4).",
+      "brief": {
+        "what_we_build": "A bakery website of their own with an online menu and ordering.",
+        "what_is_needed": "The website on their Google listing carries articles about other restaurant chains.",
+        "profit": {
+          "rating": "High",
+          "why": "A new website with ordering, starting from an urgent problem."
+        },
+        "client_payback": "Customers who click from Google reach the real bakery.",
+        "demand_now": "941 Google reviews, with a listing that sends people to the wrong content.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Their Google listing currently points customers away from them."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "notes": "The address info@maikelsbakery.com was found on that site, but the site does not appear to be run by the bakery, so it was not used.",
+      "draft": {
+        "whatsapp": "Call script: Hello, this is NEXUS by DIL, a software team in India working remotely with US businesses. The website linked from your Google listing shows articles about other restaurants' menus instead of your bakery, so customers may be confused. We build websites with online menus and ordering, and you can try a working demo at https://nexusbydil.com/demos/restaurant/ What is the best email address to send the details to?",
+        "created": "2026-12-29T08:10+05:30"
+      }
+    },
+    "ChIJ9XKAP87GwogRcS24QxQ6NUw": {
+      "id": "ChIJ9XKAP87GwogRcS24QxQ6NUw",
+      "name": "The Cut Barbershop",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Barber shop",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "902 W Busch Blvd, Tampa, FL 33612",
+      "phone": "(813) 935-3233",
+      "phone_intl": "+1 813-935-3233",
+      "website": "http://thecuttampa.com/",
+      "maps_url": "https://maps.google.com/?cid=5491359179358088561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 646,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "corygreenzweig@gmail.com"
+        ]
+      },
+      "emails": [
+        "corygreenzweig@gmail.com"
+      ],
+      "email_source": "Published on the business website (thecuttampa.com)",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 646 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "barber shop in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Each barber has a separate \"Book Now\" button and most list their own cell number; the banner says call to book. 646 Google reviews (4.9), open since 2005.",
+      "brief": {
+        "what_we_build": "One shop-branded booking page for all barbers with a shared staff calendar.",
+        "what_is_needed": "Clients pick a barber first, then use a separate booking link or a cell number.",
+        "profit": {
+          "rating": "Medium",
+          "why": "They already use a booking service per barber, so the value is in one shared view."
+        },
+        "client_payback": "Open chairs are easier to fill and fewer calls interrupt a haircut.",
+        "demand_now": "646 Google reviews at 4.9 and a team of several barbers.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "They can already take bookings; this makes it simpler."
+        },
+        "premium": [
+          "A working demo for their exact business type to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "One booking page for The Cut Barbershop",
+        "body": "Hello The Cut Barbershop Team,\n\nI was exploring your website and noticed that each barber has a separate \"Book Now\" button, while the top of the page asks clients to call for an appointment.\n\nI thought there could be an opportunity to bring the whole team into one booking page, so a client can find the next open chair.\n\nAt NEXUS by DIL, we build customized booking systems that could help The Cut Barbershop with:\n\n• One Team Calendar: Clients see open times for every barber on one page.\n• Next Available Chair: Anyone without a favorite barber can take the first open slot.\n• Book by Service: Fades, kids haircuts and beard trims each have their own time length.\n• Staff View: Each barber sees the bookings for the day.\n• Your Branding: The page carries your shop name, services and prices.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-29T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJOyik0sDrwogR847NYBDyeGM": {
+      "id": "ChIJOyik0sDrwogR847NYBDyeGM",
+      "name": "Enchanted Florist of Tampa",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Florist",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4809 E Busch Blvd G1, Tampa, FL 33612",
+      "phone": "(813) 455-2067",
+      "phone_intl": "+1 813-455-2067",
+      "website": "http://www.enchantedfloristoftampa.com/",
+      "maps_url": "https://maps.google.com/?cid=7167744959117627123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 253,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2018,
+        "emails": []
+      },
+      "emails": [
+        "Enchantedfloristoftampa@gmail.com"
+      ],
+      "email_source": "Published on the business website contact page (enchantedfloristoftampa.com)",
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2018",
+        "Busy: 253 Google reviews, 4.7★"
+      ],
+      "found_by": "florist in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Beyond online bouquets they offer proposal, beach proposal and hotel room setups, and advertise 24-hour customer service by phone. 253 Google reviews (4.7).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers setup and delivery questions and captures event inquiries.",
+        "what_is_needed": "Custom setups likely need many questions answered by phone, at any hour.",
+        "profit": {
+          "rating": "Medium",
+          "why": "An assistant first, with event inquiry tracking as likely follow-on work."
+        },
+        "client_payback": "Fewer repeat calls and event details collected up front.",
+        "demand_now": "253 Google reviews at 4.7 and round-the-clock phone service.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "They promise 24-hour service, which is hard for a small team by phone alone."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Helping with proposal and event setup questions",
+        "body": "Hello Enchanted Florist of Tampa Team,\n\nI was exploring your website and noticed that alongside your bouquets you offer proposal, beach proposal and hotel room setups, with 24-hour customer service by phone.\n\nI thought there could be an opportunity to answer common questions and collect event details online, even when your team is busy with arrangements.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Enchanted Florist of Tampa with:\n\n• Setup Guidance: Help customers compare proposal, beach and hotel room options.\n• Event Inquiry Capture: Collect the date, location and style before you call back.\n• Delivery Questions: Explain hours and same-day delivery using your own policies.\n• Bouquet Suggestions: Point shoppers to arrangements that suit the occasion.\n• Smart Handover: Pass custom requests to your team instead of guessing.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-29T08:10+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJn_o0R-TAwogRKmVA76Nycdo": {
+      "id": "ChIJn_o0R-TAwogRKmVA76Nycdo",
+      "name": "Carrollwood Florist",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Florist",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "11745 N Dale Mabry Hwy, Tampa, FL 33618",
+      "phone": "(813) 962-1917",
+      "phone_intl": "+1 813-962-1917",
+      "website": "https://www.carrollwoodflorist.com/",
+      "maps_url": "https://maps.google.com/?cid=15740488221055804714&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1419,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "customerservice@carrollwoodflorist.com"
+        ]
+      },
+      "emails": [
+        "customerservice@carrollwoodflorist.com"
+      ],
+      "email_source": "Published on the business website (carrollwoodflorist.com)",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 1419 Google reviews, 4.9★"
+      ],
+      "found_by": "florist in Tampa, FL",
+      "status": "new",
+      "added_on": "2026-12-29",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-29T08:10+05:30",
+          "event": "First email written but NOT drafted in Gmail: connector is still signed in to a different mailbox. Status stays \"new\"; create the draft from draft.subject/body in the NEXUS mailbox on the next run."
+        }
+      ],
+      "insight": "Family-owned for over 30 years, with same-day delivery; the shop closes at 3 pm on Saturday and all day Sunday. 1,419 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "An AI assistant for delivery, occasion and wedding questions, with inquiry capture.",
+        "what_is_needed": "Questions that come in on Saturday evening or Sunday likely wait until Monday.",
+        "profit": {
+          "rating": "Medium",
+          "why": "An assistant first; they already sell online, so the scope is focused."
+        },
+        "client_payback": "After-hours questions get answers and wedding inquiries are saved.",
+        "demand_now": "1,419 Google reviews at 4.9 and a wide range of occasions.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Online ordering already works; this helps with questions."
+        },
+        "premium": [
+          "Working software early, with plain communication",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Answering flower questions after hours",
+        "body": "Hello Carrollwood Florist Team,\n\nI was exploring your website and noticed that you offer same-day delivery and wedding flowers, while the shop closes at 3 pm on Saturday and stays closed on Sunday.\n\nI thought there could be an opportunity to help customers who have questions in those hours, before they order.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Carrollwood Florist with:\n\n• Instant FAQ Assistance: Answer questions on delivery areas, hours and your guarantee.\n• Occasion Guidance: Point shoppers to birthday, sympathy or new baby flowers.\n• Wedding Inquiry Capture: Collect the date, venue and style for your team.\n• Prom Orders: Explain corsage and boutonniere options from your site.\n• Smart Handover: Save special requests for your florists to answer.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2026-12-29T08:10+05:30",
+        "kind": "first"
+      }
     }
   },
   "searched": {
@@ -24596,7 +25395,17 @@
     "furniture store in Tampa, FL": "2026-12-28",
     "home builder in Tampa, FL": "2026-12-28",
     "driving school in Tampa, FL": "2026-12-28",
-    "plumber in Tampa, FL": "2026-12-28"
+    "plumber in Tampa, FL": "2026-12-28",
+    "coaching centre in Jaipur": "2026-12-29",
+    "travel agency in Jaipur": "2026-12-29",
+    "skin clinic in Jaipur": "2026-12-29",
+    "spa in Jaipur": "2026-12-29",
+    "cafe in Jaipur": "2026-12-29",
+    "physical therapy clinic in Tampa, FL": "2026-12-29",
+    "barber shop in Tampa, FL": "2026-12-29",
+    "bakery in Tampa, FL": "2026-12-29",
+    "pilates studio in Tampa, FL": "2026-12-29",
+    "florist in Tampa, FL": "2026-12-29"
   },
   "runs": [
     {
@@ -24685,6 +25494,9 @@
     },
     {
       "at": "2026-12-28T08:06+05:30"
+    },
+    {
+      "at": "2026-12-29T08:06+05:30"
     }
   ]
 }

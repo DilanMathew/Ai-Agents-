@@ -278,6 +278,27 @@
         "callout": "Who checks it before it sends?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-29",
+      "status": "draft",
+      "topic": "Discussion: Adobe's new tools let stores deal with customers' personal AI shopping agents. Is a small shop's website ready for an AI customer?",
+      "source_title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping (16 Dec 2026)",
+      "source_url": "https://www.businesswire.com/news/home/20261216914579/en/Adobe-Unveils-New-Tools-to-Help-Brands-Win-Customers-as-Personal-AI-Agents-Rapidly-Reshape-Shopping",
+      "text": "If a customer's AI does the shopping, will your shop even be on its list?\n\nOn 16 December, Adobe unveiled tools that help brands recognise shoppers' personal AI agents, deal with them and complete a sale. The merchant decides which products, offers and actions those agents can reach. Adobe's business agent is only with a limited number of its customers for now.\n\nThe upside for a small shop: an AI assistant doesn't care how big your brand is. If your products, stock and delivery details are clear, it has something to work with.\n\nThe catch: websites aren't always ready for it. Adobe's own figures say 10% of the retail pages AI agents visited during Cyber Week ended in an error or a blocked visit. And a shop with no website at all gives an agent very little to go on.\n\nOur view: you don't need big-brand tools yet. Start with a clean catalogue, correct stock and clear policies. That helps people today and AI shoppers tomorrow.\n\nThat's the kind of thing we build here at NEXUS by DIL: online shops with a catalogue, cart, orders and stock alerts, for small businesses in India and the USA. Try the demo: https://nexusbydil.com/demos/retail-store/\n\nWould you let a customer's AI place an order in your shop, or do you want a person to confirm it? Tell us in the comments.\n\n#AI #AgenticAI #SmallBusiness #Retail #NEXUSbyDIL",
+      "first_comment": "Source: Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping (16 Dec 2026) https://www.businesswire.com/news/home/20261216914579/en/Adobe-Unveils-New-Tools-to-Help-Brands-Win-Customers-as-Personal-AI-Agents-Rapidly-Reshape-Shopping",
+      "image_idea": "An AI assistant holding a shopping list at the door of a small shop",
+      "image": {
+        "headline": "Is your shop ready for an AI customer?",
+        "points": [
+          "Customer asks their AI",
+          "AI checks your shop",
+          "You set what it can do",
+          "Customer gets the order"
+        ],
+        "callout": "Can the AI read your website?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
