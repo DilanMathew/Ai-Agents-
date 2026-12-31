@@ -13378,7 +13378,7 @@
         "Busy: 454 Google reviews, 4.8★"
       ],
       "found_by": "real estate agent in Noida",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -13409,6 +13409,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -13442,7 +13446,7 @@
       },
       "thread_id": "1a27cbc77ca1b979",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -13493,7 +13497,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Noida",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -13524,6 +13528,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -13557,7 +13565,7 @@
       },
       "thread_id": "1a27cbc79c26e2c6",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -13608,7 +13616,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "gym in Noida",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -13639,6 +13647,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -13672,7 +13684,7 @@
       },
       "thread_id": "1a27cbc7a1af2cd2",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -13724,7 +13736,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -13755,6 +13767,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -13788,7 +13804,7 @@
       },
       "thread_id": "1a27cbc7f7651a48",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -13840,7 +13856,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physical therapy clinic in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -13871,6 +13887,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -13904,7 +13924,7 @@
       },
       "thread_id": "1a27cbc823993f0f",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -13955,7 +13975,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -13986,6 +14006,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -14019,7 +14043,7 @@
       },
       "thread_id": "1a27cbc7d0400aeb",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -14069,7 +14093,7 @@
         "Weak website: last updated ~2022"
       ],
       "found_by": "home builder in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-16",
       "followups": 1,
       "history": [
@@ -14100,6 +14124,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "brief": {
@@ -14133,7 +14161,7 @@
       },
       "thread_id": "1a27cbc809b63291",
       "contacted_on": "2026-12-16",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -14350,7 +14378,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "fitness studio in Noida",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -14381,6 +14409,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "629 Google reviews at 5.0; offers yoga, Zumba, Pilates, rehab, calisthenics, strength; site's main call to action is 'Talk to Us' plus a WhatsApp chat button.",
@@ -14414,7 +14446,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -14466,7 +14498,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "skin clinic in Noida",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -14497,6 +14529,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "439 Google reviews (4.9); two locations (Noida, Mayur Vihar); many treatments with dedicated FAQ pages; 'Book Appointment' buttons link to the contact page.",
@@ -14530,7 +14566,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -14581,7 +14617,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Noida",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -14612,6 +14648,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "226 Google reviews (4.9); homepage 'What's New!' and 'Explore Popular Destinations' sections show 'Lorem ipsum' placeholder text.",
@@ -14645,7 +14685,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -14786,7 +14826,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -14817,6 +14857,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "In Buckhead since 2008, 663 Google reviews (4.8); reservations page: 'To make a reservation, please call 404-816-4511.'",
@@ -14850,7 +14894,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -14902,7 +14946,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -14933,6 +14977,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "122 Google reviews (4.9); site process starts with 'Fill Out a Form / Call'; serves Grant Park, EAV, Reynoldstown, Virginia Highlands, Decatur.",
@@ -14966,7 +15014,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -15017,7 +15065,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -15048,6 +15096,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "81 Google reviews (4.9); 20+ years in business per site; footer 'Copyright © 2025'; 'Get Estimate' buttons open an external form; serves Norcross, Alpharetta, Peachtree Corners, Johns Creek, Sandy Springs.",
@@ -15081,7 +15133,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -15132,7 +15184,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -15163,6 +15215,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "170 Google reviews (4.9); many programs by age and instrument; first lesson 50% off offer; enrollment and members area already online.",
@@ -15196,7 +15252,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -15247,7 +15303,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Atlanta, GA",
-      "status": "followup_1",
+      "status": "lost",
       "added_on": "2026-12-17",
       "followups": 1,
       "history": [
@@ -15278,6 +15334,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 2 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "321 Google reviews (4.9) on Monroe Dr NE; homepage title 'Home 2021'; site has Home, Gift Certificates, Contact, Policies pages; Acuity booking embedded; Square gift cards.",
@@ -15311,7 +15371,7 @@
         ]
       },
       "contacted_on": "2026-12-17",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "last_followup_on": "2026-12-23",
       "followup_draft": {
         "n": 2,
@@ -15362,7 +15422,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tuition centre in Noida",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15385,6 +15445,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Website noidatuition.com is a free Google Sites page; newest test papers posted are from April 2024; 101 Google reviews; 'Take Demo Class' heading.",
@@ -15417,7 +15481,7 @@
       },
       "thread_id": "1a28705c5b1330fe",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r7202706113882850507",
@@ -15760,7 +15824,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dance studio in Atlanta, GA",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15783,6 +15847,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Adult dance and Pilates/reformer studio at Emory Point; website footer says © 2023; 89 Google reviews (4.6).",
@@ -15815,7 +15883,7 @@
       },
       "thread_id": "1a28705c6bf1af46",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r6726032601702382678",
@@ -15865,7 +15933,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Atlanta, GA",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15888,6 +15956,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Site lists hours 'Mon - Sat: 8:00 - 6:00 / Closed on Sundays' and pushes calls to (404) 905-5141; 223 Google reviews (4.8); online booking exists.",
@@ -15920,7 +15992,7 @@
       },
       "thread_id": "1a28705c82318a83",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r8493561053986737182",
@@ -15970,7 +16042,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Atlanta, GA",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-18",
       "followups": 0,
       "history": [
@@ -15993,6 +16065,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Wix site with online booking, but header says 'Text or Call for a Free Estimate! (470) 656-0728'; 176 Google reviews (5.0).",
@@ -16025,7 +16101,7 @@
       },
       "thread_id": "1a28705ca059a45c",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-2725526429869942089",
@@ -16420,7 +16496,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "yoga studio in Noida",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16443,6 +16519,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "draft": {
@@ -16474,7 +16554,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r4765147075202070675",
@@ -16524,7 +16604,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bridal makeup studio in Noida",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16547,6 +16627,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "draft": {
@@ -16578,7 +16662,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-4721353952229987125",
@@ -16629,7 +16713,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16652,6 +16736,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "draft": {
@@ -16683,7 +16771,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r6692185984237786604",
@@ -16735,7 +16823,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16758,6 +16846,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "draft": {
@@ -16788,7 +16880,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-7131963981446603392",
@@ -16838,7 +16930,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "hair salon in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16861,6 +16953,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "draft": {
@@ -16892,7 +16988,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-422840596649101580",
@@ -16942,7 +17038,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-19",
       "followups": 0,
       "history": [
@@ -16965,6 +17061,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "draft": {
@@ -16996,7 +17096,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-8944312381188978625",
@@ -17223,7 +17323,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Noida",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17246,6 +17346,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Website page title (shown in Google results) reads 'Best Event Management Comapny in Noida' — 'Company' misspelt; enquiries go by phone/WhatsApp.",
@@ -17277,7 +17381,7 @@
       },
       "thread_id": "1a29153d9c45c574",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r6883133513715344762",
@@ -17327,7 +17431,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Noida",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17350,6 +17454,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Site lists decor themes (Haldi, Butterfly, Jungle Safari birthdays...) but each ends in 'Contact Us' — every booking starts with a call or WhatsApp.",
@@ -17381,7 +17489,7 @@
       },
       "thread_id": "1a29153dab0dfab7",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r6220304834021257130",
@@ -17576,7 +17684,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "chiropractor in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17599,6 +17707,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "634 Google reviews; site says 'No Appointment Necessary' (walk-ins) but footer reads Copyright © 2016.",
@@ -17630,7 +17742,7 @@
       },
       "thread_id": "1a29153dc5ea07e9",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r7144369467104736467",
@@ -17680,7 +17792,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cafe in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17703,6 +17815,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Website's ordering links go to DoorDash and Uber Eats; no ordering from their own menu at the table or on the site.",
@@ -17734,7 +17850,7 @@
       },
       "thread_id": "1a29153de09a11d1",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r7228817838117639287",
@@ -17784,7 +17900,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "nail salon in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-20",
       "followups": 0,
       "history": [
@@ -17807,6 +17923,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "910 Google reviews but the Google listing links to a Vagaro page (mysite.vagaro.com), not their own website.",
@@ -17838,7 +17958,7 @@
       },
       "thread_id": "1a29153e1a71b31e",
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-2871013809318570841",
@@ -17960,7 +18080,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "courier service in Noida",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -17983,6 +18103,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Homepage welcome section describes 'International Couriers Service Consulting Engineers Private Limited', a Ghaziabad company designing highways and bridges: leftover template text. 79 Google reviews; enquiries via contact form and WhatsApp.",
@@ -18015,7 +18139,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-3869865641925743685",
@@ -18065,7 +18189,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dental clinic in Gurugram",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18088,6 +18212,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "543 Google reviews; every 'Book an Appointment' / 'Schedule Appointment' button on the site opens a WhatsApp link (wa.link); footer says Copyright 2025.",
@@ -18120,7 +18248,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r4886043909379319795",
@@ -18170,7 +18298,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "restaurant in Gurugram",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18193,6 +18321,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "306 Google reviews; contact page says 'Contact us for the reservation' (phone/email only); site blog archive's latest post is August 2022; online ordering on a separate shop site.",
@@ -18225,7 +18357,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r6003373803850148689",
@@ -18423,7 +18555,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18446,6 +18578,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Teen course sign-up is by emailing 12 items of student info (name, address, height, eye colour...) to a Yahoo address; site has no mobile viewport (not mobile-friendly); 63 Google reviews.",
@@ -18478,7 +18614,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r2868080964270302942",
@@ -18529,7 +18665,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18552,6 +18688,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "339 Google reviews; site lists lesson packages and '7 days a week' but booking is only via a contact form or phone; footer reads '2018 © Expert Driving School Inc.'",
@@ -18584,7 +18724,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r7320093384281775545",
@@ -18635,7 +18775,7 @@
         "Busy: 505 Google reviews, 4.9★"
       ],
       "found_by": "furniture store in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18658,6 +18798,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "505 Google reviews; website footer reads '© Copyright 2020'; large category menu of furniture but 'How to order' page is nearly empty.",
@@ -18690,7 +18834,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r980351426154680207",
@@ -18740,7 +18884,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "plumber in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-21",
       "followups": 0,
       "history": [
@@ -18763,6 +18907,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "431 Google reviews (5.0); site has many water-issue pages (bad tasting, cloudy, hard water, iron stains, sulfur odor, well water) and a 'Schedule Now' button; emergency plumbing promoted.",
@@ -18795,7 +18943,7 @@
         ]
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-6398252352511779337",
@@ -18918,7 +19066,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Gurugram",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -18941,6 +19089,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "729 Google reviews (5.0); site covers Manali, Jaipur, Nainital, Tirthan Valley and Char Dham trips, with enquiries going through a contact form, phone, WhatsApp and a Gmail address.",
@@ -18973,7 +19125,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-2774962029507467623",
@@ -19023,7 +19175,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "coaching centre in Gurugram",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19046,6 +19198,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Homepage banner still announces the UPSC Prelims 2024 notification as NEW (seen 22 Dec 2026); 412 Google reviews (4.5).",
@@ -19078,7 +19234,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r7877308531857173924",
@@ -19129,7 +19285,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Gurugram",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19152,6 +19308,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Site lists around 20 India and international tour categories, each leading to an 'Enquire Now' form; 402 Google reviews (4.8).",
@@ -19184,7 +19344,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r8116497959357792628",
@@ -19377,7 +19537,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bakery in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19400,6 +19560,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Whole cakes and dozens are ordered by typing the order into a website form, with replies promised within 24-48 hours; 504 Google reviews (4.8).",
@@ -19432,7 +19596,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r3768386367418937649",
@@ -19482,7 +19646,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "pilates studio in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19505,6 +19669,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Group sessions book online through Mindbody, but private sessions and the required Newbie Package are arranged by email; 55 Google reviews (5.0).",
@@ -19537,7 +19705,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r8114637660311342404",
@@ -19587,7 +19755,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physical therapy clinic in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19610,6 +19778,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Appointments are requested through a contact form with a preferred date, with no live time slots; privacy policy text on the contact page still contains '[insert contact information]'. 195 Google reviews (5.0).",
@@ -19642,7 +19814,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-5710451654000098995",
@@ -19693,7 +19865,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "barber shop in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19716,6 +19888,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Haircuts book online through Booker, but the site asks clients to call for beard or neck trims; footer copyright is 2017. 510 Google reviews (4.6).",
@@ -19748,7 +19924,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-246768150130782250",
@@ -19798,7 +19974,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bakery in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-22",
       "followups": 0,
       "history": [
@@ -19821,6 +19997,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Site has a gallery of custom cakes by occasion and a separate Cake Inquiry page for personalized cakes; 643 Google reviews (4.5).",
@@ -19853,7 +20033,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-72093773610997425",
@@ -20293,7 +20473,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -20316,6 +20496,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Private, group and in-home lessons from Charlotte and Waxhaw; the 'Get started' step is an inquiry form, not a lesson time; 154 Google reviews (4.9).",
@@ -20348,7 +20532,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-2569107128038606294",
@@ -20398,7 +20582,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -20421,6 +20605,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Wide service list (design, drainage, hardscape, turf, lighting) across NC and SC; quotes are requested by call, text, email or web form; 296 Google reviews (4.9).",
@@ -20453,7 +20641,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-5757461536867403928",
@@ -20503,7 +20691,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "martial arts school in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -20526,6 +20714,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Full weekly timetable on the site, but the free trial is a contact form, and class changes are posted on Facebook or Instagram; 69 Google reviews (5.0).",
@@ -20558,7 +20750,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-3984074745126786186",
@@ -20608,7 +20800,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "day spa in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -20631,6 +20823,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Two Uptown Charlotte booking locations, plus memberships, gift cards, monthly specials and corporate mobile services on the site; 925 Google reviews (4.8).",
@@ -20663,7 +20859,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-3744897974573537861",
@@ -20713,7 +20909,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Charlotte, NC",
-      "status": "contacted",
+      "status": "lost",
       "added_on": "2026-12-23",
       "followups": 0,
       "history": [
@@ -20736,6 +20932,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "Follow-up 1 drafted in the original Gmail thread; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner discarded the follow-up draft (thread found in Gmail Trash, follow-up not sent)"
         }
       ],
       "insight": "Long FAQ page covering trials, rescheduling, billing and closures, and four locations listed on the site; 331 Google reviews (4.9).",
@@ -20768,7 +20968,7 @@
         "kind": "first"
       },
       "contacted_on": "2026-12-23",
-      "followup_draft_pending": true,
+      "followup_draft_pending": false,
       "followup_draft": {
         "n": 1,
         "gmail_draft_id": "r-7324618133657351906",
@@ -20819,7 +21019,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tuition centre in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -20834,6 +21034,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Contact page still has template placeholder text under \"Have Any Question?\", and the pages have no mobile viewport setting; 172 Google reviews (5.0).",
@@ -20864,7 +21068,8 @@
         "kind": "first",
         "gmail_draft_id": "r-6022300735265793350"
       },
-      "thread_id": "1a2c4d2be9cd2e85"
+      "thread_id": "1a2c4d2be9cd2e85",
+      "contacted_on": "2026-12-30"
     },
     "ChIJkcypqBUZDTkRawpcVG6tyzI": {
       "id": "ChIJkcypqBUZDTkRawpcVG6tyzI",
@@ -20897,9 +21102,7 @@
           "info@makeupbygarima.com"
         ]
       },
-      "emails": [
-        "info@makeupbygarima.com"
-      ],
+      "emails": [],
       "email_source": "Business website contact page (makeupbygarima.com/contact-us)",
       "score": 90,
       "priority": "High",
@@ -20910,7 +21113,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bridal makeup studio in Gurugram",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -20925,6 +21128,18 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Email bounced on 30 Dec (info@makeupbygarima.com), address removed"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "WhatsApp opener written because the email bounced"
         }
       ],
       "insight": "Site asks clients to call or email for bookings; the contact form has no date or service choice; footer says 2022; 138 Google reviews (4.9).",
@@ -20952,9 +21167,11 @@
         "body": "Hello Makeup By Garima Team,\n\nI was exploring your website and noticed that bookings are taken by call, WhatsApp or email, and that the contact form does not ask for the event date or the service needed.\n\nI thought there could be an opportunity to let brides check a date and send you a complete booking request in one step.\n\nAt NEXUS by DIL, we build customised booking systems that could help Makeup By Garima with:\n\n• Online Booking: Clients pick the service, date and time slot themselves.\n• Bridal Enquiry Details: Collect the event date, venue and number of people at the start.\n• Staff Calendar: See studio and on-site bookings together in one calendar.\n• Service Pages: Show bridal, engagement and party makeup clearly, with a booking button on each.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
         "created": "2026-12-30T08:14+05:30",
         "kind": "first",
-        "gmail_draft_id": "r-7180273378802887345"
+        "gmail_draft_id": "r-7180273378802887345",
+        "whatsapp": "Hello Makeup By Garima Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I noticed your 138 Google reviews at 4.9 and saw that the contact form on your website doesn't ask for the event date or service. We build online booking for makeup studios; you can try a working demo here: https://nexusbydil.com/demos/salon-booking/ Would a 15-minute call early in the new year suit you?"
       },
-      "thread_id": "1a2c4d2c01557f16"
+      "thread_id": "1a2c4d2c01557f16",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ4wwI7qIZDTkRQl4TSxuTMdo": {
       "id": "ChIJ4wwI7qIZDTkRQl4TSxuTMdo",
@@ -21000,7 +21217,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physiotherapy clinic in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -21015,6 +21232,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Book Appointment is a request form with a date but no time slots or choice of doctor; 942 Google reviews (4.9).",
@@ -21044,7 +21265,8 @@
         "kind": "first",
         "gmail_draft_id": "r2749863016972009355"
       },
-      "thread_id": "1a2c4d2c2b176915"
+      "thread_id": "1a2c4d2c2b176915",
+      "contacted_on": "2026-12-30"
     },
     "ChIJeayfdfAZDTkRWmrSLck7cXU": {
       "id": "ChIJeayfdfAZDTkRWmrSLck7cXU",
@@ -21234,7 +21456,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event planner in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -21249,6 +21471,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Contact form asks for venue and service but has no event date field or call scheduling; long FAQ page; 105 Google reviews (5.0).",
@@ -21278,7 +21504,8 @@
         "kind": "first",
         "gmail_draft_id": "r2390328215318257874"
       },
-      "thread_id": "1a2c4d4d524411cf"
+      "thread_id": "1a2c4d4d524411cf",
+      "contacted_on": "2026-12-30"
     },
     "ChIJEwI-O-yfVogR8MAejGoLH6o": {
       "id": "ChIJEwI-O-yfVogR8MAejGoLH6o",
@@ -21322,7 +21549,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event planner in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -21337,6 +21564,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Founder answers every inquiry personally within 48 hours; three service tiers explained across service and FAQ pages; 32 Google reviews (5.0).",
@@ -21366,7 +21597,8 @@
         "kind": "first",
         "gmail_draft_id": "r-6973460158346500163"
       },
-      "thread_id": "1a2c4d4d629c90ad"
+      "thread_id": "1a2c4d4d629c90ad",
+      "contacted_on": "2026-12-30"
     },
     "ChIJPy7BinbK22cRD1w2qeiRC0E": {
       "id": "ChIJPy7BinbK22cRD1w2qeiRC0E",
@@ -21413,7 +21645,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event planner in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -21428,6 +21660,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Event inquiries go through one message form; four packages plus decor and vendor services; 73 Google reviews (5.0).",
@@ -21457,7 +21693,8 @@
         "kind": "first",
         "gmail_draft_id": "r-709548507546360384"
       },
-      "thread_id": "1a2c4d4d96331f5b"
+      "thread_id": "1a2c4d4d96331f5b",
+      "contacted_on": "2026-12-30"
     },
     "ChIJCXESGIuQVogRoCRsKiDmbE8": {
       "id": "ChIJCXESGIuQVogRoCRsKiDmbE8",
@@ -21502,7 +21739,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-24",
       "followups": 0,
       "history": [
@@ -21517,6 +21754,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Book Now page is a request form and the team follows up with a quote and schedule; 427 Google reviews (4.8).",
@@ -21546,7 +21787,8 @@
         "kind": "first",
         "gmail_draft_id": "r-3417925180271119692"
       },
-      "thread_id": "1a2c4d4db9dec7f4"
+      "thread_id": "1a2c4d4db9dec7f4",
+      "contacted_on": "2026-12-30"
     },
     "ChIJDxlBcZJFGGQR0aT_NnUizz8": {
       "id": "ChIJDxlBcZJFGGQR0aT_NnUizz8",
@@ -21807,7 +22049,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -21822,6 +22064,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Corporate events, gifting and weddings all lead to one general message form (name, email, phone, message); 995 Google reviews (4.9).",
@@ -21851,7 +22097,8 @@
         "kind": "first",
         "gmail_draft_id": "r-1489143146267031588"
       },
-      "thread_id": "1a2c4d2c4c3d6309"
+      "thread_id": "1a2c4d2c4c3d6309",
+      "contacted_on": "2026-12-30"
     },
     "ChIJUTznFZkZDTkRHMolur0v2JU": {
       "id": "ChIJUTznFZkZDTkRHMolur0v2JU",
@@ -21896,7 +22143,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "yoga studio in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -21911,6 +22158,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Home page still features a retreat dated 30 January to 3 February 2024 under \"Recent Events\"; several centres in Gurugram and Delhi; 235 Google reviews (4.9).",
@@ -21940,7 +22191,8 @@
         "kind": "first",
         "gmail_draft_id": "r3542162969035084239"
       },
-      "thread_id": "1a2c4d2c50593904"
+      "thread_id": "1a2c4d2c50593904",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ4arWMFQXDTkR-oV4gAy-1PE": {
       "id": "ChIJ4arWMFQXDTkR-oV4gAy-1PE",
@@ -21985,7 +22237,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "yoga studio in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -22000,6 +22252,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Time table page lists class times for India (IST) and Australia (AEST) but has no booking option; 208 Google reviews (5.0).",
@@ -22029,7 +22285,8 @@
         "kind": "first",
         "gmail_draft_id": "r3282786398776310695"
       },
-      "thread_id": "1a2c4d2c79e58e05"
+      "thread_id": "1a2c4d2c79e58e05",
+      "contacted_on": "2026-12-30"
     },
     "ChIJMzm4UCcDVIgRwJyqyBxNCBc": {
       "id": "ChIJMzm4UCcDVIgRwJyqyBxNCBc",
@@ -22073,7 +22330,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event planner in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -22088,6 +22345,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Home page shows \"Website in Construction\" several times and the gallery page has \"Lorem ipsum\" text; 24 Google reviews (5.0).",
@@ -22117,7 +22378,8 @@
         "kind": "first",
         "gmail_draft_id": "r1788794782867220313"
       },
-      "thread_id": "1a2c4d4dd0b18c70"
+      "thread_id": "1a2c4d4dd0b18c70",
+      "contacted_on": "2026-12-30"
     },
     "ChIJnejvPoGeVogRHUMeYHrr46s": {
       "id": "ChIJnejvPoGeVogRHUMeYHrr46s",
@@ -22161,7 +22423,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event planner in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -22176,6 +22438,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Services page asks couples to get in touch to schedule a consultation, but the contact page shows only a phone number and Instagram, with no form; 37 Google reviews (5.0).",
@@ -22205,7 +22471,8 @@
         "kind": "first",
         "gmail_draft_id": "r3125883843012378701"
       },
-      "thread_id": "1a2c4d4dfc114142"
+      "thread_id": "1a2c4d4dfc114142",
+      "contacted_on": "2026-12-30"
     },
     "ChIJj9ZYg5kEVIgRyG8y6oV9Gdw": {
       "id": "ChIJj9ZYg5kEVIgRyG8y6oV9Gdw",
@@ -22250,7 +22517,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -22265,6 +22532,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Free estimate form collects address, bedrooms, bathrooms and square footage to arrange an estimate at the home; 1,023 Google reviews (4.9).",
@@ -22294,7 +22565,8 @@
         "kind": "first",
         "gmail_draft_id": "r6184275948808779246"
       },
-      "thread_id": "1a2c4d4de1564b90"
+      "thread_id": "1a2c4d4de1564b90",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ1T7rJk6dVogRI-WxuFMV5xg": {
       "id": "ChIJ1T7rJk6dVogRI-WxuFMV5xg",
@@ -22339,7 +22611,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -22354,6 +22626,14 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Automatic \"thank you for reaching out\" form message received 30 Dec; not a personal reply, no action taken"
         }
       ],
       "insight": "Quote form promises a reply in under 10 minutes during office hours, Mon-Fri 8 AM to 5 PM; 1,055 Google reviews (4.9).",
@@ -22383,7 +22663,8 @@
         "kind": "first",
         "gmail_draft_id": "r3691725209527105237"
       },
-      "thread_id": "1a2c4d4e024dd93c"
+      "thread_id": "1a2c4d4e024dd93c",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ416DEmOfVogRexwEJPnMf9o": {
       "id": "ChIJ416DEmOfVogRexwEJPnMf9o",
@@ -22428,7 +22709,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "cleaning service in Charlotte, NC",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-25",
       "followups": 0,
       "history": [
@@ -22443,6 +22724,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Quote page offers 13 service types across the Triangle and Charlotte, with free quotes sent the same day; 62 Google reviews (5.0).",
@@ -22472,7 +22757,8 @@
         "kind": "first",
         "gmail_draft_id": "r1245912901846667624"
       },
-      "thread_id": "1a2c4d4e280260ca"
+      "thread_id": "1a2c4d4e280260ca",
+      "contacted_on": "2026-12-30"
     },
     "ChIJzaEBOrq2bTkRCQ95UhRzLfU": {
       "id": "ChIJzaEBOrq2bTkRCQ95UhRzLfU",
@@ -22662,7 +22948,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Gurugram",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -22677,6 +22963,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Site covers modular kitchens, furniture, civil and electrical work; contact is by a general message form, phone or WhatsApp. 197 Google reviews (4.8).",
@@ -22706,7 +22996,8 @@
         "kind": "first",
         "gmail_draft_id": "r-3066388885543651540"
       },
-      "thread_id": "1a2c4d2c87cf90da"
+      "thread_id": "1a2c4d2c87cf90da",
+      "contacted_on": "2026-12-30"
     },
     "ChIJX1tI3O-zbTkRypsSk5yBpQA": {
       "id": "ChIJX1tI3O-zbTkRypsSk5yBpQA",
@@ -22739,9 +23030,7 @@
           "info@kkdentalhospitals.com"
         ]
       },
-      "emails": [
-        "info@kkdentalhospitals.com"
-      ],
+      "emails": [],
       "email_source": "Business website contact page (kkdentalhospitals.com/contact-us)",
       "score": 75,
       "priority": "High",
@@ -22751,7 +23040,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dental clinic in Jaipur",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -22766,6 +23055,18 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Email bounced on 30 Dec (info@kkdentalhospitals.com), address removed"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "WhatsApp opener written because the email bounced"
         }
       ],
       "insight": "Contact page says \"To make an appointment with our Spokane office\", leftover template text for a Jaipur clinic. 838 Google reviews (4.9).",
@@ -22794,9 +23095,11 @@
         "body": "Hello Krishna Kripa Dental Clinic Team,\n\nI was exploring your website and noticed that your contact page invites patients to book with \"our Spokane office\", which looks like leftover template text, as your clinic is in Bani Park, Jaipur.\n\nI thought there could be an opportunity to refresh the appointment page and let patients book a confirmed time online.\n\nAt NEXUS by DIL, we build customised clinic websites and booking systems that could help Krishna Kripa Dental Clinic with:\n\n• Online Token Booking: Let patients pick a slot instead of waiting for a call back.\n• Live Queue Screen: Show patients in the clinic whose turn is next.\n• Reception Dashboard: Keep online, phone and walk-in patients in one list.\n• Website Refresh: Correct the page text and keep it easy for your team to edit.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
         "created": "2026-12-30T08:14+05:30",
         "kind": "first",
-        "gmail_draft_id": "r4854898116470677633"
+        "gmail_draft_id": "r4854898116470677633",
+        "whatsapp": "Hello Krishna Kripa Dental Clinic Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I noticed your 838 Google reviews, and that your website's contact page still mentions a \"Spokane office\", which looks like leftover template text. We build clinic websites with online token booking; you can try a working demo here: https://nexusbydil.com/demos/clinic/ Would a 15-minute call early in the new year suit you?"
       },
-      "thread_id": "1a2c4d2cb2e5708d"
+      "thread_id": "1a2c4d2cb2e5708d",
+      "contacted_on": "2026-12-30"
     },
     "ChIJlwesVJoiDTkR585Gte3yYbo": {
       "id": "ChIJlwesVJoiDTkR585Gte3yYbo",
@@ -22829,9 +23132,7 @@
           "info@designsbysanvi.com"
         ]
       },
-      "emails": [
-        "info@designsbysanvi.com"
-      ],
+      "emails": [],
       "email_source": "Business website header and contact page (designsbysanvi.com)",
       "score": 75,
       "priority": "High",
@@ -22841,7 +23142,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "interior designer in Gurugram",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -22856,6 +23157,18 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Email bounced on 30 Dec (info@designsbysanvi.com), address removed"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "WhatsApp opener written because the email bounced"
         }
       ],
       "insight": "Site has pages for more than ten service areas (kitchens, wardrobes, false ceilings...), but consultations are arranged by phone or email. 189 Google reviews (4.9).",
@@ -22884,9 +23197,11 @@
         "body": "Hello Designs By Sanvi Team,\n\nI was exploring your website and noticed that you present many design areas, from kitchens and wardrobes to false ceilings and soft furnishing, while the site asks clients to call or email to discuss a project.\n\nI thought there could be an opportunity to turn visitors browsing your looks into booked design consultations.\n\nAt NEXUS by DIL, we build customised websites and enquiry systems that could help Designs By Sanvi with:\n\n• Consultation Booking: Let clients choose a time to discuss their project.\n• Look-Based Enquiries: Let visitors send an enquiry about the exact design they liked.\n• Enquiry Capture: Collect the room, location and timeline in one short form.\n• Client Follow-up List: Track each enquiry from first contact to handover.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/business-website/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
         "created": "2026-12-30T08:14+05:30",
         "kind": "first",
-        "gmail_draft_id": "r-4110933460796802975"
+        "gmail_draft_id": "r-4110933460796802975",
+        "whatsapp": "Hello Designs By Sanvi Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I noticed your 189 Google reviews and the many design areas on your website, while consultations are arranged by phone or email. We build websites with enquiry and consultation booking; you can see a working demo here: https://nexusbydil.com/demos/business-website/ Would a 15-minute call early in the new year suit you?"
       },
-      "thread_id": "1a2c4d2cde582d0f"
+      "thread_id": "1a2c4d2cde582d0f",
+      "contacted_on": "2026-12-30"
     },
     "ChIJjSRZKq_DwogRVUwXK1bULXs": {
       "id": "ChIJjSRZKq_DwogRVUwXK1bULXs",
@@ -23008,7 +23323,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -23023,6 +23338,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Free first class is requested through a form, then staff get the person scheduled; no instant class booking. 300 Google reviews (4.9).",
@@ -23052,7 +23371,8 @@
         "kind": "first",
         "gmail_draft_id": "r4759241331071403665"
       },
-      "thread_id": "1a2c4d4e57af6893"
+      "thread_id": "1a2c4d4e57af6893",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ-wLjtDTCwogRidW6S8C2XKA": {
       "id": "ChIJ-wLjtDTCwogRidW6S8C2XKA",
@@ -23097,7 +23417,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -23112,6 +23432,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Site stresses it teaches real boxing, \"not boxing for fitness\", for beginners to pros, with a 1-day free class pass. 223 Google reviews (4.9).",
@@ -23141,7 +23465,8 @@
         "kind": "first",
         "gmail_draft_id": "r494483487124901627"
       },
-      "thread_id": "1a2c4d4e79e57f3a"
+      "thread_id": "1a2c4d4e79e57f3a",
+      "contacted_on": "2026-12-30"
     },
     "ChIJdyd0zpLAwogRbiHg5dZS7us": {
       "id": "ChIJdyd0zpLAwogRbiHg5dZS7us",
@@ -23186,7 +23511,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "hair salon in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -23201,6 +23526,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "FAQ page has two entries still titled \"New question\"; online booking already exists. 940 Google reviews (4.9), open since 1993.",
@@ -23230,7 +23559,8 @@
         "kind": "first",
         "gmail_draft_id": "r-3583113138866812273"
       },
-      "thread_id": "1a2c4d4e6c821175"
+      "thread_id": "1a2c4d4e6c821175",
+      "contacted_on": "2026-12-30"
     },
     "ChIJecQ-fvzpwogRgklWCECXdPw": {
       "id": "ChIJecQ-fvzpwogRgklWCECXdPw",
@@ -23275,7 +23605,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "family restaurant in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-26",
       "followups": 0,
       "history": [
@@ -23290,6 +23620,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Takes online orders and reservations, and handles private parties and catering as separate inquiries. 680 Google reviews (4.3).",
@@ -23319,7 +23653,8 @@
         "kind": "first",
         "gmail_draft_id": "r1357928607144260150"
       },
-      "thread_id": "1a2c4d4e81cadb9b"
+      "thread_id": "1a2c4d4e81cadb9b",
+      "contacted_on": "2026-12-30"
     },
     "ChIJR02xPCS0bTkRgGKI_ht10GA": {
       "id": "ChIJR02xPCS0bTkRgGKI_ht10GA",
@@ -23508,7 +23843,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "beauty salon in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -23523,6 +23858,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Appointment page is a general message form with no service, date or time to choose. 1,415 Google reviews (4.7); footer says 2021.",
@@ -23552,7 +23891,8 @@
         "kind": "first",
         "gmail_draft_id": "r-1082111863659164521"
       },
-      "thread_id": "1a2c4d2cfaf6269c"
+      "thread_id": "1a2c4d2cfaf6269c",
+      "contacted_on": "2026-12-30"
     },
     "ChIJedOH5YK1bTkRgNuDROxcYyg": {
       "id": "ChIJedOH5YK1bTkRgNuDROxcYyg",
@@ -23597,7 +23937,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "beauty salon in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -23612,6 +23952,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Booking goes through a contact form that asks for the service but no date or time. 793 Google reviews (5.0).",
@@ -23641,7 +23985,8 @@
         "kind": "first",
         "gmail_draft_id": "r3936605652095449839"
       },
-      "thread_id": "1a2c4d2cebc9a597"
+      "thread_id": "1a2c4d2cebc9a597",
+      "contacted_on": "2026-12-30"
     },
     "ChIJYS5zH7WzbTkRZdx_CNCu17s": {
       "id": "ChIJYS5zH7WzbTkRZdx_CNCu17s",
@@ -23686,7 +24031,7 @@
         "Busy: 113 Google reviews, 4.8★"
       ],
       "found_by": "real estate agent in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -23701,6 +24046,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Runs on a free WordPress.com site; the home page still shows sample text about a 5-bedroom home on 2.5 acres.",
@@ -23730,7 +24079,8 @@
         "kind": "first",
         "gmail_draft_id": "r6902225080510511164"
       },
-      "thread_id": "1a2c4d2d08a623fc"
+      "thread_id": "1a2c4d2d08a623fc",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ7fmkPfbHwogRPfyTqxYkoY8": {
       "id": "ChIJ7fmkPfbHwogRPfyTqxYkoY8",
@@ -23776,7 +24126,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tutoring center in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -23791,6 +24141,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "New students register through a Google Form, then wait for a call back. Two Tampa locations, 155 Google reviews (5.0).",
@@ -23820,7 +24174,8 @@
         "kind": "first",
         "gmail_draft_id": "r-18539114083078122"
       },
-      "thread_id": "1a2c4d4ea9a291de"
+      "thread_id": "1a2c4d4ea9a291de",
+      "contacted_on": "2026-12-30"
     },
     "ChIJT9tKeoS3wogRKclwnbq7uZA": {
       "id": "ChIJT9tKeoS3wogRKclwnbq7uZA",
@@ -23865,7 +24220,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tutoring center in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -23880,6 +24235,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Registration forms are a PDF to download. Center opens at 2 pm on weekdays. 123 Google reviews (4.9).",
@@ -23909,7 +24268,8 @@
         "kind": "first",
         "gmail_draft_id": "r-4688086429872442824"
       },
-      "thread_id": "1a2c4d4ed6e63750"
+      "thread_id": "1a2c4d4ed6e63750",
+      "contacted_on": "2026-12-30"
     },
     "ChIJYwZ_0FDEwogROz1MUcbMfk4": {
       "id": "ChIJYwZ_0FDEwogROz1MUcbMfk4",
@@ -23954,7 +24314,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "chiropractor in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -23969,6 +24329,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Closed on weekends; offers physical therapy, chiropractic, laser, cupping and shockwave therapy. 230 Google reviews (5.0).",
@@ -23998,7 +24362,8 @@
         "kind": "first",
         "gmail_draft_id": "r-4489450758890846052"
       },
-      "thread_id": "1a2c4d4ef615901a"
+      "thread_id": "1a2c4d4ef615901a",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ63ADd4S3wogRFZrU_vfZANI": {
       "id": "ChIJ63ADd4S3wogRFZrU_vfZANI",
@@ -24043,7 +24408,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "chiropractor in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -24058,6 +24423,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Online booking covers chiropractic only; massage and decompression need a call or text. 1,057 Google reviews (4.9).",
@@ -24087,7 +24456,8 @@
         "kind": "first",
         "gmail_draft_id": "r-2969824412230088480"
       },
-      "thread_id": "1a2c4d4eee69e211"
+      "thread_id": "1a2c4d4eee69e211",
+      "contacted_on": "2026-12-30"
     },
     "ChIJZQ-ozYTEwogR6Epl0bpmpwQ": {
       "id": "ChIJZQ-ozYTEwogR6Epl0bpmpwQ",
@@ -24132,7 +24502,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "chiropractor in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-27",
       "followups": 0,
       "history": [
@@ -24147,6 +24517,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "New patients who book online must still call or text within 24 hours to confirm. 480 Google reviews (5.0).",
@@ -24176,7 +24550,8 @@
         "kind": "first",
         "gmail_draft_id": "r5375070833016165562"
       },
-      "thread_id": "1a2c4d4f085d43b0"
+      "thread_id": "1a2c4d4f085d43b0",
+      "contacted_on": "2026-12-30"
     },
     "ChIJRT795Fe1bTkRDw0aSVdkhZA": {
       "id": "ChIJRT795Fe1bTkRDw0aSVdkhZA",
@@ -24221,7 +24596,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "beauty salon in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24236,6 +24611,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Appointments must be booked in advance, but the contact form only takes name, contact details and a message. 543 Google reviews (4.9), two Jaipur branches.",
@@ -24265,7 +24644,8 @@
         "kind": "first",
         "gmail_draft_id": "r-5825829214555419840"
       },
-      "thread_id": "1a2c4d2d2cc714c2"
+      "thread_id": "1a2c4d2d2cc714c2",
+      "contacted_on": "2026-12-30"
     },
     "ChIJP3s45aW0bTkRSzsw8L0D7PU": {
       "id": "ChIJP3s45aW0bTkRSzsw8L0D7PU",
@@ -24309,7 +24689,7 @@
         "Busy: 204 Google reviews, 4.9★"
       ],
       "found_by": "real estate agent in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24324,6 +24704,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Much of the work is with NRI and overseas buyers; the enquiry form asks them to type their timezone into the message box. 204 Google reviews (4.9).",
@@ -24353,7 +24737,8 @@
         "kind": "first",
         "gmail_draft_id": "r4158496863199823003"
       },
-      "thread_id": "1a2c4d2d59b2a2dc"
+      "thread_id": "1a2c4d2d59b2a2dc",
+      "contacted_on": "2026-12-30"
     },
     "ChIJvU_AmGy1bTkR975Fi207BQA": {
       "id": "ChIJvU_AmGy1bTkR975Fi207BQA",
@@ -24386,9 +24771,7 @@
           "hello@jstartuphouse.com"
         ]
       },
-      "emails": [
-        "hello@jstartuphouse.com"
-      ],
+      "emails": [],
       "email_source": "Published on the café's own website (jstartuphouse.com/cafe)",
       "score": 75,
       "priority": "High",
@@ -24398,7 +24781,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "restaurant in Jaipur",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24413,6 +24796,18 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Email bounced on 30 Dec (hello@jstartuphouse.com), address removed"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "WhatsApp opener written because the email bounced"
         }
       ],
       "insight": "Full menu is online with a PDF, but the page sends guests to WhatsApp for contact and group plans. 491 Google reviews (4.6).",
@@ -24440,9 +24835,11 @@
         "body": "Hello Blue Tuk Tuk Team,\n\nI was exploring your website and noticed your full menu online, from all-day breakfast to tandoor, with a PDF download and WhatsApp for group plans.\n\nI thought there could be an opportunity to turn that menu into one guests can order from at their rooftop table.\n\nAt NEXUS by DIL, we build customised restaurant ordering systems that could help Blue Tuk Tuk with:\n\n• QR Menu Ordering: Guests scan at the table and send their order to the kitchen.\n• Live Kitchen Board: The kitchen sees each order and marks it ready.\n• AI Waiter: Answers menu questions, such as which dishes are vegetarian.\n• Group Requests: Families and groups send their date and guest count in one form.\n• Easy Menu Edits: Change a dish or price once and it updates for everyone.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
         "created": "2026-12-30T08:14+05:30",
         "kind": "first",
-        "gmail_draft_id": "r5933404994381335473"
+        "gmail_draft_id": "r5933404994381335473",
+        "whatsapp": "Hello Blue Tuk Tuk Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I noticed your 491 Google reviews and that your website sends guests to WhatsApp for group plans. We build QR menu ordering with a live kitchen board; you can try a working demo here: https://nexusbydil.com/demos/restaurant/ Would a 15-minute call early in the new year suit you?"
       },
-      "thread_id": "1a2c4d2d6ff85932"
+      "thread_id": "1a2c4d2d6ff85932",
+      "contacted_on": "2026-12-30"
     },
     "ChIJZUcetEmxbTkRvMs924QeR94": {
       "id": "ChIJZUcetEmxbTkRvMs924QeR94",
@@ -24629,7 +25026,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24644,6 +25041,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Home page asks visitors to expect longer waits for testing on Tuesdays and Saturdays; walk-ins at Lutz and Bradenton offices.",
@@ -24673,7 +25074,8 @@
         "kind": "first",
         "gmail_draft_id": "r738700194493340628"
       },
-      "thread_id": "1a2c4d4f207ee0c0"
+      "thread_id": "1a2c4d4f207ee0c0",
+      "contacted_on": "2026-12-30"
     },
     "ChIJd7xsmiHHwogR93Dd3ntQb7s": {
       "id": "ChIJd7xsmiHHwogR93Dd3ntQb7s",
@@ -24718,7 +25120,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24733,6 +25135,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "\"Book Now\" opens a form for name, email, phone, pickup location and message, with no lesson date or time to choose. 324 Google reviews (4.8).",
@@ -24762,7 +25168,8 @@
         "kind": "first",
         "gmail_draft_id": "r3699578889514711739"
       },
-      "thread_id": "1a2c4d4f40c04c5e"
+      "thread_id": "1a2c4d4f40c04c5e",
+      "contacted_on": "2026-12-30"
     },
     "ChIJMSW4lebFwogRwz1TMNVPMLs": {
       "id": "ChIJMSW4lebFwogRwz1TMNVPMLs",
@@ -24805,7 +25212,7 @@
         "Location: USA (East/Central)"
       ],
       "found_by": "home builder in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24820,6 +25227,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "The \"Available Custom Homes\" section asks buyers to reach out for the current list; new homes are announced in the Instagram feed.",
@@ -24849,7 +25260,8 @@
         "kind": "first",
         "gmail_draft_id": "r8011626797314315797"
       },
-      "thread_id": "1a2c4d4f7e4f2ec9"
+      "thread_id": "1a2c4d4f7e4f2ec9",
+      "contacted_on": "2026-12-30"
     },
     "ChIJB55tmiLDwogRWl7ELbp-Pa4": {
       "id": "ChIJB55tmiLDwogRWl7ELbp-Pa4",
@@ -24894,7 +25306,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "yoga studio in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24909,6 +25321,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Detailed FAQ page covering intro visits, memberships and booking for yoga, sauna + cold plunge and strength; it sends other questions to the front desk by phone or email.",
@@ -24939,7 +25355,8 @@
         "kind": "first",
         "gmail_draft_id": "r8957582324557408787"
       },
-      "thread_id": "1a2c4d4f695d6273"
+      "thread_id": "1a2c4d4f695d6273",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ8Yx7k4fAwogRNh1ChBKGtzM": {
       "id": "ChIJ8Yx7k4fAwogRNh1ChBKGtzM",
@@ -24984,7 +25401,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-28",
       "followups": 0,
       "history": [
@@ -24999,6 +25416,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Website covers teen and adult lessons, permits, online courses, a DMV concierge service and a driving simulator, across Tampa, Pinellas Park and Lakeland.",
@@ -25029,7 +25450,8 @@
         "kind": "first",
         "gmail_draft_id": "r-1449914867196355029"
       },
-      "thread_id": "1a2c4d4f9d2f18bb"
+      "thread_id": "1a2c4d4f9d2f18bb",
+      "contacted_on": "2026-12-30"
     },
     "ChIJwTE3CAC1bTkRBnwC4-GEND0": {
       "id": "ChIJwTE3CAC1bTkRBnwC4-GEND0",
@@ -25205,9 +25627,7 @@
           "drmaheshbagriya@gmail.com"
         ]
       },
-      "emails": [
-        "drartisingh2@gmail.com"
-      ],
+      "emails": [],
       "email_source": "Published on the clinic website (urologyandskin.com)",
       "score": 90,
       "priority": "High",
@@ -25218,7 +25638,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "skin clinic in Jaipur",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2026-12-29",
       "followups": 0,
       "history": [
@@ -25233,6 +25653,18 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Email bounced on 30 Dec (drartisingh2@gmail.com), address removed"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "WhatsApp opener written because the email bounced"
         }
       ],
       "insight": "Two specialists at separate Jhotwara addresses with morning and evening sessions; the contact page points patients to phone numbers and WhatsApp. 997 Google reviews (4.9).",
@@ -25260,9 +25692,11 @@
         "body": "Hello Skin 360 Team,\n\nI was exploring your website and noticed that you run morning and evening sessions, and patients are asked to call or WhatsApp for an appointment.\n\nI thought there could be an opportunity to let patients book a token themselves and see when their turn is near.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Skin 360 with:\n\n• Online Tokens: Patients choose the morning or evening session and book from their phone.\n• Live Queue Screen: The waiting area shows which token is being seen.\n• Reception Dashboard: Staff see online and walk-in patients in one list.\n• Doctor-Wise Booking: Dermatology and urology each keep their own schedule and address.\n• Clear Directions: Patients are shown the correct clinic for the doctor they chose.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
         "created": "2026-12-30T08:14+05:30",
         "kind": "first",
-        "gmail_draft_id": "r-6159160375528132676"
+        "gmail_draft_id": "r-6159160375528132676",
+        "whatsapp": "Hello Skin 360 Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I noticed your 997 Google reviews and that patients call or WhatsApp for morning and evening sessions. We build online token booking with a live queue; you can try a working demo here: https://nexusbydil.com/demos/clinic/ Would a 15-minute call early in the new year suit you?"
       },
-      "thread_id": "1a2c4d2d649fafb1"
+      "thread_id": "1a2c4d2d649fafb1",
+      "contacted_on": "2026-12-30"
     },
     "ChIJpdsurAm0bTkRUjMwqwDi0-c": {
       "id": "ChIJpdsurAm0bTkRUjMwqwDi0-c",
@@ -25308,7 +25742,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "travel agency in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-29",
       "followups": 0,
       "history": [
@@ -25327,6 +25761,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "The website's \"Latest news\" section still shows placeholder text (\"Long established fact that a reader distracted\"), and the footer says 2019. 630 Google reviews (4.7).",
@@ -25357,7 +25795,8 @@
         "kind": "first",
         "gmail_draft_id": "r3608665282139999420"
       },
-      "thread_id": "1a2c4d2d80f4588e"
+      "thread_id": "1a2c4d2d80f4588e",
+      "contacted_on": "2026-12-30"
     },
     "ChIJ6-ZczUq1bTkRO8joYyONp7o": {
       "id": "ChIJ6-ZczUq1bTkRO8joYyONp7o",
@@ -25402,7 +25841,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "skin clinic in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-29",
       "followups": 0,
       "history": [
@@ -25417,6 +25856,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Consultation is by appointment only, but the form takes a preferred date with no time slot. 1,132 Google reviews (4.8).",
@@ -25446,7 +25889,8 @@
         "kind": "first",
         "gmail_draft_id": "r-7921285312225058677"
       },
-      "thread_id": "1a2c4d2db6a6f873"
+      "thread_id": "1a2c4d2db6a6f873",
+      "contacted_on": "2026-12-30"
     },
     "ChIJIRQNOdLAwogRP0V-BvT4lg8": {
       "id": "ChIJIRQNOdLAwogRP0V-BvT4lg8",
@@ -25645,7 +26089,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "barber shop in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-29",
       "followups": 0,
       "history": [
@@ -25660,6 +26104,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Each barber has a separate \"Book Now\" button and most list their own cell number; the banner says call to book. 646 Google reviews (4.9), open since 2005.",
@@ -25689,7 +26137,8 @@
         "kind": "first",
         "gmail_draft_id": "r5178362841046163777"
       },
-      "thread_id": "1a2c4d4fa5491946"
+      "thread_id": "1a2c4d4fa5491946",
+      "contacted_on": "2026-12-30"
     },
     "ChIJOyik0sDrwogR847NYBDyeGM": {
       "id": "ChIJOyik0sDrwogR847NYBDyeGM",
@@ -25732,7 +26181,7 @@
         "Busy: 253 Google reviews, 4.7★"
       ],
       "found_by": "florist in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-29",
       "followups": 0,
       "history": [
@@ -25747,6 +26196,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Beyond online bouquets they offer proposal, beach proposal and hotel room setups, and advertise 24-hour customer service by phone. 253 Google reviews (4.7).",
@@ -25776,7 +26229,8 @@
         "kind": "first",
         "gmail_draft_id": "r-2796667857230009185"
       },
-      "thread_id": "1a2c4d4fd3750ccd"
+      "thread_id": "1a2c4d4fd3750ccd",
+      "contacted_on": "2026-12-30"
     },
     "ChIJn_o0R-TAwogRKmVA76Nycdo": {
       "id": "ChIJn_o0R-TAwogRKmVA76Nycdo",
@@ -25820,7 +26274,7 @@
         "Busy: 1419 Google reviews, 4.9★"
       ],
       "found_by": "florist in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-29",
       "followups": 0,
       "history": [
@@ -25835,6 +26289,10 @@
         {
           "at": "2026-12-30T08:14+05:30",
           "event": "First email drafted in Gmail (NEXUS mailbox reconnected); waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Family-owned for over 30 years, with same-day delivery; the shop closes at 3 pm on Saturday and all day Sunday. 1,419 Google reviews (4.9).",
@@ -25864,7 +26322,8 @@
         "kind": "first",
         "gmail_draft_id": "r-9195692567331391287"
       },
-      "thread_id": "1a2c4d4ff795abc9"
+      "thread_id": "1a2c4d4ff795abc9",
+      "contacted_on": "2026-12-30"
     },
     "ChIJFXaqoTy1bTkRcolpw-4a6dc": {
       "id": "ChIJFXaqoTy1bTkRcolpw-4a6dc",
@@ -25909,7 +26368,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tuition centre in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -25920,6 +26379,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Home page course boxes still show template text ('Creating software tailored to games development' under Pre Primary To 12th). 644 Google reviews (5.0).",
@@ -25949,7 +26412,8 @@
         "gmail_draft_id": "r8896734811401385763",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJFa_T9PQOBQwRE0rA1HgDFYk": {
       "id": "ChIJFa_T9PQOBQwRE0rA1HgDFYk",
@@ -25995,7 +26459,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "tuition centre in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26006,6 +26470,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Free demo class offered across Jaipur; enquiries and tutor applications arrive through separate forms and two WhatsApp numbers. 93 Google reviews (4.9).",
@@ -26035,7 +26503,8 @@
         "gmail_draft_id": "r-6759525139156323165",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJ5-cnJKG3bTkRVIBJ_dYgZao": {
       "id": "ChIJ5-cnJKG3bTkRVIBJ_dYgZao",
@@ -26079,7 +26548,7 @@
         "Busy: 267 Google reviews, 4.8★"
       ],
       "found_by": "handloom store in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26090,6 +26559,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Online shop repeats the same two block print quilts in both Best Seller and New Arrivals. 267 Google reviews (4.8).",
@@ -26119,7 +26592,8 @@
         "gmail_draft_id": "r-6692755275696554939",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJn9hnjV-1bTkRvaZG8p2QNVk": {
       "id": "ChIJn9hnjV-1bTkRvaZG8p2QNVk",
@@ -26308,7 +26782,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "music school in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26319,6 +26793,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "First lessons start with a form, then the team reaches out to find a time and teacher; footer reads Copyright 2022; two locations (Wesley Chapel, Lutz). 159 Google reviews (4.7).",
@@ -26348,7 +26826,8 @@
         "gmail_draft_id": "r-1853931278461288773",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJq6qmlx7qwogRzWej8MP5RJM": {
       "id": "ChIJq6qmlx7qwogRzWej8MP5RJM",
@@ -26393,7 +26872,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26404,6 +26883,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Open 24/7 with emergency tree service and free estimates, but the contact form only asks for name, email, phone and message. 422 Google reviews (4.9).",
@@ -26433,7 +26916,8 @@
         "gmail_draft_id": "r7579248502268696642",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJuQi-4V_FwogRpKOCayUeHj0": {
       "id": "ChIJuQi-4V_FwogRpKOCayUeHj0",
@@ -26479,7 +26963,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26490,6 +26974,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Detailed quote form (services, timeline, budget) but no photos and no way to pick a site visit time. 244 Google reviews (4.9).",
@@ -26519,7 +27007,8 @@
         "gmail_draft_id": "r7615192403373684722",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJDV6mizHDwogR6Ny91GfhkAQ": {
       "id": "ChIJDV6mizHDwogR6Ny91GfhkAQ",
@@ -26565,7 +27054,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "martial arts school in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26576,6 +27065,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Free trial classes offered, but the sign-up form asks for a program, not a class day or time. 96 Google reviews (5.0).",
@@ -26605,7 +27098,8 @@
         "gmail_draft_id": "r5607263057342781495",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2026-12-30"
     },
     "ChIJkWsGr0nDwogRzbU6SFd_x00": {
       "id": "ChIJkWsGr0nDwogRzbU6SFd_x00",
@@ -26650,7 +27144,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "landscaping company in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-30",
       "followups": 0,
       "history": [
@@ -26661,6 +27155,10 @@
         {
           "at": "2026-12-30T08:19+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2026-12-31T08:09+05:30",
+          "event": "Owner sent the first email on 2026-12-30 (seen in Gmail Sent)"
         }
       ],
       "insight": "Design, build and maintenance across 12 service areas; requests come by call, text, email and an estimate form. 82 Google reviews (4.5).",
@@ -26690,6 +27188,830 @@
         "gmail_draft_id": "r8732962372875510434",
         "created": "2026-12-30T08:19+05:30",
         "kind": "first"
+      },
+      "contacted_on": "2026-12-30"
+    },
+    "ChIJnUhIjJC1bTkRyz0nr2_R3rY": {
+      "id": "ChIJnUhIjJC1bTkRyz0nr2_R3rY",
+      "name": "Jaipur Pilates & Yoga Studio",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Yoga studio",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "A39, Gokul Vatika, Chandrakala Colony, Durgapura, Jaipur, Rajasthan 302018",
+      "phone": "088751 06650",
+      "phone_intl": "+91 88751 06650",
+      "website": "https://theyogahousejaipur.com/",
+      "maps_url": "https://maps.google.com/?cid=13177199837342809547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 213,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "emailshiwaniverm@gmail.com",
+          "shiwaniverm@gmail.com"
+        ]
+      },
+      "emails": [
+        "shiwaniverm@gmail.com"
+      ],
+      "email_source": "Contact page of the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 213 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "yoga studio in Jaipur",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Every \"Join Now\" button on the site leads to the contact page; no class timetable or booking seen on the pages checked. 213 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Class booking with member check-in and renewal reminders.",
+        "what_is_needed": "New students must call or write before they can choose a class.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused build for a single studio, with possible follow-on work on memberships."
+        },
+        "client_payback": "Less time answering timing questions, and fewer interested students lost between visit and call.",
+        "demand_now": "213 Google reviews at 4.9 show steady interest, and the site already pushes \"Join Now\".",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Joining is the main goal of their site and it currently ends at a contact page."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Plain communication and working software early, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "thread_id": "1a2c9f96c24f4ee3",
+      "draft": {
+        "subject": "Class booking for Jaipur Pilates and Yoga",
+        "body": "Hello Jaipur Pilates and Yoga Studio Team,\n\nI was exploring your website and noticed your mat Pilates, yoga and therapeutic yoga sessions. I also saw that every \"Join Now\" button leads to the contact page, so a new student has to call or write before they can pick a class.\n\nI thought there could be an opportunity to let students choose a class and reserve a place in the same visit.\n\nAt NEXUS by DIL, we build customised class booking systems that could help your studio with:\n\n• Online Class Booking: Show batches and open places, and let students reserve one.\n• Trial Session Requests: Collect the preferred class, time and fitness goal in one step.\n• Quick Check-In: Let members check in with their phone number.\n• Renewal Reminders: Remind members before their plan ends.\n• Progress Notes: Keep each client's assessment and progress in one place.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r7611731777934351553",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJX3BjSJq0bTkR79K4OEnXLB4": {
+      "id": "ChIJX3BjSJq0bTkR79K4OEnXLB4",
+      "name": "Dr Payal Physiotherapy Clinic",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Medical clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "G-1, Gokul Krishana Appartment Ph-II, Plot No.27 Scheme No.8, Aditya Vihar, Gandhi Path, Vaishali Nagar Just, behind Agarwal Caterers, Aditya Vihar, Scheme Number 8, Girnar Colony South, Sanjay Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302021",
+      "phone": "096803 02255",
+      "phone_intl": "+91 96803 02255",
+      "website": "https://drpayalphysiotherapy.in/",
+      "maps_url": "https://maps.google.com/?cid=2174349429597328111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 706,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "ms.payal81@gmail.com"
+        ]
+      },
+      "emails": [
+        "ms.payal81@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 706 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "physiotherapy clinic in Jaipur",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Site says an appointment is needed and the waiting area seats about 3-4; the form collects details rather than a time slot. 706 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Online slot booking with a live queue and a reception dashboard.",
+        "what_is_needed": "Appointments are required, but the form does not show a time slot; the waiting area is small.",
+        "profit": {
+          "rating": "High",
+          "why": "Very busy clinic and a close match to our clinic demo, with home visits as a likely next step."
+        },
+        "client_payback": "Less phone time at reception and a calmer waiting area.",
+        "demand_now": "706 Google reviews and two daily sessions suggest a full schedule.",
+        "essential": {
+          "rating": "Must-have",
+          "why": "Every visit needs an appointment and there is little room to wait."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Plain communication and working software early, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "thread_id": "1a2c9f96fd4fb7b3",
+      "draft": {
+        "subject": "Appointment booking for Dr Payal Physiotherapy",
+        "body": "Hello Dr Payal Physiotherapy Clinic Team,\n\nI came across your clinic and noticed your impressive 706 Google reviews. Your website says patients need an appointment before visiting and that the waiting area seats about 3 to 4 people, while the booking form takes a name, contact details and health condition.\n\nI thought there could be an opportunity to let patients pick a time slot themselves and keep the waiting area comfortable.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Dr Payal Physiotherapy Clinic with:\n\n• Slot Booking: Let patients choose a morning or evening time online.\n• Live Queue: Show whose turn is next, so patients can arrive closer to their time.\n• Reception Dashboard: See the day's appointments in one place.\n• Home Visit Requests: Collect the address and condition for physiotherapy at home.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-921704450478474886",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJqw0cTyG0bTkRcMfzr6ddpuo": {
+      "id": "ChIJqw0cTyG0bTkRcMfzr6ddpuo",
+      "name": "How Sweet Bakery & Cafe",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Bakery",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "C 29, Pankaj Singhvi Marg, Main, Vidhan Sabha Rd, Satya Vihar, Indra Puri, Vidhayak Nagar, Lalkothi, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302015",
+      "phone": "0141 491 5219",
+      "phone_intl": "+91 141 491 5219",
+      "website": "http://www.howsweet.co.in/",
+      "maps_url": "https://maps.google.com/?cid=16908304825802016624&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 783,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "howsweet.jpr@gmail.com"
+        ]
+      },
+      "emails": [
+        "howsweet.jpr@gmail.com"
+      ],
+      "email_source": "Contact page of the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 783 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bakery in Jaipur",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Good online shop, but the cafe page for two Jaipur branches shows only address and hours, with no menu or ordering. 783 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "QR menu ordering with a kitchen board and an AI waiter, plus a catering enquiry form.",
+        "what_is_needed": "The cafe page has no menu or ordering, and catering enquiries go by email.",
+        "profit": {
+          "rating": "High",
+          "why": "Two cafe branches and a catering side leave room for follow-on work."
+        },
+        "client_payback": "Quicker orders at busy times and catering enquiries that arrive complete.",
+        "demand_now": "783 Google reviews, two branches open 7am to 11pm.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Their shop is online already; the cafes are the part still handled by hand, as far as the site shows."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "Their name, menu and branding on it \"in weeks\"",
+          "They own the code and data once paid"
+        ]
+      },
+      "thread_id": "1a2c9f971b72d245",
+      "draft": {
+        "subject": "Table ordering for the How Sweet cafes",
+        "body": "Hello How Sweet Team,\n\nI was exploring your website and enjoyed seeing the range you bake, from chai dips to gluten-free treats. The online shop covers your packed products well, while the cafe page for Lal Kothi and Malviya Nagar lists only the address and opening hours.\n\nI thought there could be an opportunity to give cafe guests the same easy experience your online shoppers already have.\n\nAt NEXUS by DIL, we build customised cafe ordering systems that could help How Sweet with:\n\n• QR Menu Ordering: Let guests browse the cafe menu and order from their table.\n• Live Kitchen Board: Show each order to the kitchen as it comes in.\n• AI Waiter: Answer menu questions, such as which items are egg-free or gluten-free.\n• Catering Enquiries: Collect the date, guest count and menu ideas for high tea events.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r6725215886077555728",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJrRlpJFPEwogReqiMf7_jdgM": {
+      "id": "ChIJrRlpJFPEwogReqiMf7_jdgM",
+      "name": "VYB Dance Studio",
+      "segment": "education",
+      "demo": "website",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4517 George Rd Ste 230, Tampa, FL 33634",
+      "phone": "(813) 618-9330",
+      "phone_intl": "+1 813-618-9330",
+      "website": "http://vybdance.com/",
+      "maps_url": "https://maps.google.com/?cid=249637240983824506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 75,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2023,
+        "emails": [
+          "vybdancetampa@gmail.com"
+        ]
+      },
+      "emails": [
+        "vybdancetampa@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2023",
+        "Busy: 75 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dance studio in Tampa, FL",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Adult drop-in schedule lists times and levels with no way to reserve seen on the page; footer still says 2023. 75 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "A refreshed site with drop-in class booking and phone-number check-in.",
+        "what_is_needed": "The schedule page informs but does not take a reservation.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A clear, contained build with youth and team programs as likely follow-on work."
+        },
+        "client_payback": "Fewer messages about classes, and a better idea of who is coming each evening.",
+        "demand_now": "A full weekly drop-in schedule and a site footer still dated 2023.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Drop-in classes depend on people deciding quickly."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "thread_id": "1a2c9f970f3ea969",
+      "draft": {
+        "subject": "Booking for VYB drop-in classes",
+        "body": "Hello VYB Dance Team,\n\nI was exploring your website and noticed your adult drop-in schedule, from K-Pop on Mondays to House on Fridays. The schedule page lists days, times and levels, but I didn't see a way to reserve a spot from it. The footer also still says © 2023.\n\nI thought there could be an opportunity to let dancers reserve a class at the moment they find one they like.\n\nAt NEXUS by DIL, we build customized class booking systems that could help VYB Dance with:\n\n• Drop-In Booking: Let dancers reserve a spot straight from the weekly schedule.\n• Class Finder: Guide beginners to the right style and level.\n• Phone Check-In: Check dancers in with their phone number at the door.\n• Youth Inquiries: Collect a child's age and interests in one step.\n• Renewal Reminders: Remind families before a class plan ends.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-6279883805661691307",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJY9r8HPfCwogRbSl3i6T4vVA": {
+      "id": "ChIJY9r8HPfCwogRbSl3i6T4vVA",
+      "name": "New Level Dance Company",
+      "segment": "education",
+      "demo": "website",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "4318 S Manhattan Ave, Tampa, FL 33611",
+      "phone": "(813) 831-6999",
+      "phone_intl": "+1 813-831-6999",
+      "website": "https://www.newleveldance.com/",
+      "maps_url": "https://maps.google.com/?cid=5818079679230716269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 93,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": []
+      },
+      "emails": [
+        "newleveldance@aol.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 70,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 93 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dance studio in Tampa, FL",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Desk answers calls Mon-Thu 4-8 PM only; other times parents email or leave a message. Schedule is published as images and a PDF. 93 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers parents' questions and passes inquiries to the desk.",
+        "what_is_needed": "The desk takes calls for four hours on four days a week.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused assistant, with class finder and party booking as likely next steps."
+        },
+        "client_payback": "Parents get answers in the evening and at weekends, and staff return fewer routine calls.",
+        "demand_now": "They have moved to a new facility and run a 2026-2027 season with many levels.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Choosing the right level is a common question and the desk hours are short."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet",
+          "The free \"3 AI ideas\" tool on our home page gives them a first look"
+        ]
+      },
+      "thread_id": "1a2c9f97321fe084",
+      "draft": {
+        "subject": "After-hours questions at New Level Dance",
+        "body": "Hello New Level Dance Company Team,\n\nI was exploring your website and noticed how much you offer dancers ages 2 to 18, from combo classes to competitive teams. I also saw that your desk answers calls Monday to Thursday, 4 to 8 PM, and parents are asked to email or leave a message at other times.\n\nI thought there could be an opportunity to help parents get answers when the desk is closed.\n\nAt NEXUS by DIL, we build customized AI assistants that could help New Level Dance Company with:\n\n• Instant FAQ Assistance: Answer common questions about classes, schedules and recitals.\n• Class Level Guidance: Point parents to a level based on age and experience.\n• Inquiry Capture: Save each parent's details and question for your team.\n• Birthday Party Requests: Collect the date, age and group size in one step.\n• Smart Handover: Pass anything that needs a person to your desk staff.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r2686756799166655592",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJF4b1aEESM0sRoAdyNJA_7Sw": {
+      "id": "ChIJF4b1aEESM0sRoAdyNJA_7Sw",
+      "name": "Party with a Plan",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "32148 Cottage Glen Ln, Wesley Chapel, FL 33545",
+      "phone": "(813) 244-7391",
+      "phone_intl": "+1 813-244-7391",
+      "website": "https://apartywithaplan.com/",
+      "maps_url": "https://maps.google.com/?cid=3237313595736983456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 64,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@apartywithaplan.com"
+        ]
+      },
+      "emails": [
+        "info@apartywithaplan.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 64 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event planner in Tampa, FL",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Contact page describes a manual flow: form, calendar check, email within 24 business hours, then a link to schedule a call. 64 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Date check, consultation booking and an event pipeline in one place.",
+        "what_is_needed": "Several manual steps sit between an inquiry and the first call.",
+        "profit": {
+          "rating": "Medium",
+          "why": "An owner-run planner with rentals, balloons and planning, so there is room to grow the tool."
+        },
+        "client_payback": "Less back and forth by email, and clients book a call while they are still interested.",
+        "demand_now": "They serve many towns around Tampa and list many event types.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Dates are the first question for every event."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Plain communication and working software early",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "thread_id": "1a2c9f975a1e84ba",
+      "draft": {
+        "subject": "Date checks for Party with a Plan",
+        "body": "Hello Party with a Plan Team,\n\nI was exploring your website and liked how clearly you explain your first steps with a new client. I noticed that after someone sends the event form, your team checks the calendar, replies by email within 24 business hours, and then sends a link to schedule a call.\n\nI thought there could be an opportunity to shorten those steps for both you and your clients.\n\nAt NEXUS by DIL, we build customized booking and event tracking systems that could help Party with a Plan with:\n\n• Instant Date Check: Show whether an event date is open before the form is sent.\n• Consultation Booking: Let clients pick a video or phone call time right away.\n• Balloon Decor Requests: Collect the size, colors and location needed for a quote.\n• Event Pipeline: Follow each event from inquiry to setup day.\n• Inspiration Photos: Keep each client's pictures with their event details.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r2336436294919142046",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJKeIIydxk54gRVX3xqVTyYhk": {
+      "id": "ChIJKeIIydxk54gRVX3xqVTyYhk",
+      "name": "Orlando Dental Care",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dentist",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "5211 Curry Ford Rd #1, Orlando, FL 32812",
+      "phone": "(407) 737-9444",
+      "phone_intl": "+1 407-737-9444",
+      "website": "http://www.odcare.com/",
+      "maps_url": "https://maps.google.com/?cid=1829290844108193109&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 203,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "orlandodentalcare@gmail.com"
+        ]
+      },
+      "emails": [
+        "orlandodentalcare@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 203 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental office in Orlando, FL",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Contact page has a general message form and phone number, with no appointment request seen; office hours are Mon-Fri 9-5. 203 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online appointment requests with a reception dashboard and refreshed pages.",
+        "what_is_needed": "Patients can only call or send a general message.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A good match to our clinic demo for a single practice."
+        },
+        "client_payback": "Requests arrive after hours, and the front desk spends less time on the phone.",
+        "demand_now": "203 Google reviews at 5.0 and weekday-only hours.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Working patients likely look for a dentist after 5 PM."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "thread_id": "1a2c9f977aa35f9d",
+      "draft": {
+        "subject": "Online appointments for Orlando Dental Care",
+        "body": "Hello Orlando Dental Care Team,\n\nI came across your practice and noticed your 5-star rating across 203 Google reviews. While exploring your website, I saw that patients can call or send a general message, but I didn't see a way to request an appointment time.\n\nI thought there could be an opportunity to help patients book outside your 9 to 5 office hours.\n\nAt NEXUS by DIL, we build customized clinic booking systems that could help Orlando Dental Care with:\n\n• Online Appointment Requests: Let patients pick a preferred day and time.\n• Visit Type Selection: Separate cleanings, emergencies and Invisalign questions.\n• Reception Dashboard: See the day's appointments in one place.\n• Mobile-Friendly Pages: Make services and booking easy to use on a phone.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r5681354555157004533",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJq4QLkSe0wogRBzch8LHGDfI": {
+      "id": "ChIJq4QLkSe0wogRBzch8LHGDfI",
+      "name": "New Tampa Dance Theatre",
+      "segment": "education",
+      "demo": "website",
+      "category": "Sports school",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Tampa, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "10701 Cross Creek Blvd, Tampa, FL 33647",
+      "phone": "(813) 994-6838",
+      "phone_intl": "+1 813-994-6838",
+      "website": "https://newtampadancetheatre.com/",
+      "maps_url": "https://maps.google.com/?cid=17441815399416018695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.7,
+      "reviews": 73,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "newtampadancetheatre@gmail.com"
+        ]
+      },
+      "emails": [
+        "newtampadancetheatre@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 73 Google reviews, 4.7★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dance studio in Tampa, FL",
+      "status": "drafted",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Free trial classes offered, but the contact form takes only name, email and message; registration hours are Mon-Thu 5-8 PM and Sat 9-12. 73 Google reviews (4.7).",
+      "brief": {
+        "what_we_build": "Trial class booking with a class finder and inquiry tracking.",
+        "what_is_needed": "Free trials are offered, but there is no trial request form on the contact page.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Several programs under one roof, with summer sign-ups as likely follow-on work."
+        },
+        "client_payback": "More trial visits arranged without phone calls, and no family left without a reply.",
+        "demand_now": "The 2026/27 season is under way, and summer programs likely open for sign-up in the coming months.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "The trial class is their main way in for new families."
+        },
+        "premium": [
+          "They own the code and data once paid",
+          "Plain communication and working software early",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "thread_id": "1a2c9f979a67c75a",
+      "draft": {
+        "subject": "Trial classes at New Tampa Dance Theatre",
+        "body": "Hello New Tampa Dance Theatre Team,\n\nI was exploring your website and noticed that you offer free trial classes to anyone wishing to dance. The contact page lists registration hours on weekday evenings and Saturday mornings, and its form asks only for a name, email and message.\n\nI thought there could be an opportunity to let families arrange a trial class online at any hour.\n\nAt NEXUS by DIL, we build customized booking and inquiry systems that could help New Tampa Dance Theatre with:\n\n• Trial Class Booking: Let families choose a trial class and time.\n• Class Finder: Suggest a program by age, level and goals.\n• Inquiry Tracking: See which families are waiting for a reply.\n• Summer Program Sign-Up: Collect details for camps, workshops and intensives.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early in the new year? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-1881693833376529247",
+        "created": "2026-12-31T08:12+05:30",
+        "kind": "first"
+      }
+    },
+    "ChIJwd54I6m1bTkR-I3uhXDYxpU": {
+      "id": "ChIJwd54I6m1bTkR-I3uhXDYxpU",
+      "name": "The Makeup Studio",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Make-up artist",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "S-3, Madhyam Marg, Agarwal Farm, Jhalana Chhod, Mansarovar, Jaipur, Rajasthan 302020",
+      "phone": "063750 72455",
+      "phone_intl": "+91 63750 72455",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=10792551534834912760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 363,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 363 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "bridal makeup studio in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "No website on the Google listing; 363 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "A studio website with online booking by service and slot.",
+        "what_is_needed": "There is no website on the listing, so clients likely ask for services and dates by phone or message.",
+        "profit": {
+          "rating": "High",
+          "why": "No website yet, so this is a full first build with booking."
+        },
+        "client_payback": "Fewer repeated questions about services and dates, and bookings kept in one calendar.",
+        "demand_now": "363 Google reviews show the studio is in demand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Clients choosing a makeup artist likely want to see work and dates before they call."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Plain communication and working software early, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello The Makeup Studio Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your studio in Mansarovar and noticed 363 Google reviews at 4.8, but no website on your listing. We build booking pages where clients can pick a service and time; you can try a working demo here: https://nexusbydil.com/demos/salon-booking/ Would a 15-minute call early in the new year suit you?",
+        "created": "2026-12-31T08:12+05:30"
+      }
+    },
+    "ChIJbb5J86u1bTkRDPDsoKWQ9oA": {
+      "id": "ChIJbb5J86u1bTkRDPDsoKWQ9oA",
+      "name": "Shree Physio Clinic (Dr.S.B.sharma PT)",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Medical clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "67 A vishvesheriya Nagar, Gopalpura Bypass Rd, near DC hospital, Shopping Centre, Triveni Nagar, Arjun Nagar, Jaipur, Rajasthan 302018",
+      "phone": "096947 80354",
+      "phone_intl": "+91 96947 80354",
+      "website": "https://www.instagram.com/shree_physio_clinic_jaipur/profilecard/?igsh=MW1oZHh2OW9oc24zMg==",
+      "maps_url": "https://maps.google.com/?cid=9292773922169483276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 365,
+      "site_check": {
+        "kind": "social_only",
+        "notes": "Listing points to www.instagram.com, not a real website"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Only a social/directory page, no website",
+        "Busy: 365 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "physiotherapy clinic in Jaipur",
+      "status": "no_email",
+      "added_on": "2026-12-31",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2026-12-31T08:12+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "Google listing links to an Instagram profile, no website; 365 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "A clinic website with online token booking and a live queue screen.",
+        "what_is_needed": "The listing sends patients to Instagram, where they cannot book a time.",
+        "profit": {
+          "rating": "High",
+          "why": "A full first build that matches our clinic demo closely."
+        },
+        "client_payback": "Less phone time for the clinic and shorter waits for patients.",
+        "demand_now": "365 Google reviews at 5.0 suggest a busy clinic.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Patients in pain likely want a time quickly, not a message thread."
+        },
+        "premium": [
+          "They can try a working demo for their exact business type before paying anything",
+          "They own the code and data once paid",
+          "Plain communication and working software early, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello Shree Physio Clinic Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your clinic on Gopalpura Bypass and noticed 365 Google reviews at 5 stars, while your listing links to an Instagram page instead of a website. We build clinic pages with online token booking and a live queue; you can try a working demo here: https://nexusbydil.com/demos/clinic/ Would a 15-minute call early in the new year suit you?",
+        "created": "2026-12-31T08:12+05:30"
       }
     }
   },
@@ -26996,7 +28318,17 @@
     "landscaping company in Tampa, FL": "2026-12-30",
     "med spa in Tampa, FL": "2026-12-30",
     "day spa in Tampa, FL": "2026-12-30",
-    "martial arts school in Tampa, FL": "2026-12-30"
+    "martial arts school in Tampa, FL": "2026-12-30",
+    "physiotherapy clinic in Jaipur": "2026-12-31",
+    "bridal makeup studio in Jaipur": "2026-12-31",
+    "bakery in Jaipur": "2026-12-31",
+    "yoga studio in Jaipur": "2026-12-31",
+    "mobile shop in Jaipur": "2026-12-31",
+    "gift shop in Tampa, FL": "2026-12-31",
+    "dance studio in Tampa, FL": "2026-12-31",
+    "cleaning service in Tampa, FL": "2026-12-31",
+    "event planner in Tampa, FL": "2026-12-31",
+    "dental office in Orlando, FL": "2026-12-31"
   },
   "runs": [
     {
@@ -27091,6 +28423,9 @@
     },
     {
       "at": "2026-12-30T08:06+05:30"
+    },
+    {
+      "at": "2026-12-31T08:06+05:30"
     }
   ]
 }

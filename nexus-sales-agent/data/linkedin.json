@@ -299,6 +299,26 @@
         "callout": "Can the AI read your website?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2026-12-31",
+      "status": "draft",
+      "topic": "Discussion: Google's new team minis are AI coworkers with their own work email and calendar. Would you give an AI its own seat in your small business?",
+      "source_title": "Google Workspace: introducing the Gemini agent and minis (9 December 2026)",
+      "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "text": "Would you give an AI its own email address at your company?\n\nOn 9 December, Google introduced \"team minis\" for Workspace. They are AI coworkers with their own account, email address, calendar and storage. Google says each one starts with no access to your private data. You share a folder, forward an email thread or invite it to a chat, and it works with that. The rollout is starting in preview.\n\nFor a small business owner, the upside is clear. One assistant could keep an eye on enquiries, bookings or a project, without borrowing anyone's personal login.\n\nThe catch: someone still has to decide what it may see, and check what it does. A shared folder can hold more than you remember. And when a customer gets a wrong answer, \"the AI did it\" is not a reply.\n\nOur view: start with one narrow job and the smallest set of information it needs. Add more only after you have checked its work for a while.\n\nThat's the kind of thing we build here at NEXUS by DIL: AI assistants that answer customer questions from your own approved content, and booking systems for small businesses in India and the USA. See them at https://nexusbydil.com/demos/\n\nWhat is the first job you would hand to an AI coworker, and what would you never let it touch?\n\n#AI #AgenticAI #SmallBusiness #SmallBusinessIndia #NEXUSbyDIL",
+      "image_idea": "A small office desk with an extra chair holding a name badge that reads 'AI coworker'",
+      "first_comment": "Source: Introducing the Gemini agent and minis in Google Workspace https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "image": {
+        "headline": "Would you give an AI its own work email?",
+        "points": [
+          "Own account, email and calendar",
+          "Starts with no private data",
+          "You share only what it needs"
+        ],
+        "callout": "Who checks the AI's work?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
