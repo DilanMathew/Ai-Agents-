@@ -28013,6 +28013,845 @@
         "whatsapp": "Hello Shree Physio Clinic Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your clinic on Gopalpura Bypass and noticed 365 Google reviews at 5 stars, while your listing links to an Instagram page instead of a website. We build clinic pages with online token booking and a live queue; you can try a working demo here: https://nexusbydil.com/demos/clinic/ Would a 15-minute call early in the new year suit you?",
         "created": "2026-12-31T08:12+05:30"
       }
+    },
+    "ChIJeS7WB7O1bTkR2hxo94l_vOk": {
+      "id": "ChIJeS7WB7O1bTkR2hxo94l_vOk",
+      "name": "A-one Motor Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1040, Rani Path, Udai Nagar-A, Rani Sati Nagar, Nirman Nagar, Brijlalpura, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302019",
+      "phone": "078520 05235",
+      "phone_intl": "+91 78520 05235",
+      "website": "https://aonemotordrivingschool.in/",
+      "maps_url": "https://maps.google.com/?cid=16842476936996855002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 793,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2021,
+        "emails": [
+          "aonemotordrivingschooljaipur@gmail.com"
+        ]
+      },
+      "emails": [
+        "aonemotordrivingschooljaipur@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2021",
+        "Busy: 793 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Jaipur",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Enrol buttons open a short message form with no start date or time slot; footer dated 2021. 793 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A refreshed website with course booking, pickup details and an instructor calendar.",
+        "what_is_needed": "Enrolments arrive as messages, so dates and slots are likely settled by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A clear build covering website and booking, with licence tracking as likely follow-on work."
+        },
+        "client_payback": "Less time arranging slots by phone and fewer enrolments lost to a slow reply.",
+        "demand_now": "Busy listing with 793 reviews and a site footer dated 2021.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Every course starts with fixing a date, slot and pickup."
+        },
+        "premium": [
+          "The owner can edit the website text themselves",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Online enrolment for A-one Motor Driving School",
+        "body": "Hello A-one Motor Driving School Team,\n\nI was exploring your website and noticed your impressive 793 Google reviews. I also saw that the Enrol buttons for your Basic and Refresher courses lead to a short message form, without a way to choose a start date or a daily time slot, and the footer is still dated 2021.\n\nI thought there could be an opportunity to turn that interest into confirmed bookings online.\n\nAt NEXUS by DIL, we build customised booking and enquiry systems that could help A-one Motor Driving School with:\n\n• Course Booking: Let learners pick a course, start date and daily slot.\n• Pickup Details: Collect the pickup and drop-off address with each booking.\n• Instructor Calendar: See which cars and trainers are free each hour.\n• Licence Enquiries: Track learner licence and renewal requests in one place.\n• Refreshed Website: Give you a fast, mobile-friendly site with text you can edit yourself.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-8784271598166122077",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f4586ef3fd"
+    },
+    "ChIJn-08lQfLbTkRY94jmj6jyDA": {
+      "id": "ChIJn-08lQfLbTkRY94jmj6jyDA",
+      "name": "Shree Gouri Motor Driving School",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "107, GokulD, opposite Sanganer Thana Flyover, near Pratap Nagar, Krisna colony, Sanganer, Jaipur, Rajasthan 302029",
+      "phone": "085608 93350",
+      "phone_intl": "+91 85608 93350",
+      "website": "https://shrigourimotordrivingschool.com/",
+      "maps_url": "https://maps.google.com/?cid=3515238998432013923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 576,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2023,
+        "emails": [
+          "bs259765@gmail.com"
+        ]
+      },
+      "emails": [
+        "bs259765@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2023",
+        "Busy: 576 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "driving school in Jaipur",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Courses, licence services, RTO work and insurance all share one name/phone/email/message form. 576 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Enquiry system with a service picker, lesson booking and a document checklist.",
+        "what_is_needed": "Very different requests arrive through one general form.",
+        "profit": {
+          "rating": "Medium",
+          "why": "Several services to cover, with licence application tracking as likely follow-on work."
+        },
+        "client_payback": "Staff know what each person needs before calling back, and fewer enquiries are missed.",
+        "demand_now": "576 reviews at 5 stars point to steady demand.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Enquiries are the main way learners and licence applicants reach them."
+        },
+        "premium": [
+          "Plain communication and working software early",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Course and licence enquiries at Shree Gouri",
+        "body": "Hello Shree Gouri Motor Driving School Team,\n\nI was exploring your website and noticed that you offer driving courses, learner's and permanent licence help, renewals, RTO work and car insurance, while every enquiry arrives through the same name, phone, email and message form. Your 576 Google reviews show how many learners trust you.\n\nI thought there could be an opportunity to sort these requests automatically and answer each one faster.\n\nAt NEXUS by DIL, we build customised enquiry and booking systems that could help Shree Gouri Motor Driving School with:\n\n• Service Selection: Let visitors choose a course, licence service or insurance before they write.\n• Lesson Booking: Offer start dates and daily time slots online.\n• Document Checklist: Tell applicants which papers to bring for each licence service.\n• Enquiry Tracking: See who has been called back and who is still waiting.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-1372220359703816105",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f46c8b8c1d"
+    },
+    "ChIJveS5yA21bTkRjBDNrn0SGjs": {
+      "id": "ChIJveS5yA21bTkRjBDNrn0SGjs",
+      "name": "VISHWAS LABZ",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Medical clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "A-26, Vivek Vihar, Gandhi Path Rd, near Gandhi Path, Maa Karni Nagar, underpass, Lalarpura, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302034",
+      "phone": "089478 67865",
+      "phone_intl": "+91 89478 67865",
+      "website": "http://vishwaslabz.com/",
+      "maps_url": "https://maps.google.com/?cid=4258736728645111948&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1176,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "vishwaslabz@gmail.com"
+        ]
+      },
+      "emails": [
+        "vishwaslabz@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 1176 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "diagnostic lab in Jaipur",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Tests are listed by category, and questions go through a message form. 1,176 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "AI assistant that answers questions from the lab's own content and captures visit requests.",
+        "what_is_needed": "Visitors with a question have to send a message and wait for a reply.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused assistant build, with token booking and a reception dashboard as likely follow-on work."
+        },
+        "client_payback": "Fewer repeat questions for staff and more visitors turned into booked tests.",
+        "demand_now": "Very busy listing with 1,176 reviews, and a site that is still being updated.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "The site already has a Book Appointment button, so this improves on what they have."
+        },
+        "premium": [
+          "The clinic demo with token booking and a live queue to try before paying",
+          "They own the code and data once paid",
+          "Medical questions always handed to lab staff (proposal idea)"
+        ]
+      },
+      "draft": {
+        "subject": "Answering test questions at Vishwas Labz",
+        "body": "Hello Vishwas Labz Team,\n\nI came across your lab and noticed your impressive 1,176 Google reviews. On your website, tests are grouped from allergy and hormone panels to full health checkups, and visitors with a question are asked to send a message and wait for a reply.\n\nI thought there could be an opportunity to help patients find the right test page and get answers straight away.\n\nAt NEXUS by DIL, we build customised AI assistants that could help Vishwas Labz with:\n\n• Instant FAQ Assistance: Answer common questions about timings, location and sample collection.\n• Test Finder: Guide visitors to the test or package their doctor has asked for.\n• Preparation Guidance: Share your own instructions, such as when fasting is needed.\n• Enquiry Capture: Collect name, phone number and preferred time for a visit.\n• Smart Handover: Pass medical questions to your team.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-7843493194979292732",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f49c710f9e"
+    },
+    "ChIJ3VRVVWCzbTkRPrkVUswl8Mc": {
+      "id": "ChIJ3VRVVWCzbTkRPrkVUswl8Mc",
+      "name": "Fiestro Events",
+      "segment": "services",
+      "demo": "website",
+      "category": "Services",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "01st Floor, Plot C-121, Chitrakoot Marg, Vidyut Nagar, Vaishali Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302021",
+      "phone": "078384 26565",
+      "phone_intl": "+91 78384 26565",
+      "website": "https://www.fiestroevents.com/",
+      "maps_url": "https://maps.google.com/?cid=14407056767438928190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 408,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "info@fiestroevents.com"
+        ]
+      },
+      "emails": [
+        "info@fiestroevents.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 408 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "event management in Jaipur",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Enquiry form asks for name, phone, email, venue and message, but not the wedding date or guest count. 408 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "Guided wedding enquiry form, consultation booking and an enquiry pipeline.",
+        "what_is_needed": "Key planning details are missing from the first enquiry.",
+        "profit": {
+          "rating": "High",
+          "why": "Many destinations and long planning cycles likely mean a larger build and follow-on work."
+        },
+        "client_payback": "Planners spend less time chasing basics and can answer serious couples first.",
+        "demand_now": "They promote weddings across India and abroad, so enquiries likely vary widely.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Each wedding starts with an enquiry that has to be qualified."
+        },
+        "premium": [
+          "Plain communication and working software early",
+          "They own the code and data once paid",
+          "Shared venue shortlist for each couple (proposal idea)"
+        ]
+      },
+      "draft": {
+        "subject": "Wedding enquiries at Fiestro Events",
+        "body": "Hello Fiestro Events Team,\n\nI was exploring your website and noticed that you plan weddings from Jaipur and Udaipur to the UAE and Thailand, while the enquiry form asks for a name, phone, email, venue and message, but not the wedding date or guest count.\n\nI thought there could be an opportunity to start each conversation with the details your planners need.\n\nAt NEXUS by DIL, we build customised enquiry and planning systems that could help Fiestro Events with:\n\n• Guided Enquiry: Collect the date, destination, guest count and functions planned.\n• Consultation Booking: Let couples choose a time for their first call.\n• Enquiry Tracking: See every couple from first message to confirmed event.\n• Venue Shortlists: Help couples save and share the venues they like.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-481180408158152835",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f4a264e564"
+    },
+    "ChIJVVVVld2zbTkRtQumTctwen8": {
+      "id": "ChIJVVVVld2zbTkRtQumTctwen8",
+      "name": "Sangeet Aashram",
+      "segment": "education",
+      "demo": "website",
+      "category": "Educational institution",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "1-A-98, Shiv Shakti Colony Rd, Shiv Shakti Colony, Ram Nagar, Shastri Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302016",
+      "phone": "091660 19470",
+      "phone_intl": "+91 91660 19470",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=9185778408458947509&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 380,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 380 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "music school in Jaipur",
+      "status": "no_email",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "Google listing has no website link; 380 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A website with class details, a trial class booking form and enquiry tracking.",
+        "what_is_needed": "There is no website on their Google listing, so class details are hard to find online.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A complete first website, with batch and fee tracking as likely follow-on work."
+        },
+        "client_payback": "Fewer repeat calls about timings and classes, and no enquiry left without a reply.",
+        "demand_now": "380 reviews at 4.9 stars with no website linked.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "New students currently have little to go on beyond the listing and a phone call."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "The owner can edit the website text themselves",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "draft": {
+        "whatsapp": "Hello Sangeet Aashram Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your music school in Shastri Nagar and noticed 380 Google reviews at 4.9 stars, while your listing has no website for new students to visit. We build simple websites with class details and trial class booking; you can try a working demo here: https://nexusbydil.com/demos/business-website/ Would a 15-minute call early next week suit you?",
+        "created": "2027-01-01T08:11+05:30"
+      }
+    },
+    "ChIJZ1gOO1xk54gRQ_Pysd2NVGA": {
+      "id": "ChIJZ1gOO1xk54gRQ_Pysd2NVGA",
+      "name": "Jack & Mary's Restaurant",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "American restaurant",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "2323 S Goldenrod Rd, Orlando, FL 32822",
+      "phone": "(407) 281-1113",
+      "phone_intl": "+1 407-281-1113",
+      "website": "https://jackandmarys.netlify.app/",
+      "maps_url": "https://maps.google.com/?cid=6941328908997555011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 1404,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": false,
+        "copyright_year": null,
+        "emails": [
+          "keith@valleynorthhospitality.com"
+        ]
+      },
+      "emails": [
+        "keith@valleynorthhospitality.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: not mobile-friendly",
+        "Busy: 1404 Google reviews, 4.5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "family restaurant in Orlando, FL",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Catering is ordered by emailing a date and headcount, then waiting for the full menu and confirmation. 1,404 Google reviews (4.5).",
+      "brief": {
+        "what_we_build": "Online catering ordering with pickup times and a live kitchen board.",
+        "what_is_needed": "Each catering order takes several emails before it is confirmed.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A clear ordering build, with dine-in QR ordering as likely follow-on work."
+        },
+        "client_payback": "Less back-and-forth per order and easier repeat orders from offices.",
+        "demand_now": "The website promotes catering, and the listing is busy with 1,404 reviews.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Orders close at 1 PM the day before, so slow email exchanges can cost an order."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Catering orders at Jack & Mary's",
+        "body": "Hello Jack & Mary's Team,\n\nI was exploring your website and enjoyed seeing that you have served east Orlando since 1982. I also noticed that catering customers are asked to email their date and headcount, then wait for the full menu and a confirmation.\n\nI thought there could be an opportunity to let offices, schools and crews send a complete catering order in one step.\n\nAt NEXUS by DIL, we build customized ordering systems that could help Jack & Mary's with:\n\n• Online Catering Orders: Let customers choose trays, boxed lunches or a Crew Pack.\n• Order Rules Built In: Apply your 10-person minimum and day-before cutoff automatically.\n• Pickup Scheduling: Let customers select a pickup time from 6:30 AM.\n• Live Kitchen Board: Show the team what to prepare for each morning.\n• Repeat Orders: Make it easy for an office to order the same meal again.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r8748984103523076516",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f4aeed3ff1"
+    },
+    "ChIJRbcHCQZl54gRELn7NK5jqJA": {
+      "id": "ChIJRbcHCQZl54gRELn7NK5jqJA",
+      "name": "Orlando Boxing Club",
+      "segment": "gym",
+      "demo": "gym",
+      "category": "Sports coaching",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "676 S Goldenrod Rd, Orlando, FL 32822",
+      "phone": "(407) 930-0143",
+      "phone_intl": "+1 407-930-0143",
+      "website": "http://www.orlandoboxingclub.com/",
+      "maps_url": "https://maps.google.com/?cid=10423690937413384464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 62,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "orlandoboxingclubllc@gmail.com"
+        ]
+      },
+      "emails": [
+        "orlandoboxingclubllc@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 62 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "boxing gym in Orlando, FL",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "New boxers are told to start with a personal session but must call to book; contact page and footer show different addresses. 62 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Private lesson booking with package tracking and a trainer calendar, alongside their GymDesk sign-up.",
+        "what_is_needed": "Private lessons are scheduled and paid for by phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused booking build; their existing GymDesk account may cover part of the need."
+        },
+        "client_payback": "Fewer calls during classes and fewer missed sessions.",
+        "demand_now": "The site pushes personal sessions as the first step for beginners.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "The first session is the way in for new boxers."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Private lesson booking at Orlando Boxing Club",
+        "body": "Hello Orlando Boxing Club Team,\n\nI was exploring your website and noticed that new boxers are encouraged to start with a personal session, but need to call to schedule one. I also saw two addresses on the site: 7335 Lake Underhill Rd on the contact page and 676 South Goldenrod Rd in the footer.\n\nI thought there could be an opportunity to make that first visit easier to arrange and find.\n\nAt NEXUS by DIL, we build customized booking systems that could help Orlando Boxing Club with:\n\n• Private Lesson Booking: Let members and newcomers pick a trainer, day and time.\n• Package Tracking: Show how many sessions are left and when they expire.\n• Automatic Reminders: Help people remember sessions and avoid missed appointments.\n• Trainer Calendar: Keep every trainer's schedule in one view.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/gym/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-2441639311031205711",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f4d2beb88a"
+    },
+    "ChIJYaaDV2N654gRE8f6KikYCts": {
+      "id": "ChIJYaaDV2N654gRE8f6KikYCts",
+      "name": "Bijou's Boutique",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "2501 Edgewater Dr, Orlando, FL 32804",
+      "phone": "(407) 841-9728",
+      "phone_intl": "+1 407-841-9728",
+      "website": "http://www.bijousboutique.com/",
+      "maps_url": "https://maps.google.com/?cid=15783454409167128339&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 47,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2024,
+        "emails": [
+          "bijou@bijousboutique.com"
+        ]
+      },
+      "emails": [
+        "bijou@bijousboutique.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Weak website: last updated ~2024"
+      ],
+      "found_by": "boutique in Orlando, FL",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Private party page has no request form or date picker; footer dated 2024. Shop open in Orlando since 1990. 47 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "A new website with an online catalog, hold requests and private party booking.",
+        "what_is_needed": "The site invites party bookings but gives no way to request one online.",
+        "profit": {
+          "rating": "High",
+          "why": "A full website and catalog, with stock tracking as likely follow-on work."
+        },
+        "client_payback": "Customers can browse and reserve from home, and party requests arrive with the details.",
+        "demand_now": "Dated site footer and an established shop with limited edition stock.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Shoppers cannot buy or reserve from the pages we saw."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "The owner can edit the website text themselves",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Private party requests at Bijou's Boutique",
+        "body": "Hello Bijou's Boutique Team,\n\nI was exploring your website and enjoyed reading how your shop has been part of Orlando since 1990. I also noticed that the private party page invites customers to book, but has no request form or date to choose, and the footer is dated 2024.\n\nI thought there could be an opportunity to let customers book a party and browse your collection from home.\n\nAt NEXUS by DIL, we build customized websites and online catalogs that could help Bijou's Boutique with:\n\n• Private Party Requests: Collect the date, group size and occasion.\n• Online Catalog: Show clothing, jewelry, shoes and gifts with photos and sizes.\n• Hold or Order Online: Let customers reserve a limited edition piece before they visit.\n• Stock Alerts: See when a style is running low.\n• Easy Updates: Change text and add new arrivals yourself.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/retail-store/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r2735608930757121959",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f4f7a972c8"
+    },
+    "ChIJm1CBXc9654gRD7qsMvGmBa4": {
+      "id": "ChIJm1CBXc9654gRD7qsMvGmBa4",
+      "name": "Downtown Divas Boutique-Orlando",
+      "segment": "shop",
+      "demo": "shop",
+      "category": "Clothing store",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "Inside Adjectives, 2536 E Colonial Dr Ste A, Orlando, FL 32803",
+      "phone": "(321) 917-4438",
+      "phone_intl": "+1 321-917-4438",
+      "website": "http://www.downtowndivasboutique.com/",
+      "maps_url": "https://maps.google.com/?cid=12539612292350523919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.5,
+      "reviews": 66,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "info@downtowndivasboutique.com"
+        ]
+      },
+      "emails": [
+        "info@downtowndivasboutique.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 60,
+      "priority": "Medium",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 66 Google reviews, 4.5★"
+      ],
+      "found_by": "boutique in Orlando, FL",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Custom Shopping Parties are arranged by contacting the shop; the contact form has only name, email, phone and comment. 66 Google reviews (4.5).",
+      "brief": {
+        "what_we_build": "Party request form, styling appointments and an event calendar next to their Shopify store.",
+        "what_is_needed": "Party details such as date, group size and place are not collected up front.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A smaller add-on build, with inquiry follow-up tools as likely next work."
+        },
+        "client_payback": "Quicker confirmations and fewer messages for each party.",
+        "demand_now": "They actively promote parties at the shop and at customers' venues.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Online sales already work; this supports the event side."
+        },
+        "premium": [
+          "Plain communication and working software early",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Custom party booking at Downtown Divas",
+        "body": "Hello Downtown Divas Boutique Team,\n\nI was exploring your website and noticed your Custom Shopping Parties, hosted at the boutique or at the customer's own venue. To plan one, customers are asked to contact you, and the contact form has only name, email, phone and comment fields.\n\nI thought there could be an opportunity to collect the party details up front and confirm dates faster.\n\nAt NEXUS by DIL, we build customized booking and inquiry systems that could help Downtown Divas with:\n\n• Party Requests: Collect the date, group size, occasion and location.\n• Styling Appointments: Let clients book personal styling, including early or late visits.\n• Event Calendar: Keep parties and styling sessions in one view.\n• Inquiry Tracking: See which hosts are waiting for a reply.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r-6038875591183334810",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f514c5b53c"
+    },
+    "ChIJmQe39Sx754gR3St2RWejdGk": {
+      "id": "ChIJmQe39Sx754gR3St2RWejdGk",
+      "name": "The Classic Thornton Park",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "Restaurant",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "805 E Washington St, Orlando, FL 32801",
+      "phone": "(407) 730-5646",
+      "phone_intl": "+1 407-730-5646",
+      "website": "https://theclassicthorntonpark.com/",
+      "maps_url": "https://maps.google.com/?cid=7598878135223200733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.6,
+      "reviews": 260,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "theclassicthorntonpark@gmail.com"
+        ]
+      },
+      "emails": [
+        "theclassicthorntonpark@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 260 Google reviews, 4.6★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "family restaurant in Orlando, FL",
+      "status": "drafted",
+      "added_on": "2027-01-01",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-01T08:11+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Open until 2 AM every night and also caters birthdays, corporate events and weddings. 260 Google reviews (4.6).",
+      "brief": {
+        "what_we_build": "AI assistant for menu, hours and catering questions, with inquiry capture.",
+        "what_is_needed": "Guests likely ask questions while the team is busy serving late at night.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused assistant build, with event booking as likely follow-on work."
+        },
+        "client_payback": "Fewer interruptions during service and catering leads captured at any hour.",
+        "demand_now": "Late hours every night plus a catering offer promoted on the home page.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Online ordering is already in place; this adds to it."
+        },
+        "premium": [
+          "AI waiter demo that answers menu questions, ready to try",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "draft": {
+        "subject": "Late-night questions at The Classic Thornton Park",
+        "body": "Hello The Classic Thornton Park Team,\n\nI was exploring your website and noticed that you stay open until 2 AM every night, while also catering birthdays, corporate events and weddings, each one tailored to the guest.\n\nI thought there could be an opportunity to answer guests and capture catering inquiries while your team is busy serving.\n\nAt NEXUS by DIL, we build customized AI assistants that could help The Classic Thornton Park with:\n\n• Instant FAQ Assistance: Answer questions about hours, location and specials.\n• Menu Guidance: Help guests find burgers, shakes and options that suit them.\n• Catering Inquiry Capture: Collect the date, headcount and type of event.\n• Smart Handover: Pass special requests to your team with the details included.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/restaurant/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "gmail_draft_id": "r2784121058306253278",
+        "created": "2027-01-01T08:11+05:30",
+        "kind": "first"
+      },
+      "thread_id": "1a2cf1f5047267b5"
     }
   },
   "searched": {
@@ -28328,7 +29167,17 @@
     "dance studio in Tampa, FL": "2026-12-31",
     "cleaning service in Tampa, FL": "2026-12-31",
     "event planner in Tampa, FL": "2026-12-31",
-    "dental office in Orlando, FL": "2026-12-31"
+    "dental office in Orlando, FL": "2026-12-31",
+    "driving school in Jaipur": "2027-01-01",
+    "event management in Jaipur": "2027-01-01",
+    "diagnostic lab in Jaipur": "2027-01-01",
+    "furniture store in Jaipur": "2027-01-01",
+    "music school in Jaipur": "2027-01-01",
+    "hair salon in Orlando, FL": "2027-01-01",
+    "family restaurant in Orlando, FL": "2027-01-01",
+    "boxing gym in Orlando, FL": "2027-01-01",
+    "boutique in Orlando, FL": "2027-01-01",
+    "real estate agent in Orlando, FL": "2027-01-01"
   },
   "runs": [
     {
@@ -28426,6 +29275,9 @@
     },
     {
       "at": "2026-12-31T08:06+05:30"
+    },
+    {
+      "at": "2027-01-01T08:06+05:30"
     }
   ]
 }
