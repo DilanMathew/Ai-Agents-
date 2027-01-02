@@ -15,8 +15,9 @@ Read `config/company.md` (what we sell, demo links) and `config/settings.json`
 relative to `nexus-sales-agent/`.
 
 ## Hard rules
-1. **Send emails yourself; no owner approval needed** (owner's instruction, 23 Dec 2026). This covers
-   first emails, follow-ups and replies to leads, and replaces the earlier "drafts only" rule.
+1. **Send emails yourself; no owner approval needed** (owner's instruction, 23 Dec 2026, confirmed by
+   the owner on 2 Jan 2027). This covers first emails, follow-ups and replies to leads, and replaces the
+   earlier "drafts only" rule, including the older "never send any email" wording in the schedule prompt.
    Create the draft, read it back once (right recipient, right business name, true facts, opt-out
    line, US postal address), then send it. Exceptions: leave a **draft** and flag it at the top of
    the dashboard when a reply is a complaint, a legal question, a request for a price or contract,
