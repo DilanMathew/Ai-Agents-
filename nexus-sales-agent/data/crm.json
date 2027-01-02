@@ -28852,6 +28852,830 @@
         "kind": "first"
       },
       "thread_id": "1a2cf1f5047267b5"
+    },
+    "ChIJMUU6mBT9mzkRwwhab0dVlaM": {
+      "id": "ChIJMUU6mBT9mzkRwwhab0dVlaM",
+      "name": "Anugrah Dental Clinic",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Lucknow",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "B/146, near Mandir Marg, Sec A, Mahanagar, Lucknow, Uttar Pradesh 226006",
+      "phone": "087951 19111",
+      "phone_intl": "+91 87951 19111",
+      "website": "https://bestdentistinlucknow.com/",
+      "maps_url": "https://maps.google.com/?cid=11787421365011351747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 744,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2020,
+        "emails": [
+          "dentalclinicanugrah@gmail.com"
+        ]
+      },
+      "emails": [
+        "dentalclinicanugrah@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 90,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Weak website: last updated ~2020",
+        "Busy: 744 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Lucknow",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Online Appointment button opens WhatsApp; the form takes any date and time without showing free slots; footer dated 2020. 744 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online slot booking with a live queue screen and reception dashboard, plus a refreshed clinic website.",
+        "what_is_needed": "Requests arrive by WhatsApp or a form that cannot show which times are free, so staff must confirm each one.",
+        "profit": {
+          "rating": "High",
+          "why": "A website refresh and a booking system together, with good room for follow-on work."
+        },
+        "client_payback": "Less time confirming appointments by message and fewer patients waiting at the desk.",
+        "demand_now": "744 reviews at 5 stars, and a website footer still dated 2020.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A busy clinic depends on a well-run appointment book."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Appointment booking for Anugrah Dental Clinic",
+        "body": "Hello Anugrah Dental Clinic Team,\n\nI came across your clinic and noticed your impressive 744 Google reviews with a 5-star rating. On your website, the Online Appointment button opens a WhatsApp chat, and the appointment form lets patients ask for any date and time without showing which slots are free. The footer is also still dated 2020.\n\nI thought there could be an opportunity to let patients pick a free slot themselves and give the website a fresh look.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Anugrah Dental Clinic with:\n\n• Slot Booking: Show free times and let patients choose one online.\n• Live Queue: Show whose turn is next, so patients can arrive closer to their time.\n• Reception Dashboard: See the day's appointments in one place.\n• Treatment Selection: Separate braces, aligner, root canal and children's visits.\n• Refreshed Website: Give you a fast, mobile-friendly site with text you can edit yourself.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r2306854330053025980"
+      },
+      "thread_id": "1a2d44f2c1f65154"
+    },
+    "ChIJL-NDRNf9mzkRdwRld7ePktE": {
+      "id": "ChIJL-NDRNf9mzkRdwRld7ePktE",
+      "name": "𝗞𝗔𝗡𝗔𝗩’s DENTAL CLINIC",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Dental clinic",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Lucknow",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "B 393, Church Rd, near Shekhar Hospital, Indira Nagar, Block A, Indira Nagar, Lucknow, Uttar Pradesh 226016",
+      "phone": "092366 09551",
+      "phone_intl": "+91 92366 09551",
+      "website": "https://www.bestdentistinlucknow.in/",
+      "maps_url": "https://maps.google.com/?cid=15101290518671590519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 249,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "drkanavjain@gmail.com"
+        ]
+      },
+      "emails": [
+        "drkanavjain@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 249 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "dental clinic in Lucknow",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Booking form collects details, then the clinic calls back to confirm the slot. 249 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "Online slot booking with a live queue and a reception dashboard.",
+        "what_is_needed": "Every website booking needs a call back before it is confirmed.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A focused booking build; the website itself is already modern."
+        },
+        "client_payback": "Fewer call-backs for the desk and no evening request left until morning.",
+        "demand_now": "249 reviews at 5 stars and long hours, 7:30 AM to 8:30 PM, Monday to Saturday.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Appointments are the core of the clinic's day."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Confirmed slots for Kanav's Dental Clinic",
+        "body": "Hello Kanav's Dental Clinic Team,\n\nI was exploring your website and noticed how clearly you explain each treatment. I also saw that the Book Appointment form takes a name, phone number and treatment, and your team then calls back to confirm the slot.\n\nI thought there could be an opportunity to let patients confirm a time on their own, including after the clinic closes at 8:30 PM.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Kanav's Dental Clinic with:\n\n• Online Slot Booking: Let patients choose a free time for their treatment.\n• Live Queue: Show whose turn is next on a screen or phone.\n• Reception Dashboard: See the day's appointments in one place.\n• Consultation Requests: Collect the details needed before an implant or smile design visit.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r7885999134239186366"
+      },
+      "thread_id": "1a2d44f2dac8566a"
+    },
+    "ChIJoTVh8U-1bTkRy9FJGmEJyyQ": {
+      "id": "ChIJoTVh8U-1bTkRy9FJGmEJyyQ",
+      "name": "24KT Interiors Designer Jaipur",
+      "segment": "services",
+      "demo": "website",
+      "category": "General contractor",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Jaipur",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "4th Floor, Nursery Cir, Nemi Nagar Extension, Block A, Vaishali Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302021",
+      "phone": "095217 86675",
+      "phone_intl": "+91 95217 86675",
+      "website": "http://24ktinteriors.com/",
+      "maps_url": "https://maps.google.com/?cid=2651223118295192011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 284,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "contact@24ktinteriors.com"
+        ]
+      },
+      "emails": [
+        "contact@24ktinteriors.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "Busy: 284 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "interior designer in Jaipur",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Detailed consultation form, but no way to choose a meeting time. 284 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "Consultation booking linked to an enquiry and project tracker.",
+        "what_is_needed": "The form collects good details, but fixing a time and following up is still manual as far as the site shows.",
+        "profit": {
+          "rating": "High",
+          "why": "Starts with enquiries and can grow into a simple ERP-style project tool."
+        },
+        "client_payback": "Fewer enquiries going cold and less time spent on status calls.",
+        "demand_now": "284 reviews at 4.9 stars, and the site promotes free consultations throughout.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Each project starts with a consultation, so a lost enquiry is a lost project."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Consultation enquiries at 24KT Interiors",
+        "body": "Hello 24KT Interiors Team,\n\nI was exploring your website and noticed your 284 Google reviews at 4.9 stars. Your consultation form already asks for the service, project type, floor plan and site address, but the client still has to wait for a reply to fix a meeting time.\n\nI thought there could be an opportunity to book the consultation in the same step and follow each project from there.\n\nAt NEXUS by DIL, we build customised enquiry and project tracking systems that could help 24KT Interiors with:\n\n• Consultation Booking: Let clients choose a meeting or site visit time after the form.\n• Enquiry Tracking: See every enquiry from first message to signed project.\n• Plan Guidance: Point visitors to the Basic, Standard or Premium plan that fits their home.\n• Project Updates: Share stages and photos with each client in one place.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r4922002338032137866"
+      },
+      "thread_id": "1a2d44f2fda93dbd"
+    },
+    "ChIJZULLmWx554gRNrENdOtvx-E": {
+      "id": "ChIJZULLmWx554gRNrENdOtvx-E",
+      "name": "Noire Nail and Lash Bar",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Nail salon",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "2437 S Hiawassee Rd, Orlando, FL 32835",
+      "phone": "(407) 420-7276",
+      "phone_intl": "+1 407-420-7276",
+      "website": "https://noirenailandlashbar.com/",
+      "maps_url": "https://maps.google.com/?cid=16269095235954258230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.8,
+      "reviews": 1070,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "minhvan251@gmail.com"
+        ]
+      },
+      "emails": [
+        "minhvan251@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 1070 Google reviews, 4.8★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "nail salon in Orlando, FL",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Request page collects service, day, time and technician, then staff call back to settle the time (Booksy also offered). 1,070 Google reviews (4.8).",
+      "brief": {
+        "what_we_build": "Online booking by service, technician and slot on their own website, with a staff calendar.",
+        "what_is_needed": "Website requests are not confirmed until someone calls the guest back.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A clear salon booking build, though they already use Booksy, so the gain must be shown."
+        },
+        "client_payback": "Fewer call-backs during busy hours and fewer requests that go cold.",
+        "demand_now": "1,070 reviews at 4.8 stars, open seven days a week.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Booksy already covers basic online booking."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Appointment requests at Noire Nail & Lash Bar",
+        "body": "Hello Noire Nail & Lash Bar Team,\n\nI was exploring your website and liked how clearly your menu is laid out. I also noticed that the appointment request page asks for services, a day, a time and a technician, and then your team calls each guest back to settle the time.\n\nI thought there could be an opportunity to confirm those requests without the extra call.\n\nAt NEXUS by DIL, we build customized salon booking systems that could help Noire Nail & Lash Bar with:\n\n• Live Availability: Show open times for each technician before a guest sends a request.\n• Multi-Service Booking: Let guests combine nails, lashes and waxing in one visit.\n• Staff Calendar: Keep every technician's day in one view.\n• First-Visit Questions: Collect design ideas and removal needs before the appointment.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r8572823854690267822"
+      },
+      "thread_id": "1a2d44f302e382da"
+    },
+    "ChIJy1zDBWh954gR6ZCl-jVBwOk": {
+      "id": "ChIJy1zDBWh954gR6ZCl-jVBwOk",
+      "name": "ProSpine Orlando",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Chiropractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "7121 Grand National Dr Ste 102, Orlando, FL 32819",
+      "phone": "(407) 308-8878",
+      "phone_intl": "+1 407-308-8878",
+      "website": "http://www.prospineorlando.com/",
+      "maps_url": "https://maps.google.com/?cid=16843534306459881705&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 633,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "contact@prospineorlando.com"
+        ]
+      },
+      "emails": [
+        "contact@prospineorlando.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 633 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "chiropractor in Orlando, FL",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Booking buttons open a WhatsApp chat instead of a schedule. 633 Google reviews (5.0). Care in English, Portuguese and Spanish.",
+      "brief": {
+        "what_we_build": "Online scheduling by visit type with intake questions and a reception dashboard.",
+        "what_is_needed": "Booking depends on someone answering WhatsApp or the phone.",
+        "profit": {
+          "rating": "High",
+          "why": "No scheduler seen on the site, and intake forms are likely follow-on work."
+        },
+        "client_payback": "Less back-and-forth per patient and fewer after-hours requests lost.",
+        "demand_now": "633 reviews at 5 stars, near International Drive, serving patients in three languages.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Patients hurt in an accident are likely to choose a clinic that gives them a time quickly."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Scheduling at ProSpine Orlando",
+        "body": "Hello ProSpine Orlando Team,\n\nI came across your practice and noticed your impressive 633 Google reviews with a 5-star rating. On your website, the booking buttons for accident and sports evaluations open a WhatsApp chat, so each patient has to wait for a reply to get a time.\n\nI thought there could be an opportunity to let patients choose a visit time right away, even after hours.\n\nAt NEXUS by DIL, we build customized clinic booking systems that could help ProSpine Orlando with:\n\n• Online Scheduling: Let patients pick an open time for their first visit.\n• Visit Type Selection: Separate car accident, sports injury and imaging review visits.\n• Intake Details: Collect the accident date and language preference before the visit.\n• Reception Dashboard: See the day's appointments in one place.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r8771151826724415063"
+      },
+      "thread_id": "1a2d44f3358aa267"
+    },
+    "ChIJUc0YdnVw54gR7QBCsaCv7io": {
+      "id": "ChIJUc0YdnVw54gR7QBCsaCv7io",
+      "name": "Pain Free Chiropractic - Orlando",
+      "segment": "clinic",
+      "demo": "clinic",
+      "category": "Chiropractor",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1320 S Orlando Ave #4, Winter Park, FL 32789",
+      "phone": "(407) 499-8979",
+      "phone_intl": "+1 407-499-8979",
+      "website": "http://www.painfreechiropractic.net/",
+      "maps_url": "https://maps.google.com/?cid=3093603098753630445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 592,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2025,
+        "emails": [
+          "christurnerdc@gmail.com"
+        ]
+      },
+      "emails": [
+        "christurnerdc@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 592 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "chiropractor in Orlando, FL",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Online booking exists, but cancelling or rescheduling is by email or phone. 592 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "An AI assistant that answers patient questions and collects reschedule requests.",
+        "what_is_needed": "The cancellation page sends every change to email or phone.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A contained assistant build; they already have a booking tool."
+        },
+        "client_payback": "Fewer routine calls and emails for the front desk.",
+        "demand_now": "592 reviews at 4.9 stars, offering chiropractic, massage and Reiki.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Booking already works online; this would smooth the rest."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Rescheduling at Pain Free Chiropractic",
+        "body": "Hello Pain Free Chiropractic Team,\n\nI came across your practice and noticed your impressive 592 Google reviews. Your website makes it easy to book online, but the cancellation page asks patients to email or call your office when they need to cancel or reschedule.\n\nI thought there could be an opportunity to take those routine messages and common questions off your front desk.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Pain Free Chiropractic with:\n\n• Instant FAQ Assistance: Answer questions about hours, location and first visits.\n• Service Guidance: Explain chiropractic, massage and Reiki sessions in your own words.\n• Policy Answers: Share your cancellation policy clearly before a patient calls.\n• Change Requests: Collect the details when someone needs a new time.\n• Smart Handover: Pass accident cases and health questions to your team.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r-5970911545452160723"
+      },
+      "thread_id": "1a2d44f348587aa8"
+    },
+    "ChIJN5eXl9d-hSER5eGKuoVcrVc": {
+      "id": "ChIJN5eXl9d-hSER5eGKuoVcrVc",
+      "name": "Nery Auto Service | Mobile Mechanic Orlando",
+      "segment": "services",
+      "demo": "website",
+      "category": "Car repair and maintenance service",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "7458 Universal Blvd, Orlando, FL 32819",
+      "phone": "(352) 717-7913",
+      "phone_intl": "+1 352-717-7913",
+      "website": "http://neryautoservice.com/",
+      "maps_url": "https://maps.google.com/?cid=6317807581700743653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 86,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": 2026,
+        "emails": [
+          "neryautoservice@gmail.com"
+        ]
+      },
+      "emails": [
+        "neryautoservice@gmail.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 86 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "auto repair shop in Orlando, FL",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Detailed quote form, but visit times are still arranged by call or text. 86 Google reviews (4.9); mobile mechanic with 20+ years of experience.",
+      "brief": {
+        "what_we_build": "Visit scheduling linked to a simple job tracker for a mobile mechanic.",
+        "what_is_needed": "The site gathers repair details, but the visit itself is arranged by hand.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A small team, but a custom tool with room to grow."
+        },
+        "client_payback": "Less phone time between repairs and fewer requests left waiting.",
+        "demand_now": "The site offers same-day service across many cities around Orlando.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A mechanic under a car cannot always answer the phone."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Repair requests at Nery Auto Service",
+        "body": "Hello Nery Auto Service Team,\n\nI was exploring your website and noticed how well your quote form works: it asks for the vehicle, symptoms, ZIP code and how soon the customer needs help. It stops at choices like Today or This week, so the actual visit time still has to be set by call or text.\n\nI thought there could be an opportunity to turn a quote request into a scheduled visit while you are out on a repair.\n\nAt NEXUS by DIL, we build customized booking and job tracking systems that could help Nery Auto Service with:\n\n• Visit Scheduling: Let customers pick an open arrival window for their area.\n• Job Tracking: Follow each car from quote to approved repair.\n• Repair Approval: Record the customer's OK before work begins.\n• Route View: See the day's stops by ZIP code.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r429151279767750931"
+      },
+      "thread_id": "1a2d44f34ec3a2a6"
+    },
+    "ChIJdTj9GZCfIoYRdXisWWyknSc": {
+      "id": "ChIJdTj9GZCfIoYRdXisWWyknSc",
+      "name": "Inlighten Tutoring",
+      "segment": "education",
+      "demo": "website",
+      "category": "Services",
+      "tier": 5,
+      "tier_label": "USA (East/Central)",
+      "city": "Orlando, FL",
+      "country": "USA",
+      "market": "us",
+      "region": "us",
+      "address": "1001 N Orange Ave Ste 777, Orlando, FL 32801",
+      "phone": "(407) 984-6334",
+      "phone_intl": "+1 407-984-6334",
+      "website": "https://inlightentutoring.com/",
+      "maps_url": "https://maps.google.com/?cid=2854618524090660981&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 5,
+      "reviews": 300,
+      "site_check": {
+        "kind": "site",
+        "https": true,
+        "builder": false,
+        "checked": true,
+        "reachable": true,
+        "mobile_viewport": true,
+        "copyright_year": null,
+        "emails": [
+          "support@inlightentutoring.com",
+          "success@inlightentutoring.com"
+        ]
+      },
+      "emails": [
+        "support@inlightentutoring.com"
+      ],
+      "email_source": "Published on the business website",
+      "score": 75,
+      "priority": "High",
+      "reasons": [
+        "Location: USA (East/Central)",
+        "Busy: 300 Google reviews, 5★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "tutoring center in Orlando, FL",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:21+05:30",
+          "event": "First email drafted in Gmail; waiting for the owner to send"
+        }
+      ],
+      "insight": "Parent information is spread across FAQs, blog posts and program pages. 300 Google reviews (5.0).",
+      "brief": {
+        "what_we_build": "An AI assistant for parents that leads to the free consultation calendar.",
+        "what_is_needed": "Parents have to search several pages to find the answer that fits their child.",
+        "profit": {
+          "rating": "Medium",
+          "why": "A contained assistant build, with student progress tracking as a likely next step."
+        },
+        "client_payback": "Tutors spend less time on repeat questions, and more visitors reach the consultation step.",
+        "demand_now": "300 reviews at 5 stars and a large library of content an assistant could use.",
+        "essential": {
+          "rating": "Nice to have",
+          "why": "Online booking already works; this would help more parents reach it."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
+        ]
+      },
+      "status": "drafted",
+      "draft": {
+        "subject": "Parent questions at Inlighten Tutoring",
+        "body": "Hello Inlighten Tutoring Team,\n\nI came across your tutoring center and noticed your 300 Google reviews with a 5-star rating. Your website covers a lot for parents, from SAT and ACT differences to Bright Futures, with the details spread across FAQs, blog posts and program pages.\n\nI thought there could be an opportunity to help parents get the right answer quickly and move on to booking a session with you.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Inlighten Tutoring with:\n\n• Instant FAQ Assistance: Answer questions about SAT, ACT and math tutoring.\n• Program Guidance: Suggest a program based on grade, subject and test date.\n• Bright Futures Help: Point families to your own scholarship guide.\n• Inquiry Capture: Save the parent's details and the student's goals.\n• Smart Handover: Send ready families to your free consultation calendar.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
+        "created": "2027-01-02T08:20+05:30",
+        "kind": "first",
+        "gmail_draft_id": "r4147492046394872824"
+      },
+      "thread_id": "1a2d44f379a8d451"
+    },
+    "ChIJJ575nnXjmzkRjicRST0RH20": {
+      "id": "ChIJJ575nnXjmzkRjicRST0RH20",
+      "name": "The Fresh Factory",
+      "segment": "restaurant",
+      "demo": "restaurant",
+      "category": "European restaurant",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Lucknow",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "Kisaan Bazaar, A-7 & A-8, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+      "phone": "089573 31424",
+      "phone_intl": "+91 89573 31424",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=7863022429328713614&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.3,
+      "reviews": 1150,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 1150 Google reviews, 4.3★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "restaurant in Lucknow",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "Google listing has no website link; 1,150 Google reviews (4.3).",
+      "brief": {
+        "what_we_build": "A restaurant website with QR menu ordering and a live kitchen board.",
+        "what_is_needed": "There is no website on the Google listing, so guests cannot see an official menu there.",
+        "profit": {
+          "rating": "High",
+          "why": "A first website plus an ordering system for a busy restaurant."
+        },
+        "client_payback": "Faster orders at the table and fewer calls about the menu.",
+        "demand_now": "1,150 Google reviews with no website linked.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "Guests are likely to look up a menu before choosing where to eat."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "status": "no_email",
+      "draft": {
+        "whatsapp": "Hello The Fresh Factory Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your restaurant in Vibhuti Khand and noticed 1,150 Google reviews, while your listing has no website where guests can see the menu or book a table. We build restaurant websites with QR menu ordering and a live kitchen board; you can try a working demo here: https://nexusbydil.com/demos/restaurant/ Would a 15-minute call early next week suit you?",
+        "created": "2027-01-02T08:20+05:30"
+      }
+    },
+    "ChIJ6aWDDObimzkRD8EOi64Iv_c": {
+      "id": "ChIJ6aWDDObimzkRD8EOi64Iv_c",
+      "name": "Laska",
+      "segment": "salon",
+      "demo": "salon",
+      "category": "Beauty salon",
+      "tier": 7,
+      "tier_label": "North India (big cities)",
+      "city": "Lucknow",
+      "country": "India",
+      "market": "in",
+      "region": "north_india",
+      "address": "2/83, Patrakarpuram Crossing Rd, Viram Khand-2, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+      "phone": "096953 90002",
+      "phone_intl": "+91 96953 90002",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=17851996993670267151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": 4.9,
+      "reviews": 1154,
+      "site_check": {
+        "kind": "none"
+      },
+      "emails": [],
+      "email_source": null,
+      "score": 95,
+      "priority": "High",
+      "reasons": [
+        "Location: North India (big cities)",
+        "No website",
+        "Busy: 1154 Google reviews, 4.9★",
+        "Likely runs bookings/enquiries by phone or WhatsApp"
+      ],
+      "found_by": "beauty salon in Lucknow",
+      "added_on": "2027-01-02",
+      "followups": 0,
+      "history": [
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "Picked as a new lead"
+        },
+        {
+          "at": "2027-01-02T08:20+05:30",
+          "event": "No published email found; phone/WhatsApp opener written"
+        }
+      ],
+      "insight": "Google listing has no website link; 1,154 Google reviews (4.9).",
+      "brief": {
+        "what_we_build": "A salon website with booking by service, stylist and slot, plus a staff calendar.",
+        "what_is_needed": "There is no website on the Google listing, so bookings likely come by phone or walk-in.",
+        "profit": {
+          "rating": "High",
+          "why": "A first website and a booking system, with the academy as likely follow-on work."
+        },
+        "client_payback": "Fewer booking calls and a clearer day for each stylist.",
+        "demand_now": "1,154 reviews at 4.9 stars with no website linked; a directory also lists it as a salon and academy.",
+        "essential": {
+          "rating": "Strong need",
+          "why": "A salon this busy gains a lot from organised bookings."
+        },
+        "premium": [
+          "A working demo for their type of business to try before paying anything",
+          "They own the code and data once paid",
+          "Remote team on their hours, over phone, WhatsApp and Google Meet"
+        ]
+      },
+      "status": "no_email",
+      "draft": {
+        "whatsapp": "Hello Laska Team, this is NEXUS by DIL, an AI and software team in Tamil Nadu. I came across your salon at Patrakarpuram Crossing and noticed 1,154 Google reviews at 4.9 stars, while your listing has no website where clients can see services or book. We build online booking by service, stylist and time slot, with a staff calendar; you can try a working demo here: https://nexusbydil.com/demos/salon-booking/ Would a 15-minute call early next week suit you?",
+        "created": "2027-01-02T08:20+05:30"
+      }
     }
   },
   "searched": {
@@ -29177,7 +30001,17 @@
     "family restaurant in Orlando, FL": "2027-01-01",
     "boxing gym in Orlando, FL": "2027-01-01",
     "boutique in Orlando, FL": "2027-01-01",
-    "real estate agent in Orlando, FL": "2027-01-01"
+    "real estate agent in Orlando, FL": "2027-01-01",
+    "interior designer in Jaipur": "2027-01-02",
+    "courier service in Jaipur": "2027-01-02",
+    "dental clinic in Lucknow": "2027-01-02",
+    "beauty salon in Lucknow": "2027-01-02",
+    "restaurant in Lucknow": "2027-01-02",
+    "tutoring center in Orlando, FL": "2027-01-02",
+    "auto repair shop in Orlando, FL": "2027-01-02",
+    "chiropractor in Orlando, FL": "2027-01-02",
+    "nail salon in Orlando, FL": "2027-01-02",
+    "cafe in Orlando, FL": "2027-01-02"
   },
   "runs": [
     {
@@ -29278,6 +30112,9 @@
     },
     {
       "at": "2027-01-01T08:06+05:30"
+    },
+    {
+      "at": "2027-01-02T08:17+05:30"
     }
   ]
 }

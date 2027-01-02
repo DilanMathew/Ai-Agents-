@@ -319,6 +319,26 @@
         "callout": "Who checks the AI's work?",
         "kicker": "AI news · discussion"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "status": "draft",
+      "topic": "Discussion: a Colorado law on automated decisions applies from 1 January 2027. If software helps you say no to someone, should you have to tell them?",
+      "source_title": "Colorado General Assembly: SB26-189 Automated Decision-Making Technology",
+      "source_url": "https://leg.colorado.gov/bills/sb26-189",
+      "text": "If software helps you turn someone down, should you have to tell them?\n\nIn Colorado, a new law on automated decisions (SB26-189) applies from 1 January 2027. It covers tools that materially influence big decisions about people, such as hiring, housing, lending and health care. People must be told clearly when such a tool is used. If the decision goes against them, they are owed a plain-language explanation within 30 days, and they can ask for a human review.\n\nFor a small business owner, there is an upside. Clear rules build trust, and a candidate who knows a person can take a second look is more likely to accept the answer.\n\nThe catch: many owners may not know that a tool they already use is scoring people. A CV filter inside a hiring app is easy to forget. Who checks it, and who writes the explanation?\n\nOur view: let AI answer questions and organise the work. Keep a person in charge of any decision that changes someone's life.\n\nThat's the kind of thing we build here at NEXUS by DIL: AI assistants that answer from your own approved content and hand over to your team, for small businesses in India and the USA. See our demos: https://nexusbydil.com/demos/\n\nWould you want to know if software helped reject your application?\n\n#AI #ResponsibleAI #SmallBusiness #SmallBusinessIndia #NEXUSbyDIL",
+      "image_idea": "A job application on a desk with a rubber stamp held by a robot hand and a person reaching in to check it",
+      "first_comment": "Source: Colorado General Assembly, SB26-189 Automated Decision-Making Technology https://leg.colorado.gov/bills/sb26-189",
+      "image": {
+        "headline": "Should you be told when software helps reject you?",
+        "points": [
+          "Clear notice when it is used",
+          "Explanation within 30 days",
+          "You can ask for human review"
+        ],
+        "callout": "Do you know which tools score people?",
+        "kicker": "AI news · discussion"
+      }
     }
   ]
 }
