@@ -27235,7 +27235,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "yoga studio in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27246,6 +27246,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Every \"Join Now\" button on the site leads to the contact page; no class timetable or booking seen on the pages checked. 213 Google reviews (4.9).",
@@ -27275,7 +27279,8 @@
         "gmail_draft_id": "r7611731777934351553",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJX3BjSJq0bTkR79K4OEnXLB4": {
       "id": "ChIJX3BjSJq0bTkR79K4OEnXLB4",
@@ -27320,7 +27325,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "physiotherapy clinic in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27331,6 +27336,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Site says an appointment is needed and the waiting area seats about 3-4; the form collects details rather than a time slot. 706 Google reviews (4.9).",
@@ -27360,7 +27369,8 @@
         "gmail_draft_id": "r-921704450478474886",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJqw0cTyG0bTkRcMfzr6ddpuo": {
       "id": "ChIJqw0cTyG0bTkRcMfzr6ddpuo",
@@ -27405,7 +27415,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "bakery in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27416,6 +27426,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Good online shop, but the cafe page for two Jaipur branches shows only address and hours, with no menu or ordering. 783 Google reviews (4.6).",
@@ -27445,7 +27459,8 @@
         "gmail_draft_id": "r6725215886077555728",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJrRlpJFPEwogReqiMf7_jdgM": {
       "id": "ChIJrRlpJFPEwogReqiMf7_jdgM",
@@ -27491,7 +27506,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dance studio in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27502,6 +27517,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Adult drop-in schedule lists times and levels with no way to reserve seen on the page; footer still says 2023. 75 Google reviews (4.8).",
@@ -27531,7 +27550,8 @@
         "gmail_draft_id": "r-6279883805661691307",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJY9r8HPfCwogRbSl3i6T4vVA": {
       "id": "ChIJY9r8HPfCwogRbSl3i6T4vVA",
@@ -27574,7 +27594,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dance studio in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27585,6 +27605,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Desk answers calls Mon-Thu 4-8 PM only; other times parents email or leave a message. Schedule is published as images and a PDF. 93 Google reviews (4.8).",
@@ -27614,7 +27638,8 @@
         "gmail_draft_id": "r2686756799166655592",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJF4b1aEESM0sRoAdyNJA_7Sw": {
       "id": "ChIJF4b1aEESM0sRoAdyNJA_7Sw",
@@ -27659,7 +27684,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event planner in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27670,6 +27695,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Contact page describes a manual flow: form, calendar check, email within 24 business hours, then a link to schedule a call. 64 Google reviews (5.0).",
@@ -27699,7 +27728,8 @@
         "gmail_draft_id": "r2336436294919142046",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJKeIIydxk54gRVX3xqVTyYhk": {
       "id": "ChIJKeIIydxk54gRVX3xqVTyYhk",
@@ -27744,7 +27774,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dental office in Orlando, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27755,6 +27785,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Contact page has a general message form and phone number, with no appointment request seen; office hours are Mon-Fri 9-5. 203 Google reviews (5.0).",
@@ -27784,7 +27818,8 @@
         "gmail_draft_id": "r5681354555157004533",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJq4QLkSe0wogRBzch8LHGDfI": {
       "id": "ChIJq4QLkSe0wogRBzch8LHGDfI",
@@ -27829,7 +27864,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "dance studio in Tampa, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2026-12-31",
       "followups": 0,
       "history": [
@@ -27840,6 +27875,10 @@
         {
           "at": "2026-12-31T08:12+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Free trial classes offered, but the contact form takes only name, email and message; registration hours are Mon-Thu 5-8 PM and Sat 9-12. 73 Google reviews (4.7).",
@@ -27869,7 +27908,8 @@
         "gmail_draft_id": "r-1881693833376529247",
         "created": "2026-12-31T08:12+05:30",
         "kind": "first"
-      }
+      },
+      "contacted_on": "2027-01-02"
     },
     "ChIJwd54I6m1bTkR-I3uhXDYxpU": {
       "id": "ChIJwd54I6m1bTkR-I3uhXDYxpU",
@@ -28058,7 +28098,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28069,6 +28109,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Enrol buttons open a short message form with no start date or time slot; footer dated 2021. 793 Google reviews (4.9).",
@@ -28098,7 +28142,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f4586ef3fd"
+      "thread_id": "1a2cf1f4586ef3fd",
+      "contacted_on": "2027-01-02"
     },
     "ChIJn-08lQfLbTkRY94jmj6jyDA": {
       "id": "ChIJn-08lQfLbTkRY94jmj6jyDA",
@@ -28144,7 +28189,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "driving school in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28155,6 +28200,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Courses, licence services, RTO work and insurance all share one name/phone/email/message form. 576 Google reviews (5.0).",
@@ -28184,7 +28233,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f46c8b8c1d"
+      "thread_id": "1a2cf1f46c8b8c1d",
+      "contacted_on": "2027-01-02"
     },
     "ChIJveS5yA21bTkRjBDNrn0SGjs": {
       "id": "ChIJveS5yA21bTkRjBDNrn0SGjs",
@@ -28229,7 +28279,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "diagnostic lab in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28240,6 +28290,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Tests are listed by category, and questions go through a message form. 1,176 Google reviews (4.9).",
@@ -28269,7 +28323,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f49c710f9e"
+      "thread_id": "1a2cf1f49c710f9e",
+      "contacted_on": "2027-01-02"
     },
     "ChIJ3VRVVWCzbTkRPrkVUswl8Mc": {
       "id": "ChIJ3VRVVWCzbTkRPrkVUswl8Mc",
@@ -28314,7 +28369,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "event management in Jaipur",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28325,6 +28380,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Enquiry form asks for name, phone, email, venue and message, but not the wedding date or guest count. 408 Google reviews (4.6).",
@@ -28354,7 +28413,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f4a264e564"
+      "thread_id": "1a2cf1f4a264e564",
+      "contacted_on": "2027-01-02"
     },
     "ChIJVVVVld2zbTkRtQumTctwen8": {
       "id": "ChIJVVVVld2zbTkRtQumTctwen8",
@@ -28472,7 +28532,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "family restaurant in Orlando, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28483,6 +28543,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Catering is ordered by emailing a date and headcount, then waiting for the full menu and confirmation. 1,404 Google reviews (4.5).",
@@ -28512,7 +28576,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f4aeed3ff1"
+      "thread_id": "1a2cf1f4aeed3ff1",
+      "contacted_on": "2027-01-02"
     },
     "ChIJRbcHCQZl54gRELn7NK5jqJA": {
       "id": "ChIJRbcHCQZl54gRELn7NK5jqJA",
@@ -28557,7 +28622,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "boxing gym in Orlando, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28568,6 +28633,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "New boxers are told to start with a personal session but must call to book; contact page and footer show different addresses. 62 Google reviews (4.9).",
@@ -28597,7 +28666,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f4d2beb88a"
+      "thread_id": "1a2cf1f4d2beb88a",
+      "contacted_on": "2027-01-02"
     },
     "ChIJYaaDV2N654gRE8f6KikYCts": {
       "id": "ChIJYaaDV2N654gRE8f6KikYCts",
@@ -28630,9 +28700,7 @@
           "bijou@bijousboutique.com"
         ]
       },
-      "emails": [
-        "bijou@bijousboutique.com"
-      ],
+      "emails": [],
       "email_source": "Published on the business website",
       "score": 60,
       "priority": "Medium",
@@ -28641,7 +28709,7 @@
         "Weak website: last updated ~2024"
       ],
       "found_by": "boutique in Orlando, FL",
-      "status": "drafted",
+      "status": "no_email",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28652,6 +28720,14 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email bounced 2 Jan 2027: bijou@bijousboutique.com inbox full; address removed"
         }
       ],
       "insight": "Private party page has no request form or date picker; footer dated 2024. Shop open in Orlando since 1990. 47 Google reviews (4.6).",
@@ -28682,7 +28758,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f4f7a972c8"
+      "thread_id": "1a2cf1f4f7a972c8",
+      "contacted_on": "2027-01-02"
     },
     "ChIJm1CBXc9654gRD7qsMvGmBa4": {
       "id": "ChIJm1CBXc9654gRD7qsMvGmBa4",
@@ -28726,7 +28803,7 @@
         "Busy: 66 Google reviews, 4.5★"
       ],
       "found_by": "boutique in Orlando, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28737,6 +28814,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Custom Shopping Parties are arranged by contacting the shop; the contact form has only name, email, phone and comment. 66 Google reviews (4.5).",
@@ -28766,7 +28847,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f514c5b53c"
+      "thread_id": "1a2cf1f514c5b53c",
+      "contacted_on": "2027-01-02"
     },
     "ChIJmQe39Sx754gR3St2RWejdGk": {
       "id": "ChIJmQe39Sx754gR3St2RWejdGk",
@@ -28811,7 +28893,7 @@
         "Likely runs bookings/enquiries by phone or WhatsApp"
       ],
       "found_by": "family restaurant in Orlando, FL",
-      "status": "drafted",
+      "status": "contacted",
       "added_on": "2027-01-01",
       "followups": 0,
       "history": [
@@ -28822,6 +28904,10 @@
         {
           "at": "2027-01-01T08:11+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Open until 2 AM every night and also caters birthdays, corporate events and weddings. 260 Google reviews (4.6).",
@@ -28851,7 +28937,8 @@
         "created": "2027-01-01T08:11+05:30",
         "kind": "first"
       },
-      "thread_id": "1a2cf1f5047267b5"
+      "thread_id": "1a2cf1f5047267b5",
+      "contacted_on": "2027-01-02"
     },
     "ChIJMUU6mBT9mzkRwwhab0dVlaM": {
       "id": "ChIJMUU6mBT9mzkRwwhab0dVlaM",
@@ -28907,6 +28994,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Online Appointment button opens WhatsApp; the form takes any date and time without showing free slots; footer dated 2020. 744 Google reviews (5.0).",
@@ -28929,7 +29020,7 @@
           "Remote team on their hours, over phone, WhatsApp and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Appointment booking for Anugrah Dental Clinic",
         "body": "Hello Anugrah Dental Clinic Team,\n\nI came across your clinic and noticed your impressive 744 Google reviews with a 5-star rating. On your website, the Online Appointment button opens a WhatsApp chat, and the appointment form lets patients ask for any date and time without showing which slots are free. The footer is also still dated 2020.\n\nI thought there could be an opportunity to let patients pick a free slot themselves and give the website a fresh look.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Anugrah Dental Clinic with:\n\n• Slot Booking: Show free times and let patients choose one online.\n• Live Queue: Show whose turn is next, so patients can arrive closer to their time.\n• Reception Dashboard: See the day's appointments in one place.\n• Treatment Selection: Separate braces, aligner, root canal and children's visits.\n• Refreshed Website: Give you a fast, mobile-friendly site with text you can edit yourself.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -28937,7 +29028,8 @@
         "kind": "first",
         "gmail_draft_id": "r2306854330053025980"
       },
-      "thread_id": "1a2d44f2c1f65154"
+      "thread_id": "1a2d44f2c1f65154",
+      "contacted_on": "2027-01-02"
     },
     "ChIJL-NDRNf9mzkRdwRld7ePktE": {
       "id": "ChIJL-NDRNf9mzkRdwRld7ePktE",
@@ -28992,6 +29084,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Booking form collects details, then the clinic calls back to confirm the slot. 249 Google reviews (5.0).",
@@ -29014,7 +29110,7 @@
           "Remote team on their hours, over phone, WhatsApp and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Confirmed slots for Kanav's Dental Clinic",
         "body": "Hello Kanav's Dental Clinic Team,\n\nI was exploring your website and noticed how clearly you explain each treatment. I also saw that the Book Appointment form takes a name, phone number and treatment, and your team then calls back to confirm the slot.\n\nI thought there could be an opportunity to let patients confirm a time on their own, including after the clinic closes at 8:30 PM.\n\nAt NEXUS by DIL, we build customised clinic booking systems that could help Kanav's Dental Clinic with:\n\n• Online Slot Booking: Let patients choose a free time for their treatment.\n• Live Queue: Show whose turn is next on a screen or phone.\n• Reception Dashboard: See the day's appointments in one place.\n• Consultation Requests: Collect the details needed before an implant or smile design visit.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29022,7 +29118,8 @@
         "kind": "first",
         "gmail_draft_id": "r7885999134239186366"
       },
-      "thread_id": "1a2d44f2dac8566a"
+      "thread_id": "1a2d44f2dac8566a",
+      "contacted_on": "2027-01-02"
     },
     "ChIJoTVh8U-1bTkRy9FJGmEJyyQ": {
       "id": "ChIJoTVh8U-1bTkRy9FJGmEJyyQ",
@@ -29077,6 +29174,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Detailed consultation form, but no way to choose a meeting time. 284 Google reviews (4.9).",
@@ -29099,7 +29200,7 @@
           "Remote team on their hours, over phone, WhatsApp and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Consultation enquiries at 24KT Interiors",
         "body": "Hello 24KT Interiors Team,\n\nI was exploring your website and noticed your 284 Google reviews at 4.9 stars. Your consultation form already asks for the service, project type, floor plan and site address, but the client still has to wait for a reply to fix a meeting time.\n\nI thought there could be an opportunity to book the consultation in the same step and follow each project from there.\n\nAt NEXUS by DIL, we build customised enquiry and project tracking systems that could help 24KT Interiors with:\n\n• Consultation Booking: Let clients choose a meeting or site visit time after the form.\n• Enquiry Tracking: See every enquiry from first message to signed project.\n• Plan Guidance: Point visitors to the Basic, Standard or Premium plan that fits their home.\n• Project Updates: Share stages and photos with each client in one place.\n\nYou can explore the kind of customised software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, an AI and software development team based in Tamil Nadu, working with businesses across India through phone, WhatsApp and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Reply with a convenient time or WhatsApp us directly at +91 7810031787.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29107,7 +29208,8 @@
         "kind": "first",
         "gmail_draft_id": "r4922002338032137866"
       },
-      "thread_id": "1a2d44f2fda93dbd"
+      "thread_id": "1a2d44f2fda93dbd",
+      "contacted_on": "2027-01-02"
     },
     "ChIJZULLmWx554gRNrENdOtvx-E": {
       "id": "ChIJZULLmWx554gRNrENdOtvx-E",
@@ -29162,6 +29264,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Request page collects service, day, time and technician, then staff call back to settle the time (Booksy also offered). 1,070 Google reviews (4.8).",
@@ -29184,7 +29290,7 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Appointment requests at Noire Nail & Lash Bar",
         "body": "Hello Noire Nail & Lash Bar Team,\n\nI was exploring your website and liked how clearly your menu is laid out. I also noticed that the appointment request page asks for services, a day, a time and a technician, and then your team calls each guest back to settle the time.\n\nI thought there could be an opportunity to confirm those requests without the extra call.\n\nAt NEXUS by DIL, we build customized salon booking systems that could help Noire Nail & Lash Bar with:\n\n• Live Availability: Show open times for each technician before a guest sends a request.\n• Multi-Service Booking: Let guests combine nails, lashes and waxing in one visit.\n• Staff Calendar: Keep every technician's day in one view.\n• First-Visit Questions: Collect design ideas and removal needs before the appointment.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/salon-booking/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29192,7 +29298,8 @@
         "kind": "first",
         "gmail_draft_id": "r8572823854690267822"
       },
-      "thread_id": "1a2d44f302e382da"
+      "thread_id": "1a2d44f302e382da",
+      "contacted_on": "2027-01-02"
     },
     "ChIJy1zDBWh954gR6ZCl-jVBwOk": {
       "id": "ChIJy1zDBWh954gR6ZCl-jVBwOk",
@@ -29247,6 +29354,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Booking buttons open a WhatsApp chat instead of a schedule. 633 Google reviews (5.0). Care in English, Portuguese and Spanish.",
@@ -29269,7 +29380,7 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Scheduling at ProSpine Orlando",
         "body": "Hello ProSpine Orlando Team,\n\nI came across your practice and noticed your impressive 633 Google reviews with a 5-star rating. On your website, the booking buttons for accident and sports evaluations open a WhatsApp chat, so each patient has to wait for a reply to get a time.\n\nI thought there could be an opportunity to let patients choose a visit time right away, even after hours.\n\nAt NEXUS by DIL, we build customized clinic booking systems that could help ProSpine Orlando with:\n\n• Online Scheduling: Let patients pick an open time for their first visit.\n• Visit Type Selection: Separate car accident, sports injury and imaging review visits.\n• Intake Details: Collect the accident date and language preference before the visit.\n• Reception Dashboard: See the day's appointments in one place.\n\nYou can explore a working example here:\nhttps://nexusbydil.com/demos/clinic/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29277,7 +29388,8 @@
         "kind": "first",
         "gmail_draft_id": "r8771151826724415063"
       },
-      "thread_id": "1a2d44f3358aa267"
+      "thread_id": "1a2d44f3358aa267",
+      "contacted_on": "2027-01-02"
     },
     "ChIJUc0YdnVw54gR7QBCsaCv7io": {
       "id": "ChIJUc0YdnVw54gR7QBCsaCv7io",
@@ -29332,6 +29444,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Online booking exists, but cancelling or rescheduling is by email or phone. 592 Google reviews (4.9).",
@@ -29354,7 +29470,7 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Rescheduling at Pain Free Chiropractic",
         "body": "Hello Pain Free Chiropractic Team,\n\nI came across your practice and noticed your impressive 592 Google reviews. Your website makes it easy to book online, but the cancellation page asks patients to email or call your office when they need to cancel or reschedule.\n\nI thought there could be an opportunity to take those routine messages and common questions off your front desk.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Pain Free Chiropractic with:\n\n• Instant FAQ Assistance: Answer questions about hours, location and first visits.\n• Service Guidance: Explain chiropractic, massage and Reiki sessions in your own words.\n• Policy Answers: Share your cancellation policy clearly before a patient calls.\n• Change Requests: Collect the details when someone needs a new time.\n• Smart Handover: Pass accident cases and health questions to your team.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29362,7 +29478,8 @@
         "kind": "first",
         "gmail_draft_id": "r-5970911545452160723"
       },
-      "thread_id": "1a2d44f348587aa8"
+      "thread_id": "1a2d44f348587aa8",
+      "contacted_on": "2027-01-02"
     },
     "ChIJN5eXl9d-hSER5eGKuoVcrVc": {
       "id": "ChIJN5eXl9d-hSER5eGKuoVcrVc",
@@ -29417,6 +29534,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Detailed quote form, but visit times are still arranged by call or text. 86 Google reviews (4.9); mobile mechanic with 20+ years of experience.",
@@ -29439,7 +29560,7 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Repair requests at Nery Auto Service",
         "body": "Hello Nery Auto Service Team,\n\nI was exploring your website and noticed how well your quote form works: it asks for the vehicle, symptoms, ZIP code and how soon the customer needs help. It stops at choices like Today or This week, so the actual visit time still has to be set by call or text.\n\nI thought there could be an opportunity to turn a quote request into a scheduled visit while you are out on a repair.\n\nAt NEXUS by DIL, we build customized booking and job tracking systems that could help Nery Auto Service with:\n\n• Visit Scheduling: Let customers pick an open arrival window for their area.\n• Job Tracking: Follow each car from quote to approved repair.\n• Repair Approval: Record the customer's OK before work begins.\n• Route View: See the day's stops by ZIP code.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29447,7 +29568,8 @@
         "kind": "first",
         "gmail_draft_id": "r429151279767750931"
       },
-      "thread_id": "1a2d44f34ec3a2a6"
+      "thread_id": "1a2d44f34ec3a2a6",
+      "contacted_on": "2027-01-02"
     },
     "ChIJdTj9GZCfIoYRdXisWWyknSc": {
       "id": "ChIJdTj9GZCfIoYRdXisWWyknSc",
@@ -29503,6 +29625,10 @@
         {
           "at": "2027-01-02T08:21+05:30",
           "event": "First email drafted in Gmail; waiting for the owner to send"
+        },
+        {
+          "at": "2027-01-02T11:08+05:30",
+          "event": "First email sent automatically (owner's instruction, 2 Jan 2027)"
         }
       ],
       "insight": "Parent information is spread across FAQs, blog posts and program pages. 300 Google reviews (5.0).",
@@ -29525,7 +29651,7 @@
           "Remote team on their hours: US mornings are our evenings, over email, phone and Google Meet"
         ]
       },
-      "status": "drafted",
+      "status": "contacted",
       "draft": {
         "subject": "Parent questions at Inlighten Tutoring",
         "body": "Hello Inlighten Tutoring Team,\n\nI came across your tutoring center and noticed your 300 Google reviews with a 5-star rating. Your website covers a lot for parents, from SAT and ACT differences to Bright Futures, with the details spread across FAQs, blog posts and program pages.\n\nI thought there could be an opportunity to help parents get the right answer quickly and move on to booking a session with you.\n\nAt NEXUS by DIL, we build customized AI assistants that could help Inlighten Tutoring with:\n\n• Instant FAQ Assistance: Answer questions about SAT, ACT and math tutoring.\n• Program Guidance: Suggest a program based on grade, subject and test date.\n• Bright Futures Help: Point families to your own scholarship guide.\n• Inquiry Capture: Save the parent's details and the student's goals.\n• Smart Handover: Send ready families to your free consultation calendar.\n\nThe assistant would use your own verified website content and policies, ensuring customers receive consistent information even outside business hours.\n\nYou can explore the kind of customized software solutions we build here:\nhttps://nexusbydil.com/services/saas-custom-software/\n\nWe're NEXUS by DIL, a software development team based in India, working remotely with US businesses through email, phone and Google Meet.\n\nWould you be available for a quick 15-minute conversation early next week? Just reply with a convenient day and time in your local time zone, and we'll send a Google Meet invitation.\n\nLooking forward to hearing from you!\n\nTeam NEXUS by DIL\n+91 7810031787\nhttps://nexusbydil.com\n\nNEXUS by DIL\n213 A, V.E. Road, Tuticorin 628003, Tamil Nadu, India\n\nIf this isn't relevant, simply reply \"No\" and we won't follow up.",
@@ -29533,7 +29659,8 @@
         "kind": "first",
         "gmail_draft_id": "r4147492046394872824"
       },
-      "thread_id": "1a2d44f379a8d451"
+      "thread_id": "1a2d44f379a8d451",
+      "contacted_on": "2027-01-02"
     },
     "ChIJJ575nnXjmzkRjicRST0RH20": {
       "id": "ChIJJ575nnXjmzkRjicRST0RH20",
